@@ -32,6 +32,9 @@ The site maintains two separate documentation sections:
 - `sidebars-help.js` - Sidebar configuration for help documentation
 - `sidebars-adv.js` - Sidebar configuration for advanced documentation
 
+### Generated pages
+- `help/features.md` (Help > Features) is generated from the feature directory in the dev-workspace dashboard (`development-dashboard/tools/features-index.js --out help/features.md`). Do not edit it by hand: change the directory and regenerate. It lists only features with a published page here.
+
 ### Custom Plugins
 The project includes custom plugins in the `plugins/` directory:
 - `inject-widget` - Integrates XAPP AI chat widget
