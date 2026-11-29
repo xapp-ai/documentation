@@ -3,7 +3,7 @@ const path = require("path");
 const { readMarker } = require("./marker");
 
 // Writes /version.json and a <meta name="docs-build"> on every page, so the live site says which
-// commit it serves. The acceptance tester compares it with a docs PR's merge.
+// commit it serves, so anyone can check that a merge is live.
 module.exports = function buildMarker() {
   const marker = readMarker();
   return {

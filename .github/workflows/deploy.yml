@@ -59,3 +59,12 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      # "Merged means live": wait until the site's build marker names this commit.
+      - name: Check the live site serves this commit
+        run: |
+          for i in $(seq 1 30); do
+            live=$(curl -fsS "https://documentation.xapp.ai/version.json?t=$(date +%s)" | jq -r .commit || true)
+            if [ "$live" = "$GITHUB_SHA" ]; then echo "live: $live"; exit 0; fi
+            echo "live is ${live:-unreadable}, waiting for $GITHUB_SHA"; sleep 10
+          done
+          echo "::error::documentation.xapp.ai does not serve $GITHUB_SHA after 5 minutes"; exit 1
