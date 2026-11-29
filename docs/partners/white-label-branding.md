@@ -70,7 +70,7 @@ When you change from one booking domain to another, the current domain keeps wor
 
 Once the domain is live, new booking links, including those sent to Reserve with Google, use your domain.
 
-### 5. Widget domain (optional)
+### 5. Widget domain (optional) {#widget-domain}
 
 By default the website widget's script loads from `widget.xapp.ai`. To serve it from your own domain, set up a **Widget Domain** next to the booking domain on the same page:
 
@@ -117,7 +117,7 @@ Turn on **Collect bookings centrally** if your organization receives the leads f
 ## What is not white labeled
 
 * **Studio itself** is not rebranded. It is always served from `studio.xapp.ai` with XAPP AI branding, and there is no custom login page. Branded lead emails leave out the link to view the lead in Studio.
-* **The chat widget** on customer websites is styled per application in the widget settings, not by partner branding; businesses set up through the [partner API](/docs/partners/partner-integration#branding-the-business) can send their own logo and colors. Only its script can load from your [widget domain](#5-widget-domain-optional). See [Widget Customization](/docs/channels/channel-chat-widget#configuring-the-widget-within-studio).
+* **The chat widget** on customer websites is styled per application in the widget settings, not by partner branding; businesses set up through the [partner API](/docs/partners/partner-integration#branding-the-business) can send their own logo and colors. Only its script can load from your [widget domain](#widget-domain). See [Widget Customization](/docs/channels/channel-chat-widget#configuring-the-widget-within-studio).
 
 ## Additional options
 

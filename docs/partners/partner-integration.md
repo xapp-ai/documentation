@@ -311,7 +311,7 @@ Once the widget is built, the business response carries `widget.snippet`, the sc
     "manifestUrl": "https://agentic.xapp.ai/green-valley-lawn-care/.well-known/mcp/manifest.json",
     "serverCardUrl": "https://agentic.xapp.ai/green-valley-lawn-care/mcp/server-card",
     "tags": "<link rel=\"mcp-server\" href=\"…\">\n…",
-    "instructions": { "platform": "generic", "…": "…" }
+    "instructions": { "platform": "generic", "title": "…", "placement": "…", "markdown": "…" }
   }
 }
 ```
@@ -329,7 +329,9 @@ So send the install steps as soon as you have them, and tell the business owner:
 | `widget.installed` | Whether the widget has loaded on the business's website, whether or not it was on yet. `installedSince` says when it first did. |
 | `widget.live` | Whether the widget has loaded on the business's website since it was turned on. `liveSince` says when it first did. |
 
-`installedSince` and `liveSince` are absent until they happen. A business that is `live` with `widget.live: false` has not installed the snippet yet, or nobody has visited its website since. The instructions are white-label install steps in plain Markdown, with the snippet already in them, written for the business owner or their web person. They name neither XAPP AI nor Studio, so you can paste them into an email as they are.
+`installedSince` and `liveSince` are absent until they happen. A business that is `live` with `widget.live: false` has not installed the snippet yet, or nobody has visited its website since.
+
+The instructions are white-label install steps in plain Markdown, with the snippet already in them, written for the business owner or their web person. They name neither XAPP AI nor Studio, so you can paste them into an email as they are.
 
 Ask for the business's website platform with `?platform=`:
 
