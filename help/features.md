@@ -1,0 +1,68 @@
+---
+title: Features
+sidebar_label: Features
+description: Every Studio feature, whether it is available to everyone or in beta, and where it is documented.
+---
+
+<!-- Generated from the feature directory. Edit the directory, not this page: it is regenerated. -->
+
+Every Studio feature with a page on this site, by area. **Available** features are on for every account. **Beta** features are being turned on account by account; contact [support](/help/support) to have one enabled.
+
+## Leads
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Lead alerts](/help/leads/lead-alerts) | Available | An email when a visitor shares contact details after a subscription ends. |
+| [Lead capture](/help/leads/lead-capture) | Available | Contact details and the request, captured from every conversation and form. |
+| [Revenue and ROI](/help/leads/revenue-and-roi) | Available | Estimated revenue and return from the leads you receive. |
+
+## Booking
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Booking page trust signals](/help/channels/booking-page-trust-signals) | Beta | Your Google rating, today's hours and short trust pills above the booking form. |
+| [Reserve with Google](/help/channels/reserve-with-google) | Available | Take bookings from your Google Business Profile. |
+
+## Channels
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Chat widget](/help/channels/chat-widget) | Available | An AI assistant on your website that answers questions and captures leads. |
+| [Form widget](/help/channels/form-widget) | Available | A contact and booking form for your website that sends leads to you. |
+| [Intelligent search](/help/channels/intelligent-search) | Available | AI search for your website that answers from your own content. |
+
+## AI
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Business description](/help/ai/business-description) | Available | The description the AI uses to answer as your business. |
+| [High-value leads](/help/ai/high-value-lead) | Available | Tell the AI which leads matter most to you. |
+| [XAPP Analyst](/help/analyst) | Available | Ask questions about your leads and traffic in plain language. |
+
+## Live chat
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Live chat](/help/live-chat/overview) | Available | Join a website conversation yourself when it needs a person. |
+| [Opportunity alerts](/help/live-chat/opportunity-alerts) | Available | An alert when a conversation is worth joining. |
+
+## Integrations
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Call Connect](/help/integrations/call-connect) | Available | Call your business the moment a lead arrives and connect you to the customer. |
+| [FieldPulse](/help/integrations/integration-fieldpulse) | Available | Send leads to FieldPulse. |
+| [GoHighLevel](/help/integrations/integration-gohighlevel) | Available | Send leads to GoHighLevel. |
+| [Housecall Pro](/help/integrations/integration-housecall-pro) | Available | Send leads to Housecall Pro. |
+| [Jobber](/help/integrations/integration-jobber) | Available | Send leads to Jobber as requests. |
+| [Less Annoying CRM](/help/integrations/integration-lacrm) | Available | Send leads to Less Annoying CRM. |
+| [ServiceMinder](/help/integrations/integration-serviceminder) | Available | Send leads to ServiceMinder. |
+| [ServiceTitan](/help/integrations/integration-service-titan) | Available | Send leads to ServiceTitan. |
+| [Zapier](/help/integrations/integration-zapier) | Available | Send leads anywhere Zapier reaches. |
+
+## Partners
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Developer tools and API keys](/docs/partners/partner-api-keys) | Available | API keys for building on Studio. |
+| [Partner branding](/docs/partners/white-label-branding) | Available | Your own brand on Studio for the businesses you serve. |
