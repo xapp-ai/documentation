@@ -8,6 +8,12 @@ This website is built using [Docusaurus 2](https://v2.docusaurus.io/), a modern 
 yarn install
 ```
 
+`@xapp/chat-widget-components` is not public on npm, so its built `dist` is vendored under
+`vendor/chat-widget-components` as a `file:` dependency (CI installs without an npm token, and
+Renovate does not update it). To update it, build or install the version you want from
+XappMedia/chat-widget, copy its `dist`, `LICENSE` and the runtime fields of its `package.json`
+into that folder, and run `yarn install`.
+
 ## Local Development
 
 ```console

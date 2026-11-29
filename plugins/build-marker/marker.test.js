@@ -24,3 +24,9 @@ test("without git the build still succeeds, and says the commit is unknown", () 
   const m = readMarker({ env: {}, git, now: () => new Date("2026-11-28T00:00:00Z") });
   assert.deepStrictEqual(m, { commit: "unknown", committedAt: null, builtAt: "2026-11-28T00:00:00.000Z" });
 });
+
+test("an unreadable commit date leaves committedAt null rather than failing the build", () => {
+  const git = (args) => (args[0] === "rev-parse" ? "abc123\n" : "not a date\n");
+  const m = readMarker({ env: {}, git, now: () => new Date("2026-11-28T00:00:00Z") });
+  assert.deepStrictEqual(m, { commit: "abc123", committedAt: null, builtAt: "2026-11-28T00:00:00.000Z" });
+});
