@@ -32,9 +32,9 @@ To turn the layout off again, turn off **Show trust signals above the form** and
 ## Google rating and hours
 
 - **Show the Google rating** adds the rating line: your star rating, the number of Google reviews, and a _Google Maps_ attribution.
-- **Show today's hours from Google** adds a pill with today's hours, such as _Open today 8 AM–5 PM_, _Closed today_ or _Open 24 hours_. It appears in the pill list as **Today's hours (from Google)**, where you can move it or remove it like any other pill.
+- **Show today's hours from Google** adds a line under the rating with today's hours and an open or closed dot, such as _Open now · until 5 PM_ or _Closed today · opens Mon 8 AM_. Hours are not a pill: they don't use one of the pill slots and don't appear in the pill list.
 
-Both are read live from your Google Business Profile every time the booking page loads. Nothing from Google is copied or stored; only your Google place is saved. If Google does not answer, the rating line and the hours pill are simply left out, and the rest of the page still shows.
+Both are read live from your Google Business Profile every time the booking page loads. Nothing from Google is copied or stored; only your Google place is saved. If Google does not answer, the rating line and the hours line are simply left out, and the rest of the page still shows.
 
 These options need a Google place on the app. Without one, the two checkboxes are disabled and the section says **Add a Google place to this app to show its rating and hours.**
 
