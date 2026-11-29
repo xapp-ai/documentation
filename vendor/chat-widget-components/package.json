@@ -1,0 +1,22 @@
+{
+    "name": "@xapp/chat-widget-components",
+    "version": "1.11.2-alpha.0",
+    "description": "XAPP Chat Widget Components: the built dist of 1.11.2-alpha.0, vendored because the package is not public on npm and CI builds without an npm token",
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/XappMedia/chat-widget.git"
+    },
+    "main": "dist/index.js",
+    "module": "dist/index.es.js",
+    "typings": "dist/index",
+    "author": "XAPPmedia",
+    "license": "Apache-2.0",
+    "dependencies": {
+        "@xapp/stentor-chat-widget": "1.11.0"
+    },
+    "peerDependencies": {
+        "react": "16.X",
+        "react-dom": "16.X",
+        "stentor-models": "1.X"
+    }
+}
