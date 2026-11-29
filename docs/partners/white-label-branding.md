@@ -22,6 +22,7 @@ To open the settings, go to your organization in Studio and choose **Partner Bra
 | Company name and website | Footer of lead emails, the "Powered by" link on the booking page (your logo, or your company name if no logo is uploaded), and the source name announced on [Call Connect](/help/integrations/call-connect) calls |
 | Custom sender email or domain | The "From" address on lead emails |
 | Booking domain | The web address of your booking page, for example `book.yourcompany.com` |
+| Widget domain | The host the website widget's script loads from in install snippets, for example `widget.yourcompany.com` |
 | Partner code | Identifies your brand in booking links |
 | Form style | The look of XAPP-hosted, stand-alone form pages |
 
@@ -69,7 +70,26 @@ When you change from one booking domain to another, the current domain keeps wor
 
 Once the domain is live, new booking links, including those sent to Reserve with Google, use your domain.
 
-### 5. Custom sender email (optional)
+### 5. Widget domain (optional)
+
+By default the website widget's script loads from `widget.xapp.ai`. To serve it from your own domain, set up a **Widget Domain** next to the booking domain on the same page:
+
+1. In **Widget Domain**, enter the domain you want to use, for example `widget.yourcompany.com`.
+2. Studio shows the DNS records to add: a **CNAME** that points the domain at the widget, and a **TXT** record named `_xapp-widget.<your domain>` with the value `xapp-widget-verification=<token>`, which proves you own it. Add both at your DNS provider.
+3. As for the booking domain, the CNAME record must be DNS-only, with no proxy or CDN in front of it.
+4. Studio checks automatically, and the status moves to **Live** once DNS has propagated.
+
+Once the domain is live, and while **Enable Partner Branding** is on, install snippets use it, for example:
+
+```html
+<script id="xapp-js" src="https://widget.yourcompany.com/xapp-chat-widget.js?key=…" nitro-exclude defer></script>
+```
+
+This covers the snippets from the partner API (REST, GraphQL and webhooks), install instruction emails, and Studio's install pages. If branding is turned off, snippets go back to `widget.xapp.ai`.
+
+The widget domain changes only where the script loads from. The widget still talks to XAPP AI's API hosts, so a website with a content security policy must keep allowing them.
+
+### 6. Custom sender email (optional)
 
 Lead emails are sent from an XAPP AI address unless you set up your own. You can verify either:
 
@@ -78,7 +98,7 @@ Lead emails are sent from an XAPP AI address unless you set up your own. You can
 
 Lead emails keep using the XAPP AI address until verification completes, then switch to your address.
 
-### 6. Form style (optional)
+### 7. Form style (optional)
 
 You can set a partner form style, with your colors, tab label, and intro text, that applies to every form shown on a stand-alone page hosted by XAPP AI, such as your booking page.
 
@@ -97,7 +117,7 @@ Turn on **Collect bookings centrally** if your organization receives the leads f
 ## What is not white labeled
 
 * **Studio itself** is not rebranded. It is always served from `studio.xapp.ai` with XAPP AI branding, and there is no custom login page. Branded lead emails leave out the link to view the lead in Studio.
-* **The chat widget** on customer websites is styled per application in the widget settings, not by partner branding. See [Widget Customization](/docs/channels/channel-chat-widget#configuring-the-widget-within-studio).
+* **The chat widget** on customer websites is styled per application in the widget settings, not by partner branding; businesses set up through the [partner API](/docs/partners/partner-integration#branding-the-business) can send their own logo and colors. Only its script can load from your [widget domain](#5-widget-domain-optional). See [Widget Customization](/docs/channels/channel-chat-widget#configuring-the-widget-within-studio).
 
 ## Additional options
 

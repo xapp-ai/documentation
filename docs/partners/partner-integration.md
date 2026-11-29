@@ -3,7 +3,7 @@ title: Partner Integration
 sidebar_label: Integration
 ---
 
-White-label partners set up and manage XAPP AI for their own businesses through the **partner API**. Your system sends an event to set up a business. XAPP AI builds the assistant, the website widget, Book Online and a booking link. Your system then reads back the business's status, its install snippet, white-label install steps, and its leads and traffic.
+White-label partners set up and manage XAPP AI for their own businesses through the **partner API**. Your system sends an event to set up a business. XAPP AI builds the assistant, the website widget, Book Online and a booking link. Your system then reads back the business's status, its install snippet, white-label install steps, and its leads and traffic. Further events change a business that is already set up, and send XAPP AI the leads and AI phone calls your own platforms take for it.
 
 * **API reference:** [api.xapp.ai/partner/docs](https://api.xapp.ai/partner/docs) lists every endpoint with request and response shapes.
 * **OpenAPI spec:** [api.xapp.ai/partner/openapi.json](https://api.xapp.ai/partner/openapi.json), for generating a client.
@@ -65,10 +65,13 @@ sequenceDiagram
     end
 
     P->>Owner: Install steps (widget.instructions.markdown) and the booking link
-    Owner->>Owner: Adds the snippet to every page of the website
-    X->>X: Quality review passes: live, or google_pending while Google reviews Book Online
+    Owner->>Owner: Adds the snippet to every page of the website (the widget stays hidden until review passes)
     opt A webhook is registered
-        X->>P: POST webhook: business.live or business.status_changed (google_pending)
+        X->>P: POST webhook: business.widget.installed
+    end
+    X->>X: Quality review passes: the widget turns on; live, or google_pending while Google reviews Book Online
+    opt A webhook is registered
+        X->>P: POST webhook: business.live or business.status_changed (google_pending), then business.widget.live
     end
     opt Book Online submitted
         Note over X,G: status google_pending until Google sends Book Online its first traffic
@@ -83,6 +86,11 @@ sequenceDiagram
         H->>X: Reads the site's MCP tags, then asks the business's MCP server and leaves a lead
     end
     X->>D: Lead, tagged with the business's referenceId
+
+    opt Later changes, leads and calls from your own platforms
+        P->>API: POST /partner/v1/events (business.update_requested, lead.captured, call.completed)
+        API-->>P: 202 Accepted (422 for a business never set up)
+    end
 
     opt Reporting
         P->>API: GET /partner/v1/businesses/{businessId}/analytics?from=&to=
@@ -125,7 +133,7 @@ A missing or wrong key answers `401`.
 | Method and path | What it does |
 |---|---|
 | `GET /partner/v1/ping` | Confirms the key works and names its organization |
-| `POST /partner/v1/events` | Sends an event, for example to set up a business |
+| `POST /partner/v1/events` | Sends an event: set up or update a business, or send it a lead or an AI phone call |
 | `GET /partner/v1/businesses` | Lists your businesses, a page at a time |
 | `GET /partner/v1/businesses/{businessId}` | One business: status, snippet, install steps, booking link |
 | `GET /partner/v1/businesses/{businessId}/analytics` | One business's leads and website traffic over a date range |
@@ -156,6 +164,14 @@ curl -X POST https://api.xapp.ai/partner/v1/events \
       "zip": "78701",
       "integrations": [
         { "type": "partner-crm", "config": { "campaignId": "campaign-991" } }
+      ],
+      "businessLogo": "https://greenvalleylawn.example/logo.png",
+      "businessPrimaryColor": "#1A7F37",
+      "formFields": [
+        { "type": "FULL_NAME" },
+        { "type": "PHONE" },
+        { "type": "EMAIL" },
+        { "type": "ADDRESS", "required": true }
       ]
     }
   }'
@@ -166,11 +182,11 @@ curl -X POST https://api.xapp.ai/partner/v1/events \
   * the website widget (chat and forms) when there is a `website`
   * Book Online (booking through Reserve with Google) when a Google Business Profile is found
   * a booking link in every case
-* `integrations` says where the business's leads go. Each entry has:
-  * `type`: an integration XAPP AI has set up for your organization. Your account manager gives you its name.
-  * `config`: values only you know, such as a campaign id in your own system. Keys the integration does not use are ignored.
+* `integrations` says where the business's leads go. See [Integrations](#integrations) below.
+* `businessLogo`, `businessPrimaryColor` and `businessSecondaryColor` brand the business's widget and booking page. See [Branding the business](#branding-the-business).
+* `formFields` chooses the booking form's fields. See [Booking form fields](#booking-form-fields).
 
-  Leave `integrations` out to use your organization's default. The [API reference](https://api.xapp.ai/partner/docs) has every field of the event.
+The [API reference](https://api.xapp.ai/partner/docs) has every field of the event.
 
 | Response | Meaning |
 |---|---|
@@ -178,6 +194,50 @@ curl -X POST https://api.xapp.ai/partner/v1/events \
 | `200` | An event with this `id` was already received. Nothing new happens. |
 | `400` | Not valid. Every failing field is listed, and nothing was stored. |
 | `429`, `5xx` | Retry with backoff; see below |
+
+#### Integrations
+
+Each entry in `integrations` connects the business to one place its leads go, and each `type` can appear at most once:
+
+* `type`: your own integration, by the name agreed with XAPP AI when your account was set up, or any integration Studio can add, such as `hubspot`, `servicetitan`, `gohighlevel`, `ga4` or `webhook`.
+* `config`: that integration's settings. For your own integration, these are values only you know, such as a campaign id in your own system; XAPP AI fills in everything else. For any other integration, they are the fields Studio's form for it asks for. The [API reference](https://api.xapp.ai/partner/docs) lists every `type` and its settings, and which are required.
+
+Your own integration is always connected, so name it only to send its settings. Leave `integrations` out to use your organization's default.
+
+* Settings that are credentials, such as tokens and API keys, are encrypted on arrival. They are never returned by the API or stored in the clear.
+* Settings are checked when the event arrives, and a `400` lists every problem. If the integration itself refuses a setting later, for example a credential it rejects, the business becomes `failed` and `failureReason` names the integration and why.
+* Paid add-ons, such as Lead Connect, are bought for a business and cannot be set up from an event.
+
+#### Branding the business
+
+| Field | What it changes |
+|---|---|
+| `businessLogo` | An `http` or `https` URL to the business's logo, at most 5 MB. XAPP AI copies it to its own host and shows it as the widget's avatar and on the booking page. |
+| `businessPrimaryColor` | The business's brand color, `#RRGGBB`. Used for the widget and booking page instead of the color read from the website. |
+| `businessSecondaryColor` | The color of text on the brand color, `#RRGGBB`. Without it, a readable one is worked out from the brand color. |
+
+A logo that cannot be fetched as an image is skipped. The business is set up without it, and setup does not fail.
+
+#### Booking form fields
+
+`formFields` lists the booking form's fields in the order they are shown. Each entry has a `type` and an optional `required`:
+
+| `type` | Asks for |
+|---|---|
+| `FULL_NAME`, `FIRST_NAME`, `LAST_NAME` | The person's name |
+| `PHONE`, `EMAIL` | How to reach them |
+| `ZIP` | Zip code |
+| `ADDRESS` | Street address, with address suggestions as the person types |
+| `COMPANY`, `ORGANIZATION` | Company or organization name |
+| `MESSAGE` | A free-text message box |
+
+* Each type at most once, and at most 10 fields.
+* The form must have a name field and a `PHONE` or `EMAIL`.
+* `required` defaults to `true` for name fields and `MESSAGE`, `false` for the rest. When `PHONE` and `EMAIL` are both listed and neither is required, the person must give one of the two.
+* A free-text message box is added at the end unless `MESSAGE` is listed.
+* Labels and wording are fixed per type.
+
+Leave `formFields` out for the default form: a name, a phone number or email address, and a zip code. XAPP AI can also set a default form for your organization; ask your account manager. It is then used whenever `formFields` is left out.
 
 Sending the setup event again for a business that is already set up changes nothing. The exception is a `failed` business, which is worked again (see the statuses below).
 
@@ -192,9 +252,9 @@ With a [webhook](#webhooks) registered, we tell you every change as it happens. 
 | Status | Meaning |
 |---|---|
 | `provisioning` | Being built, or waiting to retry a step that may pass |
-| `in_review` | Built, and in XAPP AI's quality review |
+| `in_review` | Built, and in XAPP AI's quality review. The booking link already works; the website widget stays hidden until the review passes. |
 | `google_pending` | Reviewed; Book Online is waiting on Google. It moves to `live` when Google sends Book Online its first booking traffic. |
-| `live` | Ready. A business without a Google Business Profile goes straight here from review. |
+| `live` | Ready, and the website widget is on. A business without a Google Business Profile goes straight here from review. |
 | `stopped` | Turned off. Version 1 of the API has no event to stop a business; ask your account manager. |
 | `failed` | Setup stopped. `failureReason`, a sentence for a person to read, says why: a problem with the request or your setup, or a failure on XAPP AI's side that kept recurring. Fix the cause if there is one, then send the setup event again with a **new** `id`. The business is then worked again. |
 
@@ -216,7 +276,60 @@ A failed business:
 
 ### 3. Send the install steps to the business
 
-Once the widget is built, the business response carries `widget.snippet`, the script tag for the business's website, and `widget.instructions`. The instructions are white-label install steps in plain Markdown, with the snippet already in them, written for the business owner or their web person. They name neither XAPP AI nor Studio, so you can paste them into an email as they are.
+Once the widget is built, the business response carries `widget.snippet`, the script tag for the business's website, and `widget.instructions`. A business in review reads like this (the install steps are shortened):
+
+```json
+{
+  "businessId": "biz-48213",
+  "businessName": "Green Valley Lawn Care",
+  "status": "in_review",
+  "createdAt": "2026-11-10T15:00:04.000Z",
+  "updatedAt": "2026-11-10T15:06:12.000Z",
+  "integrations": [
+    { "type": "partner-crm", "referenceId": "xapp-3f9c2a71", "campaignId": "campaign-991" }
+  ],
+  "widget": {
+    "widgetId": "wgt_8d21",
+    "features": { "chat": true, "form": true },
+    "snippet": "<script id=\"xapp-js\" src=\"https://widget.xapp.ai/xapp-chat-widget.js?key=wgt_8d21\" nitro-exclude defer></script>",
+    "instructions": {
+      "platform": "generic",
+      "title": "Any website",
+      "placement": "Before </body> on every page",
+      "markdown": "# Add the website widget to your site\n\n…",
+      "availablePlatforms": ["drupal", "duda", "framer", "generic", "godaddy", "joomla", "shopify", "squarespace", "wix", "wordpress", "zyro"]
+    },
+    "enabled": false,
+    "status": "pending_review",
+    "installed": false,
+    "live": false
+  },
+  "bookOnline": { "status": "pending_google", "googlePlaceId": "ChIJN1t_tDeuEmsRUsoyG83frY4" },
+  "bookingLink": "https://book.example/?key=frm_19ce",
+  "agent": {
+    "mcpUrl": "https://agentic.xapp.ai/green-valley-lawn-care/mcp",
+    "manifestUrl": "https://agentic.xapp.ai/green-valley-lawn-care/.well-known/mcp/manifest.json",
+    "serverCardUrl": "https://agentic.xapp.ai/green-valley-lawn-care/mcp/server-card",
+    "tags": "<link rel=\"mcp-server\" href=\"…\">\n…",
+    "instructions": { "platform": "generic", "…": "…" }
+  }
+}
+```
+
+#### The widget and review
+
+The website widget is built, and its snippet can be installed, right away. It stays hidden on the business's website until XAPP AI's review passes, and then turns on by itself; nothing needs to be installed again. The booking link works from the start, and Book Online uses it.
+
+So send the install steps as soon as you have them, and tell the business owner: **install the code now; the widget appears on your website once our review is complete.**
+
+| Field | Meaning |
+|---|---|
+| `widget.enabled` | Whether the widget shows on the business's website. `false` until the review passes, and while the business is stopped. |
+| `widget.status` | `pending_review` until the review passes, then `active`; `stopped` while the business is stopped |
+| `widget.installed` | Whether the widget has loaded on the business's website, whether or not it was on yet. `installedSince` says when it first did. |
+| `widget.live` | Whether the widget has loaded on the business's website since it was turned on. `liveSince` says when it first did. |
+
+`installedSince` and `liveSince` are absent until they happen. A business that is `live` with `widget.live: false` has not installed the snippet yet, or nobody has visited its website since. The instructions are white-label install steps in plain Markdown, with the snippet already in them, written for the business owner or their web person. They name neither XAPP AI nor Studio, so you can paste them into an email as they are.
 
 Ask for the business's website platform with `?platform=`:
 
@@ -238,6 +351,129 @@ The response also has:
 * `bookingLink`.
 * `bookOnline` when the business has a Google Business Profile. Its `status` is `pending_google` until Google sends Book Online its first booking traffic, then `live`, with `liveSince`.
 * `agent`: the business's MCP server for AI agents (`mcpUrl`, `manifestUrl`, `serverCardUrl`), which the snippet advertises on the business's website. `agent.tags` are the three discovery tags, and `agent.instructions` are white-label steps for adding them to the platform's page header, for the same `?platform=` as the widget's. See [AI Agent Discovery](/docs/ai-agents/ai-agent-discovery).
+
+## Updating a business
+
+Send `business.update_requested` to change a business that is already set up:
+
+```bash
+curl -X POST https://api.xapp.ai/partner/v1/events \
+  -H "Authorization: Bearer $PARTNER_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "id": "01JD2K7W9Q4XG5M8N3R6T1V0YB",
+    "type": "business.update_requested",
+    "version": "1",
+    "occurredAt": "2026-11-20T09:30:00Z",
+    "businessId": "biz-48213",
+    "data": {
+      "phone": "+15555550199",
+      "businessPrimaryColor": "#0B5394",
+      "formFields": [
+        { "type": "FULL_NAME" },
+        { "type": "PHONE", "required": true },
+        { "type": "ZIP" }
+      ]
+    }
+  }'
+```
+
+* `data` takes every field of `business.setup_requested`, and every one is optional, `businessName` included.
+* Only the fields sent with a value change. A field left out, an empty string or an empty list keeps what the business has.
+* The change is applied to the business in place. Nothing is built again: the business keeps its status, its booking link and its widget keys, so the snippet already on its website keeps working.
+* `businessName` renames the business in the widget, the booking page and its description. `googleBusinessProfile` refreshes the business's place details. A new `website` is shown on the booking page but is not read again.
+* `integrations` adds integrations, and an integration sent again gets the new settings. Integrations left out stay connected: an update never removes one.
+* An update for a business still being set up waits for the setup to finish. A business whose setup `failed` cannot be updated; send `business.setup_requested` again with a new `id`.
+
+An update for a `businessId` you have never sent in `business.setup_requested` answers `422`, and nothing is stored.
+
+## Leads and AI phone calls
+
+Two events bring the leads a business gets outside XAPP AI onto its dashboard, next to the ones XAPP AI captures:
+
+* `lead.captured`: a lead the business got on another platform, such as an ad platform, a marketplace or another form.
+* `call.completed`: a phone call your AI phone agent took for the business. XAPP AI analyzes the transcript: what happened on the call, and the lead captured on it. Every call appears on the dashboard, and a call that captured a lead adds that lead, with the transcript attached.
+
+A lead:
+
+```json
+{
+  "id": "lead-20261117-0042",
+  "type": "lead.captured",
+  "version": "1",
+  "occurredAt": "2026-11-17T17:30:00Z",
+  "businessId": "biz-48213",
+  "data": {
+    "source": { "platform": "Facebook Lead Ads" },
+    "contact": {
+      "name": "Jordan Reyes",
+      "phone": "+15125550188",
+      "email": "jordan@example.com",
+      "address": { "street": "12 Elm St", "city": "Austin", "state": "TX", "zip": "78701" }
+    },
+    "request": "Quote for weekly mowing",
+    "contactMethod": "form",
+    "fields": { "budget": "$200/mo" }
+  }
+}
+```
+
+A call:
+
+```json
+{
+  "id": "call-20261117-0031",
+  "type": "call.completed",
+  "version": "1",
+  "occurredAt": "2026-11-17T17:30:00Z",
+  "businessId": "biz-48213",
+  "data": {
+    "source": { "platform": "AI Receptionist" },
+    "direction": "inbound",
+    "durationSeconds": 184,
+    "callerPhone": "+15125550188",
+    "agentType": "ai",
+    "recordingUrl": "https://recordings.example.com/call-31.mp3",
+    "transcript": {
+      "turns": [
+        { "speaker": "agent", "text": "Thanks for calling Green Valley, how can I help?", "at": "2026-11-17T17:27:00Z" },
+        { "speaker": "caller", "text": "My sprinklers are leaking. This is Jordan, jordan@example.com." }
+      ]
+    },
+    "contact": { "name": "Jordan Reyes" }
+  }
+}
+```
+
+| Field | Event | Meaning |
+|---|---|---|
+| `source.platform` | both | Required. Where the lead or call came from, as you name it, up to 64 characters. Shown on the dashboard as the lead's source. |
+| `contact` | both | The person's details: `name` (or `firstName` and `lastName`), `phone` (E.164), `email` and `address` (`street`, `city`, `state`, `zip`). Required on `lead.captured`, with at least one of `name`, `firstName`, `lastName`, `phone` or `email`. |
+| `request` | `lead.captured` | What the person asked for, in their words, up to 4,000 characters |
+| `contactMethod` | `lead.captured` | How the person reached the business: `form` (default), `phone`, `chat`, `email`, `sms` or `other` |
+| `agentType` | both | Who took the lead: `ai`, `human`, `self_serve` or `unknown` (default) on `lead.captured`; `ai` (default) or `human` on `call.completed` |
+| `fields` | `lead.captured` | Anything else the platform captured, as up to 30 name/value strings |
+| `transcript` | `call.completed` | Required. The conversation, as `turns` (each with `speaker`: `agent`, `caller` or `other`, `text`, and an optional `at` time; up to 2,000 turns) or as plain `text` (up to 200 KB) |
+| `direction` | `call.completed` | `inbound` or `outbound` |
+| `durationSeconds` | `call.completed` | Length of the call, up to one day |
+| `callerPhone` | `call.completed` | The caller's number from your phone system, E.164. Used as the lead's phone unless `contact.phone` is sent. |
+| `recordingUrl` | `call.completed` | An `https` link to the recording. Kept on the lead as a link; XAPP AI does not fetch it. |
+| `deliver` | both | Also send the lead to the business: its lead emails and texts, and its CRM connection. Default `false`. |
+
+* **Contact details on a call:** what you send in `contact` is used first, and anything missing is taken from the transcript.
+* **Delivery:** by default these leads only appear on the dashboard. They are not sent to the business's lead emails, texts or CRM connection, since the business usually has them already. Set `deliver` to `true` to send them on as well. They never count toward a free lead allowance.
+* **Order:** a lead or call for a business still being set up waits for the setup to finish.
+
+A lead or call for a `businessId` you have never sent in `business.setup_requested` answers `422`, and nothing is stored:
+
+```json
+{
+  "message": "Unknown business",
+  "errors": [
+    { "field": "businessId", "message": "is not a business you have set up; send business.setup_requested first" }
+  ]
+}
+```
 
 ## Listing businesses
 
@@ -390,9 +626,11 @@ Each event is a `POST` with a JSON body in the same envelope as the events you s
 | `business.book_online.live` | Google sent Book Online its first booking traffic | `googlePlaceId`, `liveSince` |
 | `business.stopped` | A business is turned off | `business` |
 | `business.status_changed` | Every status change, after the events above | `previousStatus`, `status`, `business` |
+| `business.widget.installed` | The widget first loads on the business's website, whether or not it is on yet | `installedSince`, `business` |
+| `business.widget.live` | The widget first loads on the business's website after it was turned on | `liveSince`, `business` |
 | `webhook.test` | You click **Send a test event** | `message` |
 
-`business` is the business as `GET /partner/v1/businesses` returns it, without the install steps; read the business for those. `business.status_changed` is the one event to handle if you only want status: every change sends it.
+`business` is the business as `GET /partner/v1/businesses` returns it, without the install steps; read the business for those. `business.status_changed` is the one event to handle if you only want status: every change sends it. The two widget events usually come with no status change, so `business.status_changed` does not follow them. Each is sent once per business.
 
 ### Check the signature
 
@@ -429,6 +667,7 @@ Errors other than GraphQL's are JSON with a `message`, for example `{"message": 
 | `401` | No key, or a key that is wrong or revoked |
 | `403` | The key cannot use this route, for example an organization API key that is not a partner key. See also the note below. |
 | `404` | No such business for your organization |
+| `422` | A `business.update_requested`, `lead.captured` or `call.completed` names a business you have never set up. Send `business.setup_requested` first. Nothing was stored. |
 | `429` | Throttled. Retry with backoff. |
 
 A firewall in front of the API also answers `403` to a body that looks like an attack, such as a website of `javascript:alert(1)`. The request never reaches the API. Check the event's fields against the [API reference](https://api.xapp.ai/partner/docs): websites must be `http` or `https` URLs.
