@@ -4353,14 +4353,14 @@ __metadata:
 
 "@xapp/chat-widget-components@file:./vendor/chat-widget-components::locator=oc-studio-docs%40workspace%3A.":
   version: 1.11.2-alpha.0
-  resolution: "@xapp/chat-widget-components@file:./vendor/chat-widget-components#./vendor/chat-widget-components::hash=3de5f4&locator=oc-studio-docs%40workspace%3A."
+  resolution: "@xapp/chat-widget-components@file:./vendor/chat-widget-components#./vendor/chat-widget-components::hash=bc36f3&locator=oc-studio-docs%40workspace%3A."
   dependencies:
     "@xapp/stentor-chat-widget": "npm:1.11.0"
   peerDependencies:
     react: 16.X
     react-dom: 16.X
     stentor-models: 1.X
-  checksum: 10c0/0ab6373188bf70db7673e164255d8b232e163fdacf794253b399d71f3f91152a96ca427f64f5122f3cbc46464b8ed6c77af145c08a94a61b4e927151619097e7
+  checksum: 10c0/feb82f45954e1f50e2dbf6cec6237bb33b63efc39dc8a47a35ccde70ee31d65cc1e80b687c94876803f9b928bb25d6b1eb2980e92d80c0f94129a052e82f23a8
   languageName: node
   linkType: hard
 
