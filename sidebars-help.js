@@ -58,6 +58,7 @@ const sidebars = {
         "channels/form-widget",
         "channels/intelligent-search",
         "channels/reserve-with-google",
+        "channels/booking-page-trust-signals",
       ],
     },
     {
