@@ -1,0 +1,70 @@
+name: Build and deploy
+
+# Every PR builds the site, so a broken link or a build error fails the PR (onBrokenLinks: throw).
+# A push to main builds it again and publishes it to GitHub Pages: a merge is live within minutes.
+# The live build says which commit it serves at /version.json (plugins/build-marker).
+on:
+  pull_request:
+    branches: ["main"]
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deploy at a time, and a newer push supersedes a queued one.
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      # Before setup-node, so its yarn cache finds the repo's pinned Yarn.
+      - run: corepack enable
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: yarn
+      - run: yarn install --immutable
+      - run: yarn test
+      # Docusaurus turns its "partial files should not contain front matter" warning into an error
+      # when CI is set. The agent install partials (help/install/_agent-partials) carry a title in
+      # front matter on purpose (plugins/install-guides reads it), so build as a local build would.
+      # Broken links still fail the build: that is onBrokenLinks in docusaurus.config.js.
+      - run: yarn build
+        env:
+          CI: ""
+      # Only main is ever published, whatever started the run.
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: build
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      # "Merged means live": wait until the site's build marker names this commit.
+      - name: Check the live site serves this commit
+        run: |
+          for i in $(seq 1 30); do
+            live=$(curl -fsS "https://documentation.xapp.ai/version.json?t=$(date +%s)" | jq -r .commit || true)
+            if [ "$live" = "$GITHUB_SHA" ]; then echo "live: $live"; exit 0; fi
+            echo "live is ${live:-unreadable}, waiting for $GITHUB_SHA"; sleep 10
+          done
+          echo "::error::documentation.xapp.ai does not serve $GITHUB_SHA after 5 minutes"; exit 1

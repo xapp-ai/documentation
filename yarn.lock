@@ -4351,16 +4351,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@xapp/chat-widget-components@npm:1.11.2-alpha.0":
+"@xapp/chat-widget-components@file:./vendor/chat-widget-components::locator=oc-studio-docs%40workspace%3A.":
   version: 1.11.2-alpha.0
-  resolution: "@xapp/chat-widget-components@npm:1.11.2-alpha.0"
+  resolution: "@xapp/chat-widget-components@file:./vendor/chat-widget-components#./vendor/chat-widget-components::hash=bc36f3&locator=oc-studio-docs%40workspace%3A."
   dependencies:
     "@xapp/stentor-chat-widget": "npm:1.11.0"
   peerDependencies:
     react: 16.X
     react-dom: 16.X
     stentor-models: 1.X
-  checksum: 10c0/b0e1550861e13bf3bc753c2e0136afa600c89b7dba8aa489066cb96785224a3ba883d7c91c8a6dfe51412c4e3d0b7f410a988245a21483badcbdce781216779a
+  checksum: 10c0/feb82f45954e1f50e2dbf6cec6237bb33b63efc39dc8a47a35ccde70ee31d65cc1e80b687c94876803f9b928bb25d6b1eb2980e92d80c0f94129a052e82f23a8
   languageName: node
   linkType: hard
 
@@ -10173,7 +10173,7 @@ __metadata:
     "@types/react-helmet": "npm:6.1.11"
     "@types/react-router-dom": "npm:5.3.3"
     "@xapp/chat-widget": "npm:1.115.1"
-    "@xapp/chat-widget-components": "npm:1.11.2-alpha.0"
+    "@xapp/chat-widget-components": "file:./vendor/chat-widget-components"
     clsx: "npm:2.1.1"
     react: "npm:19.2.0"
     react-dom: "npm:19.2.0"

@@ -33,6 +33,8 @@ module.exports = {
   plugins: [
     "./plugins/inject-widget",
     "./plugins/install-guides",
+    // /version.json + <meta name="docs-build">: which commit the live site serves.
+    "./plugins/build-marker",
     [
       "@docusaurus/plugin-content-docs",
       // This is to support the advanced documentation

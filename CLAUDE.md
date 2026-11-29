@@ -14,7 +14,7 @@ This is a Docusaurus 2 documentation site for XAPP AI's Optimal Conversation Stu
 - `yarn serve` - Serve the built site locally
 
 ### Deployment
-- `yarn deploy` - Deploy to GitHub Pages (requires GIT_USER environment variable)
+- A merge to `main` publishes the site: `.github/workflows/deploy.yml` builds every PR and deploys `main` to GitHub Pages. There is no manual deploy. The live build's commit is at https://documentation.xapp.ai/version.json.
 
 ## Architecture Overview
 
@@ -40,7 +40,7 @@ The project includes custom plugins in the `plugins/` directory:
 ### Widget Integration
 The site integrates XAPP AI widgets:
 - Chat widget (`@xapp/chat-widget`)
-- Widget components (`@xapp/chat-widget-components`)
+- Widget components (`@xapp/chat-widget-components`), vendored under `vendor/chat-widget-components` because it is not public on npm
 
 ### Custom Theme Components
 Custom React components and theme overrides are located in:
