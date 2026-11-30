@@ -1,0 +1,17 @@
+# Line endings: stored as LF, checked out as LF, on every machine and whatever
+# core.autocrlf says. Before this file, nine files were CRLF and the rest LF. An
+# edit by any tool that writes LF rewrote a CRLF file whole, so a 5-line change
+# showed as 120 (#291, fixed by #292).
+# git diff --ignore-space-at-eol shows the one-time renormalization as empty.
+* text=auto eol=lf
+
+# Binary: never converted, never diffed as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
