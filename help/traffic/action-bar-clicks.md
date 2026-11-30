@@ -36,7 +36,7 @@ Each row is one button:
 
 ## Good to know
 
-- **Device filter.** When you choose a device in the **Device** filter, the table counts only clicks made on that kind of device.
-- **When counting starts.** Clicks are counted from the day your site runs the chat widget version that reports them. Earlier dates show no clicks.
+- **Device filter.** When you choose a device in the [Device filter](/help/traffic/filter-by-device), the table counts only clicks made on that kind of device.
+- **When counting starts.** Clicks are counted from the day your site runs chat widget version 1.116.0 or later. Earlier dates show no clicks.
 - **Privacy.** Only which button was clicked is recorded. No phone number, email address or anything a visitor typed is kept with a click.
 - **People only.** Clicks by AI agents and crawlers are left out.
