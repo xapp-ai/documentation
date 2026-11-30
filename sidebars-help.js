@@ -18,6 +18,11 @@ const sidebars = {
     },
     {
       type: "category",
+      label: "Traffic",
+      items: ["traffic/filter-by-device"],
+    },
+    {
+      type: "category",
       label: "Installation Guides",
       // Same order as help/install.md: WordPress (featured), site builders A–Z, hosted pages, then developer guides
       items: [
