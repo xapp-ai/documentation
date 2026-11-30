@@ -19,7 +19,7 @@ const sidebars = {
     {
       type: "category",
       label: "Traffic",
-      items: ["traffic/filter-by-device"],
+      items: ["traffic/filter-by-device", "traffic/action-bar-clicks"],
     },
     {
       type: "category",
