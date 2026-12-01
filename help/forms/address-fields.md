@@ -12,11 +12,11 @@ When your booking form asks for an address, the address field suggests matching 
 ## Configure an address field
 
 1. In Studio, open your app and go to **Settings → Bookings & Availability**.
-2. In **Gathered Fields**, find the **Address** row and click its configuration (or the edit icon).
+2. In **Gathered Fields**, find the **ADDRESS** row and click the edit icon in its **Options** column.
 3. Set the options below and click **Done**.
 4. Click **Save** at the top of the page.
 
-If your app uses a custom form, these fields can't be edited here.
+If your app uses a custom form, these fields can't be edited here. Contact [support](/help/support) to change an address field on a custom form.
 
 ## Address suggestions country
 
@@ -28,7 +28,7 @@ Turn on **Require address selection** when you need an address you can rely on, 
 
 | Setting | What the visitor sees |
 |---------|-----------------------|
-| Off (default) | The visitor can type any address. Suggestions are optional. |
+| Off (default) | Suggestions still appear, but the visitor can ignore them and type any address. |
 | On | The visitor must pick an address from the suggestions. Free-text entry is not allowed. If nothing matches what they typed, the field shows **No locations**. |
 
 The setting is saved with the field. Open the field again at any time to turn it off.
