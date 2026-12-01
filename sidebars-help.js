@@ -1,5 +1,6 @@
 const sidebars = {
   help: [
+    "index",
     "getting-started",
     "studio/getting-started",
     "features",
