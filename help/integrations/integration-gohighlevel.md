@@ -22,7 +22,7 @@ If that sounds like you, send your leads to GoHighLevel with the Webhook integra
 
 ## What you need
 
-- A paid XAPP AI plan (integrations are not available on Starter)
+- A paid XAPP AI plan (see [what each plan includes](/help/channels/widget-settings#plans))
 - Access to **Automation → Workflows** in the GoHighLevel sub-account that should receive the leads
 
 :::note

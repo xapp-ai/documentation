@@ -122,7 +122,7 @@ What each plan includes for the widget and leads. Each paid plan also comes in a
 | [Call Connect](/help/integrations/call-connect) | No | Paid add-on | Paid add-on | Paid add-on |
 | Locations | 1 | No limit | No limit | No limit |
 
-**Free Traffic** shows nothing on your site: the widget only counts visitors, up to 100,000 events a month, with 90 days of history.
+**Free Traffic** is for one location (app) and shows nothing on your site: the widget only counts visitors, up to 100,000 events a month, with 90 days of history.
 
 **Call Connect** isn't part of any plan. Buy it for an app from **Integrations** in Studio (**Add Call Connect**). It's added to your subscription, or bought on its own if the app has none.
 
