@@ -68,6 +68,7 @@ const sidebars = {
       items: [
         /*"channels", */
         "channels/chat-widget",
+        "channels/widget-settings",
         "channels/form-widget",
         "channels/intelligent-search",
         "channels/reserve-with-google",

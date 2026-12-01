@@ -5,7 +5,7 @@ sidebar_label: Search
 
 :::important
 
-Intelligent Search requires the XAPP AI Complete plan or higher.
+Intelligent Search is part of the Pro plan. See [what each plan includes](/help/channels/widget-settings#plans).
 
 :::
 
