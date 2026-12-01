@@ -105,7 +105,7 @@ If the app uses a custom form, it can't be edited here; contact [support](/help/
 
 ## Plans
 
-What each plan includes for the widget and leads. Each paid plan also comes in a ServiceTitan edition that adds the [ServiceTitan](/help/integrations/integration-service-titan) integration and is otherwise the same. To change plans, go to **Upgrade** in Studio.
+What each plan includes for the widget and leads. Each paid plan also comes in a ServiceTitan edition that adds the [ServiceTitan](/help/integrations/integration-service-titan) integration and is otherwise the same. To change plans, go to **Upgrade** in Studio. Prices are on [xapp.ai/pricing](https://xapp.ai/pricing).
 
 | | Free Traffic | Starter | Growth | Pro |
 |---|---|---|---|---|
