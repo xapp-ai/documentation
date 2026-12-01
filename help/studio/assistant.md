@@ -29,7 +29,7 @@ If you are on a page that covers a whole organization, or you have several busin
 Ask where something is, or ask to be taken there:
 
 - "Where do I change my holiday hours?"
-- "Take me to the lead alert settings."
+- "Take me to where I set who gets our lead emails."
 - "Open the leads dashboard for last month."
 - "Show me the urgent leads from Google this week."
 
@@ -53,9 +53,9 @@ The assistant can change these settings for a business:
 
 | What | What you can ask for | Where it is in Studio |
 | --- | --- | --- |
-| Holidays and days off | Close or stay open on a holiday every year, and add or remove specific days off. | Settings, **Holidays & Time Off** |
-| Business hours | The days of the week you are open, and the arrival windows offered on those days. | Settings, **Availability** |
-| Lead email recipients | Add or remove the email addresses that receive your lead emails. | Settings, **Lead Alerts** |
+| Holidays and days off | Close or stay open on a holiday every year, and add or remove specific days off. | Settings, [**Holidays & Time Off**](/help/availability/holidays-and-time-off) |
+| Business hours | The days of the week you are open, and the arrival windows offered on those days. | Settings, **Bookings & Availability** |
+| Lead email recipients | Add or remove the email addresses that receive your lead emails. | Settings, **General**, under **Lead Destinations** |
 
 For example:
 
@@ -66,7 +66,7 @@ For example:
 
 ### Every change is shown to you first
 
-The assistant never changes a setting straight away. It first shows you exactly what would change and asks whether to apply it. Nothing is saved until you answer yes in your next message. If you say no, or ask for something different, nothing changes.
+The assistant never changes a setting straight away. It first shows you exactly what would change and asks whether to apply it. Nothing is saved until you answer yes in your next message. If you say no, nothing changes. If you ask for something different, it shows you the new change and asks again.
 
 If the page for that setting is open beside the conversation, it updates to show the change once it has been applied.
 
@@ -75,7 +75,7 @@ If the page for that setting is open beside the conversation, it updates to show
 - **Hours that differ by day.** The same arrival windows apply to every day you are open. The assistant can change the days and the windows, and tells you when what you asked for cannot be saved.
 - **Leave nobody receiving leads.** It will not remove the last email address that receives your leads. To replace an address, ask it to add the new one and remove the old one together.
 - **Guess an email address.** It only uses an address you typed in the conversation.
-- **Text alerts.** The phone number for text alerts is changed on the **Lead Alerts** page.
+- **Text alerts.** It changes who receives lead emails, not text alerts.
 
 ## What you are allowed to change
 
