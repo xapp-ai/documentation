@@ -3,10 +3,6 @@ title: Address Fields
 sidebar_label: Address Fields
 ---
 
-:::info Beta
-The **Require address selection** option is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
-:::
-
 When your booking form asks for an address, the address field suggests matching addresses as the visitor types. You can choose which country the suggestions come from, and whether the visitor must pick one of them.
 
 ## Configure an address field
@@ -24,6 +20,10 @@ If your app uses a custom form, these fields can't be edited here. Contact [supp
 
 ## Require address selection
 
+:::info Beta
+The **Require address selection** option is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
+:::
+
 Turn on **Require address selection** when you need an address you can rely on, for example to send a technician or check a service area.
 
 | Setting | What the visitor sees |
@@ -31,4 +31,4 @@ Turn on **Require address selection** when you need an address you can rely on, 
 | Off (default) | Suggestions still appear, but the visitor can ignore them and type any address. |
 | On | The visitor must pick an address from the suggestions. Free-text entry is not allowed. If nothing matches what they typed, the field shows **No locations**. |
 
-The setting is saved with the field. Open the field again at any time to turn it off.
+The setting is saved with the field and applies to visitors from then on; addresses already collected are not changed. Open the field again at any time to turn it off.
