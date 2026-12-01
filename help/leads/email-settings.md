@@ -24,8 +24,8 @@ The section covers every business you can see in every organization you belong t
 | Lead alerts | The alert described in [Lead Alerts](/help/leads/lead-alerts). |
 | Weekly lead summary | A weekly summary of a business's leads. |
 | Monthly lead summary | A monthly summary of a business's leads. |
-| Weekly traffic summary | The Monday email about a website's visitors: for a business on the free Traffic plan, or an agency's summary of its clients. |
-| Availability check-in | The email that asks you to confirm your hours and holidays. See [Availability Check-In](/help/availability/availability-check-in). |
+| Weekly traffic summary | The weekly email about a website's visitors, sent on Monday morning in the business's own time zone: for a business on the free Traffic plan, or an agency's summary of its clients. |
+| Availability check-in | The email, sent now and then ahead of holidays, that asks you to confirm your hours and days off. See [Availability Check-In](/help/availability/availability-check-in). |
 | Monthly recap | One email at the start of each month about the month before. See [Monthly Recap](/help/leads/monthly-recap). |
 
 ## What each status means

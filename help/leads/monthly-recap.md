@@ -29,7 +29,7 @@ Months are cut in each business's own time zone, the way its dashboard cuts them
 
 **New in Studio.** Up to three features released during the month, each with one sentence and a **Try it** link that opens the feature in Studio.
 
-**Next month's availability.** A button for each business you can edit that opens its [availability check-in](/help/availability/availability-check-in), so you can add days off, holidays or changed hours before the month starts. Where the check-in is turned on for your organization and your email address is verified, the button signs you in: it works once and expires after 72 hours. Otherwise it opens the page and asks you to sign in.
+**Next month's availability.** A button for each business you can edit that opens its [availability check-in](/help/availability/availability-check-in), so you can add days off, holidays or changed hours before the month starts. When your email address is verified and you sign in to Studio with it, the button signs you in: it works once and expires after 72 hours. Otherwise it opens the page and asks you to sign in.
 
 ## How the summary is written
 
@@ -41,7 +41,7 @@ The opening summary is written by AI from your own numbers. Everything else in t
 
 ## When it arrives
 
-From the morning of the 1st of the month, US Eastern time. If a send fails it is tried again, up to the end of the 3rd. You get at most one recap per month.
+In the first days of the month: from 9:00 AM US Eastern time on the 1st, and if a send fails it is tried again up to the end of the 3rd. You get at most one recap per month.
 
 No recap is sent for a month in which none of your businesses had a lead or a website visitor, in that month or the one before.
 
