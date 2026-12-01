@@ -67,7 +67,7 @@ Spam and wrong numbers change nothing. When the business answered Call Connect's
 - They only move a lead forward through the stages, never back. Lost is the exception: it can follow any stage that is still open.
 - They never move a lead out of **Won** or **Lost**.
 - They never change a field that you or XAPP Analyst set. Once you set a lead's stage or a value by hand, that field is yours.
-- Acquisition costs are only ever entered by you or XAPP Analyst.
+- They never set acquisition costs: you or XAPP Analyst enter those.
 
 ### See who changed a stage
 
