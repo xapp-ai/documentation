@@ -93,6 +93,7 @@ const sidebars = {
         "integrations/integration-serviceminder",
         "integrations/integration-meta",
         "integrations/integration-lacrm",
+        "integrations/integration-webhook",
         "integrations/integration-zapier",
         "integrations/integration-gohighlevel",
         "integrations/integration-ga4",
