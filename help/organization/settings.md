@@ -21,21 +21,21 @@ Every setting is edited in place and saved by itself:
 2. Click **Save** to keep the change. A message confirms it, or says why it could not be saved. A change that could not be saved stays in the field so you can correct it.
 3. Click **Cancel** to put the setting back to what was last saved. Nothing is sent.
 
-Changing one setting never saves another. If you leave the page with a change you have not saved, Studio asks you first.
+Changing one setting never saves another. If you leave the page with a change you have not saved, a browser prompt asks whether you want to leave and lose it.
 
 ## General
 
 - **Name**: what your organization is called across Studio and in the emails sent for it. After you save, the new name shows at the top of the page. A name cannot be empty.
 - **Icon**: a square image, at least 250 by 250 pixels. Click **Add icon** or **Change icon** to upload one; you see a preview before you save. **Remove icon** takes it away once you save.
 - **Beta features**: features that are still being built, turned on for this organization only. Tick or untick one, then save. If the page has been open for a while, reload it before changing these, so you save the current list.
-- **Advanced**: **Edit as JSON** opens the whole organization as JSON, for the rare setting that has no field. Nothing changes until you close the editor and click **Save**.
+- **Advanced**: **Edit as JSON** opens the whole organization as JSON, for the rare setting that has no field. Nothing changes until you close the editor and click **Save**. Because the JSON holds every setting, it and the fields above are edited one at a time: the fields are held while a JSON edit is unsaved, and **Edit as JSON** is held while a field is.
 
 ## Billing
 
 - **Billing type**, **Billing partner** and **Studio tier**: how your organization is billed and the plan it is on. These are set by XAPP. Contact [support](/help/support) to change them.
 - **Contacts this billing period**: the contacts counted so far in the current period, out of the number your plan includes.
 - **Payment method**: the card on file, with **Update Card** to replace it. When there is none, the section says **No payment method on file** and offers **Add Credit Card**.
-- **Questions about billing**: write your question and click **Contact us** to send it to our team from your email program.
+- **Questions about billing**: write your question and click **Contact us**. This opens a draft addressed to our team in your email program, with your question in it; the message is sent when you send that email.
 
 To change or cancel your subscription, see [How do I update my subscription?](/help/faqs/how-do-i-update-my-subscription) and [How do I cancel my subscription?](/help/faqs/how-do-i-cancel-my-subscription).
 
@@ -52,4 +52,4 @@ The partner API's address, reference and guides are on the **Developer Tools** p
 
 **Delete organization** removes the organization and makes it inaccessible to everyone in it. This cannot be undone.
 
-An organization can only be deleted once it has no apps, so [delete its apps](/help/faqs/how-do-i-delete-my-app) first. Studio then asks you to confirm before anything is deleted. See [How do I delete my organization?](/help/faqs/how-do-i-delete-my-organization).
+An organization can only be deleted once it has no apps, so [delete its apps](/help/faqs/how-do-i-delete-my-app) first. Clicking **Delete organization** opens a confirmation dialog, and nothing is deleted until you confirm there. See [How do I delete my organization?](/help/faqs/how-do-i-delete-my-organization).
