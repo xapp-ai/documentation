@@ -15,7 +15,7 @@ const sidebars = {
       type: "category",
       label: "Analyst",
       link: { type: "doc", id: "analyst" },
-      items: ["analyst/getting-access", "analyst/sample-queries"],
+      items: ["analyst/getting-access", "analyst/sample-queries", "analyst/update-availability"],
     },
     {
       type: "category",
@@ -56,6 +56,11 @@ const sidebars = {
         "install/angular",
         "install/svelte",
       ],
+    },
+    {
+      type: "category",
+      label: "Availability",
+      items: ["availability/holidays-and-time-off", "availability/availability-check-in"],
     },
     {
       type: "category",
