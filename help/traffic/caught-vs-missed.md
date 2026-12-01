@@ -5,7 +5,7 @@ description: How many visitors XAPP caught who would likely have slipped away, h
 ---
 
 :::info Beta
-Caught vs missed and the Report page are part of the **Reports** beta, together with [CSV download and share links](/help/traffic/overview#download-a-csv-and-share-the-report) and [agent readiness](/help/traffic/agent-readiness). Reports is turned on account by account, all of it at once. Contact [support](/help/support) to have it enabled.
+Caught vs missed and the Report page are part of the **Reports** beta, together with [CSV download and share links](/help/traffic/#download-a-csv-and-share-the-report) and [agent readiness](/help/traffic/agent-readiness). Reports is turned on account by account, all of it at once. Contact [support](/help/support) to have it enabled.
 :::
 
 **Caught vs missed** puts two numbers side by side on the Traffic page: the people XAPP's chat, form or booking page caught who would likely have slipped away without it, and the people who showed they meant business and still left without getting in touch. It is for businesses that run XAPP's chat, form or booking page.

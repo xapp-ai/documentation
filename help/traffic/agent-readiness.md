@@ -5,7 +5,7 @@ description: See how AI agents get on when they try to book you, and check wheth
 ---
 
 :::info Beta
-Agent readiness is part of the **Reports** beta, together with the [Report page and caught vs missed](/help/traffic/caught-vs-missed) and [CSV download and share links](/help/traffic/overview#download-a-csv-and-share-the-report). Reports is turned on account by account, all of it at once. Contact [support](/help/support) to have it enabled.
+Agent readiness is part of the **Reports** beta, together with the [Report page and caught vs missed](/help/traffic/caught-vs-missed) and [CSV download and share links](/help/traffic/#download-a-csv-and-share-the-report). Reports is turned on account by account, all of it at once. Contact [support](/help/support) to have it enabled.
 :::
 
 More people now ask an AI assistant, such as ChatGPT or Claude, to find a business and book it for them. The assistant then opens a browser and works through your website on that person's behalf. **Agent readiness** shows two things: how those AI agents got on when they tried to book you, and whether your website is set up so they can get in and read it.
