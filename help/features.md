@@ -30,6 +30,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | [Chat widget](/help/channels/chat-widget) | Available | An AI assistant on your website that answers questions and captures leads. |
 | [Form widget](/help/channels/form-widget) | Available | A contact and booking form for your website that sends leads to you. |
 | [Intelligent search](/help/channels/intelligent-search) | Available | AI search for your website that answers from your own content. |
+| [Widget settings and plans](/help/channels/widget-settings) | Available | Choose what the widget shows on your site (chat, form, action bar), how it looks, and what each plan includes. |
 
 ## AI
 

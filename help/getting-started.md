@@ -27,6 +27,8 @@ Our paid plans offer functionalities tailored for businesses of all sizes.
 
 - **XAPP AI Book Online** - For small businesses looking to grow their digital footprint with AI — No website required, just a Google Business Profile
 
+See [what each plan includes](/help/channels/widget-settings#plans).
+
 ## Step 2: Installation
 
 After signing up, the next step is to install the XAPP Chat Widget on your website. We have a comprehensive installation guide that covers various platforms.
@@ -35,7 +37,7 @@ After signing up, the next step is to install the XAPP Chat Widget on your websi
 
 ## Next Steps
 
-- Once you have installed the widget, explore the customization options available in your dashboard.
+- Once you have installed the widget, choose what it shows and how it looks on [Widget Settings](/help/channels/widget-settings).
 - For any queries or support needs, our help center and support team are always ready to assist you.
 
 Thank you for choosing XAPP. We're excited to be a part of your journey in enhancing your website's engagement and customer interaction.
