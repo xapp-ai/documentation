@@ -37,11 +37,9 @@ Turning **Send simplified (flat) payload** on or off changes the shape of everyt
 
 **Missed leads?** If your endpoint was down or rejected requests, contact [support](/help/support) with the time range. We can resend leads to the webhook.
 
-## More than one webhook (Beta)
+## More than one webhook
 
 An app can send its leads to more than one webhook, for example one to your CRM and one to a reporting sheet.
-
-This is in beta: contact [support](/help/support) to have it turned on. Without it, **Webhook** leaves the **Add Integration** list once one is connected, and connecting again replaces the existing webhook.
 
 - **Each webhook gets every lead.** There is no routing between them; each one receives its own copy of each lead.
 - Each webhook has its own endpoint, service, headers and payload shape, so one can send the nested payload and another the flat one.

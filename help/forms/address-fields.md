@@ -20,10 +20,6 @@ If your app uses a custom form, these fields can't be edited here. Contact [supp
 
 ## Require address selection
 
-:::info Beta
-The **Require address selection** option is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
-:::
-
 Turn on **Require address selection** when you need an address you can rely on, for example to send a technician or check a service area.
 
 | Setting | What the visitor sees |

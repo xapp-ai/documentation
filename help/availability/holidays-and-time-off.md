@@ -4,17 +4,13 @@ sidebar_label: Holidays & Time Off
 description: Choose the holidays your business is closed every year, add one-off days off, and use the suggested holiday hours read from your website or Google listing.
 ---
 
-:::info Beta
-This feature is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
-:::
-
 **Holidays & Time Off** is where you tell XAPP the days your business is closed, so nobody can book you on them. Holidays you check are blocked in the scheduler every year; time off blocks specific dates.
 
 To open it, go to your app in Studio and choose **Settings → Holidays & Time Off**. Nothing you change here takes effect until you click **Save** at the top of the page.
 
 ## Suggested for you
 
-When holiday suggestions are turned on for your account, a **Suggested for you** block sits above the holiday checklist. It looks at what we read about your business and suggests one of two things.
+A **Suggested for you** block sits above the holiday checklist. It looks at what we read about your business and suggests one of two things.
 
 ### Most businesses: the five common closures
 

@@ -3,10 +3,6 @@ title: Organization Settings
 sidebar_label: Organization Settings
 ---
 
-:::info Beta
-The layout described here is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled. Until then, your organization's settings page holds the same settings in its earlier layout.
-:::
-
 Organization settings hold what applies to your whole organization rather than to one app: its name and icon, how it is billed, a partner's API keys and webhook, and deleting the organization.
 
 To open it, choose your organization in Studio and go to **Settings**. Organization owners and admins can change these settings.

@@ -5,7 +5,7 @@ description: The setup checklist on your business's Home page, the search box fo
 ---
 
 :::info Beta
-The setup nudges, search for organization owners, the Agentic Inbox page and the booking link share section are in beta and are being turned on account by account. Contact [support](/help/support) to have them enabled.
+The setup nudges, search for organization owners and the booking link share section are in beta and are being turned on account by account. Contact [support](/help/support) to have them enabled. The Agentic Inbox is available to every account.
 :::
 
 Studio is where you see your leads and set up how XAPP captures them. This page covers the three things that get a new business going: the **activation checklist**, **universal search** and the **Agentic Inbox**.
