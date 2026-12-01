@@ -14,6 +14,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | --- | --- | --- |
 | [Lead alerts](/help/leads/lead-alerts) | Available | An email when a visitor shares contact details after a subscription ends. |
 | [Lead capture](/help/leads/lead-capture) | Available | Contact details and the request, captured from every conversation and form. |
+| [Lead lifecycle and stages](/help/leads/lead-lifecycle) | Available | Where each lead stands from capture to won or lost, set by you or automatically. |
 | [Revenue and ROI](/help/leads/revenue-and-roi) | Available | Estimated revenue and return from the leads you receive. |
 
 ## Booking

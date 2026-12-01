@@ -18,7 +18,7 @@ The totals appear as a row of cards on your Studio dashboard:
 | **Lead Costs** | The acquisition costs recorded on your leads, plus your XAPP subscription spread across your leads (when a subscription cost is set for your account). |
 | **ROI** | What your leads earned compared with what they cost. Click the info icon next to the number to see exactly how it was worked out. |
 
-The cards follow the dashboard's date range and filters. To see revenue and ROI **by channel or by source**, add a **Channel** or **Referring Source** filter on the dashboard; the cards update to show only the matching leads. You can also filter by lifecycle stage.
+The cards follow the dashboard's date range and filters. To see revenue and ROI **by channel or by source**, add a **Channel** or **Referring Source** filter on the dashboard; the cards update to show only the matching leads. You can also filter by [lifecycle stage](/help/leads/lead-lifecycle).
 
 ## How ROI is calculated
 
