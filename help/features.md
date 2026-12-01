@@ -64,8 +64,10 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | [Jobber](/help/integrations/integration-jobber) | Available | Send leads to Jobber as requests. |
 | [Less Annoying CRM](/help/integrations/integration-lacrm) | Available | Send leads to Less Annoying CRM. |
 | [Meta Conversions API and Pixel](/help/integrations/integration-meta) | Available | Report every lead to your Meta ad account as a Lead conversion, from our server and from hosted form pages, counted once. |
+| [More than one webhook](/help/integrations/integration-webhook#more-than-one-webhook-beta) | Beta | Send each lead to several webhook endpoints, each with its own payload shape. |
 | [ServiceMinder](/help/integrations/integration-serviceminder) | Available | Send leads to ServiceMinder. |
 | [ServiceTitan](/help/integrations/integration-service-titan) | Available | Send leads to ServiceTitan. |
+| [Webhook](/help/integrations/integration-webhook) | Available | Send every lead to any URL as JSON, nested or flat, with the AI analysis and lead origin. |
 | [Zapier](/help/integrations/integration-zapier) | Available | Send leads anywhere Zapier reaches. |
 
 ## Analytics
