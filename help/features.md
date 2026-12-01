@@ -60,9 +60,16 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | [ServiceTitan](/help/integrations/integration-service-titan) | Available | Send leads to ServiceTitan. |
 | [Zapier](/help/integrations/integration-zapier) | Available | Send leads anywhere Zapier reaches. |
 
+## Analytics
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Traffic analytics](/help/traffic/) | Available | Who visits your website (people, AI agents and crawlers), where they came from and what they did. |
+
 ## Partners
 
 | Feature | Status | What it does |
 | --- | --- | --- |
 | [Developer tools and API keys](/docs/partners/partner-api-keys) | Available | API keys for building on Studio. |
+| [Partner API and webhooks](/docs/partners/partner-integration) | Available | Set up and manage businesses from your own platform, and receive their leads by webhook. |
 | [Partner branding](/docs/partners/white-label-branding) | Available | Your own brand on Studio for the businesses you serve. |
