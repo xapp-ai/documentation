@@ -52,16 +52,17 @@ Users are redirected to a custom landing page with your branding, and location. 
 <div style={{width: '50%'}} className="centered-image-container">
 <img src="/img/channel/rwg/reserve-with-google-5.png" alt="Custom landing page"/>
 </div>
+
 ## Choose which form is your Book Online form
 
 :::info Beta
-Choosing the Book Online form is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
+Choosing the Book Online form is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled. Until it is, or while the app has only one form widget, the option below doesn't show.
 :::
 
 The BOOK ONLINE button on Google opens one of your [form widgets](/help/channels/form-widget). Google gets one booking link per location, so only one form widget can be the Book Online form.
 
 - **One form widget.** That form is used. There is nothing to choose.
-- **Several form widgets.** You choose which one. Until you do, the first form widget in your app's channel list is used, usually the oldest one.
+- **Several form widgets.** You choose which one. Until you do, the first form widget in your app's channel list is used.
 
 To choose:
 
