@@ -5,7 +5,7 @@ sidebar_label: Overview
 
 :::important
 
-3rd party integrations are available on all paid tiers, it is not available on Starter.
+3rd party integrations are available on every paid plan. ServiceTitan needs the ServiceTitan edition of your plan. See [what each plan includes](/help/channels/widget-settings#plans).
 
 :::
 

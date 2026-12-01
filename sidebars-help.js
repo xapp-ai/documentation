@@ -1,6 +1,7 @@
 const sidebars = {
   help: [
     "getting-started",
+    "studio/getting-started",
     "features",
     "get-more-leads",
     "get-xapp-ai",
@@ -14,12 +15,18 @@ const sidebars = {
       type: "category",
       label: "Analyst",
       link: { type: "doc", id: "analyst" },
-      items: ["analyst/getting-access", "analyst/sample-queries"],
+      items: ["analyst/getting-access", "analyst/sample-queries", "analyst/update-availability"],
     },
     {
       type: "category",
+      link: { type: "doc", id: "traffic/overview" },
       label: "Traffic",
-      items: ["traffic/filter-by-device", "traffic/action-bar-clicks"],
+      items: ["traffic/filter-by-device", "traffic/action-bar-clicks", "traffic/caught-vs-missed", "traffic/agent-readiness"],
+    },
+    {
+      type: "category",
+      label: "Transcripts",
+      items: ["transcripts/phone-calls"],
     },
     {
       type: "category",
@@ -52,6 +59,11 @@ const sidebars = {
     },
     {
       type: "category",
+      label: "Availability",
+      items: ["availability/holidays-and-time-off", "availability/availability-check-in"],
+    },
+    {
+      type: "category",
       label: "Guides",
       items: ["guides/create-google-business-profile"],
     },
@@ -61,11 +73,17 @@ const sidebars = {
       items: [
         /*"channels", */
         "channels/chat-widget",
+        "channels/widget-settings",
         "channels/form-widget",
         "channels/intelligent-search",
         "channels/reserve-with-google",
         "channels/booking-page-trust-signals",
       ],
+    },
+    {
+      type: "category",
+      label: "Forms",
+      items: ["forms/address-fields"],
     },
     {
       type: "category",
@@ -78,15 +96,23 @@ const sidebars = {
         "integrations/integration-housecall-pro",
         "integrations/integration-fieldpulse",
         "integrations/integration-serviceminder",
+        "integrations/integration-meta",
         "integrations/integration-lacrm",
+        "integrations/integration-webhook",
         "integrations/integration-zapier",
         "integrations/integration-gohighlevel",
+        "integrations/integration-ga4",
       ],
     },
     {
       type: "category",
       label: "Leads",
-      items: ["leads/lead-capture", "leads/revenue-and-roi"],
+      items: ["leads/lead-capture", "leads/lead-lifecycle", "leads/lead-origin", "leads/revenue-and-roi"],
+    },
+    {
+      type: "category",
+      label: "Organization",
+      items: ["organization/settings"],
     },
     "live-chat/overview",
     /*
