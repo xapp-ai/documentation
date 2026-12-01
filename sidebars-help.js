@@ -23,6 +23,11 @@ const sidebars = {
     },
     {
       type: "category",
+      label: "Transcripts",
+      items: ["transcripts/phone-calls"],
+    },
+    {
+      type: "category",
       label: "Installation Guides",
       // Same order as help/install.md: WordPress (featured), site builders A–Z, hosted pages, then developer guides
       items: [
