@@ -112,7 +112,7 @@ const sidebars = {
     {
       type: "category",
       label: "Organization",
-      items: ["organization/settings"],
+      items: ["organization/settings", "organization/agency-client-map"],
     },
     "live-chat/overview",
     /*
