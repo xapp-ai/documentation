@@ -21,7 +21,7 @@ Every request is:
 
 1. In Studio, open the app (location) and go to **Integrations**.
 2. Click **Add Integration** and choose **Webhook**. The **Webhook Setup** dialog opens.
-3. Enter the **Webhook Endpoint URL**. It must start with `http://` or `https://`.
+3. Enter the **Webhook Endpoint URL**. It must start with `http://` or `https://`; use `https://`, because the payload carries the customer's contact details and your headers may carry a token.
 4. Optional: pick a **Service (Optional)**. Set this only when the webhook feeds a platform that you also identify the location by, such as a field service platform with an account or location id. When the service matches the one on the app or on the lead's location, that id is sent as `reference_id` (`referenceId` in the nested payload).
 5. Optional: add **HTTP Headers (Optional, JSON format)** as a JSON object, for example `{"Authorization": "Bearer your-token"}`. Saved headers are never shown again; when you edit the webhook later, leave the box empty to keep them.
 6. Optional: tick **Send simplified (flat) payload** to receive the [flat payload](#flat-payload) instead of the nested one. The dialog shows a short example when it's ticked.
@@ -34,6 +34,8 @@ To change a webhook later, open its card on the **Integrations** page, edit it a
 :::caution Switching payload shape
 Turning **Send simplified (flat) payload** on or off changes the shape of everything the webhook sends. If an automation already reads the nested payload, leave it off, or add a second webhook for the new automation.
 :::
+
+**Missed leads?** If your endpoint was down or rejected requests, contact [support](/help/support) with the time range. We can resend leads to the webhook.
 
 ## More than one webhook (Beta)
 
