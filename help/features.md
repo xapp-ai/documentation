@@ -71,6 +71,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 
 | Feature | Status | What it does |
 | --- | --- | --- |
+| [Caught vs missed and the traffic report](/help/traffic/caught-vs-missed) | Beta | Visitors XAPP caught who would likely have slipped away, those still missed, and the weekly traffic email. |
 | [Traffic analytics](/help/traffic/) | Available | Who visits your website (people, AI agents and crawlers), where they came from and what they did. |
 
 ## Partners
