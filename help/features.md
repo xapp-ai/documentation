@@ -21,6 +21,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 
 | Feature | Status | What it does |
 | --- | --- | --- |
+| [Book Online form choice](/help/channels/reserve-with-google#choose-which-form-is-your-book-online-form) | Beta | Choose which form widget opens from the BOOK ONLINE button on Google. |
 | [Booking page trust signals](/help/channels/booking-page-trust-signals) | Beta | Your Google rating, today's hours and short trust pills above the booking form. |
 | [Reserve with Google](/help/channels/reserve-with-google) | Available | Take bookings from your Google Business Profile. |
 
