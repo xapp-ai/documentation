@@ -15,6 +15,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | [Lead alerts](/help/leads/lead-alerts) | Available | An email when a visitor shares contact details after a subscription ends. |
 | [Lead capture](/help/leads/lead-capture) | Available | Contact details and the request, captured from every conversation and form. |
 | [Lead lifecycle and stages](/help/leads/lead-lifecycle) | Available | Where each lead stands from capture to won or lost, set by you or automatically. |
+| [Lead origin](/help/leads/lead-origin) | Available | Where each lead came from (chat, form, AI agent, partner or phone), in Studio, lead emails and webhooks. |
 | [Revenue and ROI](/help/leads/revenue-and-roi) | Available | Estimated revenue and return from the leads you receive. |
 
 ## Booking
@@ -69,6 +70,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 
 | Feature | Status | What it does |
 | --- | --- | --- |
+| [Caught vs missed and the traffic report](/help/traffic/caught-vs-missed) | Beta | Visitors XAPP caught who would likely have slipped away, those still missed, and the weekly traffic email. |
 | [Traffic analytics](/help/traffic/) | Available | Who visits your website (people, AI agents and crawlers), where they came from and what they did. |
 
 ## Partners
