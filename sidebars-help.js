@@ -21,7 +21,7 @@ const sidebars = {
       type: "category",
       link: { type: "doc", id: "traffic/overview" },
       label: "Traffic",
-      items: ["traffic/filter-by-device", "traffic/action-bar-clicks", "traffic/caught-vs-missed"],
+      items: ["traffic/filter-by-device", "traffic/action-bar-clicks", "traffic/caught-vs-missed", "traffic/agent-readiness"],
     },
     {
       type: "category",
