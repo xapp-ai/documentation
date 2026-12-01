@@ -71,6 +71,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 
 | Feature | Status | What it does |
 | --- | --- | --- |
+| [Availability API](/docs/partners/availability-api) | Available | The arrival windows a business offers, each with a link to book it, for partners and AI agents. |
 | [Developer tools and API keys](/docs/partners/partner-api-keys) | Available | API keys for building on Studio. |
 | [Partner API and webhooks](/docs/partners/partner-integration) | Available | Set up and manage businesses from your own platform, and receive their leads by webhook. |
 | [Partner branding](/docs/partners/white-label-branding) | Available | Your own brand on Studio for the businesses you serve. |
