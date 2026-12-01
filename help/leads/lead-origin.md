@@ -1,7 +1,7 @@
 ---
 title: Lead Origin
 sidebar_label: Lead Origin
-description: The fields that say where each lead came from (chat, form, AI agent, partner or phone), where they show in Studio, how to filter by them, and where they appear in emails and webhooks.
+description: The fields that say where each lead came from (chat, form, AI agent, partner or phone), where they show in Studio (the Source card on a lead), how to filter by them, and where they appear in emails and webhooks.
 ---
 
 Every lead records where it came from: the channel it arrived on, how the person got in touch, whether an AI or a person handled it, and which system captured it. Together these fields are the lead's **origin**. You see them in Studio, you can filter the leads dashboard by them, and they are sent with lead emails and webhooks.
