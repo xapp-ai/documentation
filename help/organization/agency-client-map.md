@@ -8,7 +8,7 @@ description: See every client location on a map, the businesses each one compete
 The Client Map is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
 :::
 
-The **Client Map** is for agencies that keep their client businesses in one organization. It shows where each client is, who it competes with near that location, and gives you one click to the ads a client or a competitor is running on Google and Facebook.
+The **Client Map** is for agency accounts: agencies that keep their client businesses in one organization. Other organizations do not have it. It shows where each client is, who it competes with near that location, and gives you one click to the ads a client or a competitor is running on Google and Facebook.
 
 Open it from **Client Map** in the organization's navigation, or from the **Client Map** link on the **Clients** page.
 
@@ -16,7 +16,7 @@ Open it from **Client Map** in the organization's navigation, or from the **Clie
 
 Each client location is a pin. The list beside the map names every client, with its address.
 
-A client appears under **Not on the map yet** when we do not have coordinates for its location. This is usual for a client that was added recently: the location is read from its Google Business Profile, and that can take a few days. The client's ad links work either way.
+A client appears under **Not on the map yet** when we do not have coordinates for its location. This is usual for a client that was added recently: the location is read from its Google Business Profile, and that can take some time. The client's ad links work either way.
 
 Select a client, on the map or in the list, to see its competitors. **All clients** takes you back to the full list. The address in your browser changes when you select a client, so you can bookmark or share the view of one client with anyone who can open the organization.
 
@@ -24,13 +24,13 @@ Select a client, on the map or in the list, to see its competitors. **All client
 
 For the selected client, the panel lists the businesses that compete with it:
 
-- They are in the **same trade** as the client. The trade is shown beside the count, for example "10 competitors · hvac contractor".
+- They are in the **same trade** as the client. The trade is shown beside the count.
 - They are **near the client's location**. The list is ordered so that closer businesses come first, with well-reviewed businesses moved up: a highly rated company a few miles further away is a competitor your client already knows about.
-- Up to 10 are listed.
+- The list is short on purpose: the nearest and strongest few, not every business in the area.
 
 Each competitor shows:
 
-| | What it means |
+| Line | What it means |
 |---|---|
 | **City, state and distance** | Distance in miles from the client's location. It is left out when the client's own position is not known. |
 | **Rating** | The competitor's Google rating and its number of reviews. |
@@ -39,7 +39,7 @@ Each competitor shows:
 
 Competitors are drawn on the map in a second colour. One with no known position is marked **Not on the map** in the list.
 
-If you see **We don't have competitor data for this location yet**, the client's location has not been analysed yet. Check back in a few days.
+If you see **We don't have competitor data for this location yet**, the client's location has not been analysed yet. Check back later.
 
 ## Ads on Google and Facebook
 
