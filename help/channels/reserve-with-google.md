@@ -52,6 +52,32 @@ Users are redirected to a custom landing page with your branding, and location. 
 <div style={{width: '50%'}} className="centered-image-container">
 <img src="/img/channel/rwg/reserve-with-google-5.png" alt="Custom landing page"/>
 </div>
+## Choose which form is your Book Online form
+
+:::info Beta
+Choosing the Book Online form is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
+:::
+
+The BOOK ONLINE button on Google opens one of your [form widgets](/help/channels/form-widget). Google gets one booking link per location, so only one form widget can be the Book Online form.
+
+- **One form widget.** That form is used. There is nothing to choose.
+- **Several form widgets.** You choose which one. Until you do, the first form widget in your app's channel list is used, usually the oldest one.
+
+To choose:
+
+1. In Studio, open your app and go to **Channels**.
+2. Open the form widget you want customers to see when they click BOOK ONLINE.
+3. At the top of its settings, select **Use this widget for Book Online on Google**. The line below says which widget is the booking channel now, or that none is chosen and which one is used by default.
+4. Click the **Save** icon.
+
+Selecting it on one form widget clears it from the others. To switch to another form, open that form widget, select the option there, and save.
+
+### What changes on Google
+
+After you switch, the BOOK ONLINE button on your Google Business Profile and in Google Maps opens the form you chose, with its questions, fields and styling. Nothing else on your listing changes.
+
+The change is sent to Google with the next daily update, and Google then takes some time to apply it. Allow **up to 24 hours** for the new form to appear, and occasionally longer. Until then, the button keeps opening the previous form, so leave both forms working until you see the new one.
+
 ## Why Use Reserve with Google?
 
 There are several benefits to using Reserve with Google, including but not limited to:
