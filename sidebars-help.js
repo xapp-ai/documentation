@@ -1,6 +1,7 @@
 const sidebars = {
   help: [
     "getting-started",
+    "studio/getting-started",
     "features",
     "get-more-leads",
     "get-xapp-ai",
