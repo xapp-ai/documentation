@@ -9,6 +9,8 @@ The Availability API tells you when a business can come out: the **arrival windo
 * **API reference:** [api.xapp.ai/cms/docs](https://api.xapp.ai/cms/docs)
 * **OpenAPI spec:** [api.xapp.ai/cms/openapi.json](https://api.xapp.ai/cms/openapi.json)
 
+The reference is published with the rest of the XAPP AI content API under `/cms`, and includes the `/availability/v1` routes described here.
+
 ## Basics
 
 | | |
@@ -27,7 +29,7 @@ Send an API key as a bearer token. A [partner key](/docs/partners/partner-api-ke
 | A business's own API key | `read:availability` | The windows and services of that one business. Asking for another business returns `404`. |
 | A search key | `search:availability` | Any eligible business by its id, and the cross-business search. Search keys belong to an organization and are issued by XAPP AI. |
 
-Contact XAPP AI to get a key. Keys created before the Availability API existed don't have the scope and get `403`. Keep keys on your servers. A key's permissions are cached for up to 5 minutes, so a revoked key can keep working for that long.
+Contact [support@xapp.ai](mailto:support@xapp.ai) to get a key. Keys created before the Availability API existed don't have the scope and get `403`. Keep keys on your servers. A key's permissions are cached for up to 5 minutes, so a revoked key can keep working for that long.
 
 ```bash
 curl "https://api.xapp.ai/availability/v1/businesses/$BUSINESS_ID/windows" \
@@ -106,6 +108,8 @@ curl "https://api.xapp.ai/availability/v1/businesses/app-1/windows?from=2026-11-
 | `windows[].remaining` | Bookings left in the window. Present only when the business caps bookings. |
 | `windows[].bookingUrl` | The business's booking form, opened with this window chosen. Send the customer here to book. |
 
+In the example, `KEY` and `PLACE` stand for the business's form widget key and Google place id, which are public values in any booking link.
+
 Windows are sorted by start, then by service. Windows that have started, are in the past, or are full are left out.
 
 ## Services of a business
@@ -135,7 +139,7 @@ Use an `id` as `classId` on the windows request. A business that hasn't set up s
 | `vertical` | The kind of business, such as `plumbing`. |
 | `service`, `classId` | As for one business. |
 | `from`, `to` | As for one business, read in each business's own time zone. |
-| `earliest` | `true` to sort by the soonest window. |
+| `earliest` | `true` to return only each business's soonest window. |
 | `limit` | Results per page, 1 to 100. Defaults to 20. |
 | `cursor` | The `nextCursor` from the previous page. |
 | `origin` | As for one business. |
@@ -160,7 +164,7 @@ Use an `id` as `classId` on the windows request. A business that hasn't set up s
 }
 ```
 
-Results are sorted by earliest window, then distance. `distanceMiles` is present only when you searched by `lat`/`lng`. Only businesses with a verified location are searched, and at most 100 businesses are considered per search.
+Results are sorted by earliest window, then distance. `nextCursor` is left out on the last page. `distanceMiles` is present only when you searched by `lat`/`lng`. Only businesses with a verified location are searched, and at most 100 businesses are considered per search.
 
 Which businesses match a search comes from a search index that updates within moments of a business changing its settings. The windows themselves are always worked out at the time of your request.
 
@@ -206,5 +210,5 @@ Errors from the API have this shape:
 | `401` | No `Authorization: Bearer` header, or the key is not valid or was revoked. The body is `{"message":"Unauthorized"}`. |
 | `403` | The key doesn't have the scope for this endpoint, for example a business key calling search. |
 | `404` | `App not found.` for an unknown business or one your key can't read, or `Availability is not offered for this business.` (see above). |
-| `429` | Too many requests. Back off and retry. |
+| `429` | Too many requests. Wait a second and retry, backing off further if it repeats. |
 | `500` | Something went wrong on our side. Retry later. |
