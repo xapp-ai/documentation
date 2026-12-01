@@ -29,7 +29,7 @@ Ask in your own words, for example:
 - _"When are we closed over the holidays?"_
 - _"What days off do we have coming up?"_
 
-The answer covers one location: the days of the week it takes bookings, the holidays it is closed on every year (with their next dates), the holidays it chose to stay open on, and its upcoming days off. If you have more than one location, name the one you mean, or it uses the location you're focused on.
+The answer covers one location: the days of the week it takes bookings, the holidays it is closed on every year (with their next dates), the holidays it chose to stay open on, and its upcoming days off. If you have more than one location, name the one you mean (for example, _"Am I closed on Christmas at our downtown location?"_), or it uses the location you're focused on.
 
 ## Get suggested holiday hours
 
@@ -41,6 +41,10 @@ Ask _"What holiday hours should we set?"_ or _"Is my availability up to date?"_ 
 A suggestion changes nothing.
 
 ## Change your holiday hours
+
+:::note Not switched on yet
+Changing holiday hours in a conversation is not available yet in XAPP Analyst or the support chat (see [Where it works today](#where-it-works-today)). This section describes how it works once it is. Until then, make changes in [Holidays & Time Off](/help/availability/holidays-and-time-off).
+:::
 
 Ask for the change, for example:
 
