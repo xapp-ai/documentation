@@ -1,0 +1,55 @@
+---
+title: Organization Settings
+sidebar_label: Organization Settings
+---
+
+:::info Beta
+The layout described here is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled. Until then, your organization's settings page holds the same settings in its earlier layout.
+:::
+
+Organization settings hold what applies to your whole organization rather than to one app: its name and icon, how it is billed, a partner's API keys and webhook, and deleting the organization.
+
+To open it, choose your organization in Studio and go to **Settings**. Organization owners and admins can change these settings.
+
+## How the page works
+
+The page opens with your organization's name, followed by four sections: **General**, **Billing**, **Partner API & webhooks** and **Danger zone**.
+
+Every setting is edited in place and saved by itself:
+
+1. Change the setting. **Save** and **Cancel** appear under it.
+2. Click **Save** to keep the change. A message confirms it, or says why it could not be saved. A change that could not be saved stays in the field so you can correct it.
+3. Click **Cancel** to put the setting back to what was last saved. Nothing is sent.
+
+Changing one setting never saves another. If you leave the page with a change you have not saved, Studio asks you first.
+
+## General
+
+- **Name**: what your organization is called across Studio and in the emails sent for it. After you save, the new name shows at the top of the page. A name cannot be empty.
+- **Icon**: a square image, at least 250 by 250 pixels. Click **Add icon** or **Change icon** to upload one; you see a preview before you save. **Remove icon** takes it away once you save.
+- **Beta features**: features that are still being built, turned on for this organization only. Tick or untick one, then save. If the page has been open for a while, reload it before changing these, so you save the current list.
+- **Advanced**: **Edit as JSON** opens the whole organization as JSON, for the rare setting that has no field. Nothing changes until you close the editor and click **Save**.
+
+## Billing
+
+- **Billing type**, **Billing partner** and **Studio tier**: how your organization is billed and the plan it is on. These are set by XAPP. Contact [support](/help/support) to change them.
+- **Contacts this billing period**: the contacts counted so far in the current period, out of the number your plan includes.
+- **Payment method**: the card on file, with **Update Card** to replace it. When there is none, the section says **No payment method on file** and offers **Add Credit Card**.
+- **Questions about billing**: write your question and click **Contact us** to send it to our team from your email program.
+
+To change or cancel your subscription, see [How do I update my subscription?](/help/faqs/how-do-i-update-my-subscription) and [How do I cancel my subscription?](/help/faqs/how-do-i-cancel-my-subscription).
+
+## Partner API & webhooks
+
+This section is for white-label partners who set up and manage their businesses from their own system. For any other organization it says **This organization is not a partner**.
+
+- **Partner API keys**: create a key for your system and revoke one you no longer use. A new key is shown once, when it is created, so copy it then. See [Partner API keys](/docs/partners/partner-api-keys).
+- **Webhook**: the https address where XAPP sends events about your businesses, such as setup completed, live, and status changes. Enter the address and click **Save**. Once a webhook is set you can **Send a test event**, **Rotate secret** or **Delete webhook**. The signing secret is shown once, when it is made or rotated.
+
+The partner API's address, reference and guides are on the **Developer Tools** page, linked from the bottom of this section. See the [partner integration guide](/docs/partners/partner-integration).
+
+## Danger zone
+
+**Delete organization** removes the organization and makes it inaccessible to everyone in it. This cannot be undone.
+
+An organization can only be deleted once it has no apps, so [delete its apps](/help/faqs/how-do-i-delete-my-app) first. Studio then asks you to confirm before anything is deleted. See [How do I delete my organization?](/help/faqs/how-do-i-delete-my-organization).

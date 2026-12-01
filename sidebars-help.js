@@ -88,6 +88,11 @@ const sidebars = {
       label: "Leads",
       items: ["leads/lead-capture", "leads/revenue-and-roi"],
     },
+    {
+      type: "category",
+      label: "Organization",
+      items: ["organization/settings"],
+    },
     "live-chat/overview",
     /*
     {
