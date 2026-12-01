@@ -24,6 +24,8 @@ Under the number, Studio says how many of the caught visits would likely have sl
 | **On a weekend** | The visit began on a Saturday or Sunday. |
 | **No other way in** | The visitor made no other contact: no tap on a phone number, no submit of the business's own form, no booking on another scheduler. |
 
+A caught visit that also tapped your phone number or sent your own website's form does not count under **No other way in**: that visitor had another way to reach you.
+
 A visit with several reasons counts once in the total and once under each of its reasons.
 
 ## Still missed
@@ -71,7 +73,7 @@ The dates are kept in the page's address, so a link you copy or bookmark opens t
 ## The weekly traffic email
 
 :::info Beta
-The weekly traffic email is in beta.
+The weekly traffic email is in beta. It does not need the Report beta: it goes to the people listed under **Who gets it** without being turned on.
 :::
 
 A short email arrives every Monday morning with the week before: how many people visited, how many tried to reach the business, and how many slipped away. It is built for owners who do not sign in to Studio every week.
