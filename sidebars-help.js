@@ -74,6 +74,11 @@ const sidebars = {
     },
     {
       type: "category",
+      label: "Forms",
+      items: ["forms/address-fields"],
+    },
+    {
+      type: "category",
       label: "Integrations",
       items: [
         "integrations",
