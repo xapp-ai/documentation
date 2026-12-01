@@ -80,6 +80,7 @@ const sidebars = {
       label: "Partners",
       items: [
         "partners/partner-integration",
+        "partners/availability-api",
         "partners/partner-api-keys",
         "partners/partner-tools",
         "partners/white-label-branding",
