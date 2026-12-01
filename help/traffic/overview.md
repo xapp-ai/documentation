@@ -7,7 +7,7 @@ description: See who visits your website, people, AI agents and crawlers, where 
 
 The **Traffic** page shows who visits your website: the people, the AI agents browsing for a person, and the crawlers. For each it shows where they came from, the pages they loaded, the devices they used, and how many of them sent a form or a chat.
 
-The counts come from your XAPP widget. Every page that loads the widget reports its visit, so the page sees the pages where your widget is installed.
+The counts come from your XAPP widget: every page that loads the widget reports its visit, so Traffic covers only the pages where your widget is installed.
 
 ## Open the Traffic page
 
@@ -127,7 +127,7 @@ To make a link:
 
 The same window lists every link made for the location with when it was created, when it expires and whether it is **Active**, **Expired** or **Revoked**. To stop a link working, click **Revoke** next to it. A revoked or expired link opens a page that says the link isn't available.
 
-A location can have up to 20 active links at once. Only people who can change the location in Studio can make or revoke its links.
+The report shows everything on the location's Traffic page, including visitors' cities, traffic sources and the pages they visited, so share a link only with people who should see that. A location can have up to 20 active links at once. Only people who can change the location in Studio can make or revoke its links.
 
 ## Related
 
