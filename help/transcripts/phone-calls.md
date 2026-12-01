@@ -39,7 +39,7 @@ A call that captured a lead also appears on the **Leads** page, where the lead c
 
 ## Checking for missed leads
 
-Look down the **Lead** column for calls marked **No lead** and read the ones whose summary or outcome sounds like a customer asking for work. If the caller asked for a quote, a visit or a booking and the call shows **No lead**, tell [support](/help/support) which call it was so the analysis can be reviewed.
+Look down the **Lead** column for calls marked **No lead** and read the ones whose summary or outcome sounds like a customer asking for work. If the caller asked for a quote, a visit or a booking and the call shows **No lead**, send [support](/help/support) the date and time of the call, as shown in the **When** column, so the analysis can be reviewed.
 
 ## Good to know
 
