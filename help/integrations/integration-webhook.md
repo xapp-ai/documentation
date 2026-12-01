@@ -41,13 +41,13 @@ Turning **Send simplified (flat) payload** on or off changes the shape of everyt
 
 An app can send its leads to more than one webhook, for example one to your CRM and one to a reporting sheet.
 
+This is in beta: contact [support](/help/support) to have it turned on. Without it, **Webhook** leaves the **Add Integration** list once one is connected, and connecting again replaces the existing webhook.
+
 - **Each webhook gets every lead.** There is no routing between them; each one receives its own copy of each lead.
 - Each webhook has its own endpoint, service, headers and payload shape, so one can send the nested payload and another the flat one.
 - Each webhook has its own card on the **Integrations** page, labelled with its service, or with the endpoint's host name when it has no service. Edit or disconnect a webhook from its own card.
 
 To add another webhook, click **Add Integration** on the **Integrations** page, choose **Webhook** again and connect it as above.
-
-This is in beta. Without it, **Webhook** leaves the **Add Integration** list once one is connected, and connecting again replaces the existing webhook. Contact [support](/help/support) to have it turned on.
 
 ## Two payload shapes
 
