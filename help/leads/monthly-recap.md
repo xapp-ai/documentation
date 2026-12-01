@@ -16,7 +16,7 @@ It is optional and starts off. See [Turn it on](#turn-it-on).
 
 **An opening summary.** Two or three sentences on the month: how many web and chat leads arrived, how that compares with the month before, and one or two supporting facts.
 
-**Each business's numbers.** Businesses are listed with the most leads first. The first five are shown in full; any others are counted, with a link to see them in Studio. For each business:
+**Each business's numbers.** Businesses are listed with the most leads first. Up to five that had a lead in the month or the one before are shown in full; any others are counted, with a link to see them in Studio. For each business shown:
 
 - **Leads** for the month, with the change against the calendar month before.
 - **High-value leads.**
