@@ -46,7 +46,7 @@ In the **Leads** list, the icon on each row shows the channel. Leads from AI age
 
 ### On the Leads Dashboard
 
-The **Leads Dashboard** has a chart for each origin field: **Contact Method**, **Agent Type**, **Capture Platform**, **Source System** and **Capture Surface**. Here the values are written out, for example **XAPP AI**, **Chat**, **Form**, **MCP** or **Self Serve**.
+The **Leads Dashboard** has a chart for each origin field: **Contact Method**, **Agent Type**, **Capture Platform**, **Source System** and **Capture Surface**. Here the values are written out: dashes and underscores become spaces and each word is capitalized, so `self_serve` shows as **Self Serve**, `partner-api` as **Partner Api** and `xapp-ai` as **XAPP AI**. A few have their own names: `chat-widget` and `widget` show as **Chat**, `form-widget` as **Form**, `mcp` as **MCP** and `webmcp` as **WebMCP**.
 
 ## Filter the dashboard by origin
 
@@ -60,7 +60,7 @@ You can combine an origin filter with the filters in **Add Filter**, such as Cha
 
 **Lead notification emails.** Each origin field that has a value is listed with the lead's other details, under the same names as in Studio: Contact method, Agent type, Source system, Capture surface, Capture platform, UTM source, UTM medium and UTM campaign.
 
-**Webhooks.** A [webhook](/docs/partners/partner-integration) payload carries the origin in a `taxonomy` object, with only the fields that have a value. It is left out when the lead has none:
+**Webhooks.** The lead payload sent by a Webhook integration (set up under **Integrations** in Studio) carries the origin in a `taxonomy` object, with only the fields that have a value. It is left out when the lead has none:
 
 ```json
 "taxonomy": {
