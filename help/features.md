@@ -74,6 +74,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 
 | Feature | Status | What it does |
 | --- | --- | --- |
+| [Agent readiness](/help/traffic/agent-readiness) | Beta | How AI agents get on when they try to book you, and whether your website lets them in. |
 | [Caught vs missed and the traffic report](/help/traffic/caught-vs-missed) | Beta | Visitors XAPP caught who would likely have slipped away, those still missed, and the weekly traffic email. |
 | [Traffic analytics](/help/traffic/) | Available | Who visits your website (people, AI agents and crawlers), where they came from and what they did. |
 
