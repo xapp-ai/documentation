@@ -59,6 +59,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | [Housecall Pro](/help/integrations/integration-housecall-pro) | Available | Send leads to Housecall Pro. |
 | [Jobber](/help/integrations/integration-jobber) | Available | Send leads to Jobber as requests. |
 | [Less Annoying CRM](/help/integrations/integration-lacrm) | Available | Send leads to Less Annoying CRM. |
+| [Meta Conversions API and Pixel](/help/integrations/integration-meta) | Available | Report every lead to your Meta ad account as a Lead conversion, from our server and from hosted form pages, counted once. |
 | [ServiceMinder](/help/integrations/integration-serviceminder) | Available | Send leads to ServiceMinder. |
 | [ServiceTitan](/help/integrations/integration-service-titan) | Available | Send leads to ServiceTitan. |
 | [Zapier](/help/integrations/integration-zapier) | Available | Send leads anywhere Zapier reaches. |

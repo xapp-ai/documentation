@@ -90,6 +90,7 @@ const sidebars = {
         "integrations/integration-housecall-pro",
         "integrations/integration-fieldpulse",
         "integrations/integration-serviceminder",
+        "integrations/integration-meta",
         "integrations/integration-lacrm",
         "integrations/integration-zapier",
         "integrations/integration-gohighlevel",
