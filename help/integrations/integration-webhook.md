@@ -130,7 +130,7 @@ These are worked out for you, not copied as-is. See [Default field mappings](#de
 
 ### Lead origin
 
-Where the lead came from and how it was captured. The values are explained on [Lead Origin](https://documentation.xapp.ai/help/leads/lead-origin).
+Where the lead came from and how it was captured. The values are explained on [Lead Origin](/help/leads/lead-origin).
 
 | Key | What it holds |
 |---|---|
@@ -260,7 +260,7 @@ The nested payload is the default, and what every webhook connected before the f
 | `lead.__fields` | The same `fields` as one object, keys in camelCase, which is easier to map than the array |
 | `extras` | The tracking values the widget passed along, such as UTM tags |
 | `aiAnalysis` | The AI analysis, with the same values as the flat [AI analysis](#ai-analysis) keys in camelCase (`formHelpType`, `jobType`, ...). Left out when the lead wasn't analyzed |
-| `taxonomy` | The [lead origin](https://documentation.xapp.ai/help/leads/lead-origin) fields that have a value: `contactMethod`, `agentType`, `sourceSystem`, `captureSurface`, `capturePlatform`, `utmSource`, `utmMedium`, `utmCampaign`. Left out when the lead has none |
+| `taxonomy` | The [lead origin](/help/leads/lead-origin) fields that have a value: `contactMethod`, `agentType`, `sourceSystem`, `captureSurface`, `capturePlatform`, `utmSource`, `utmMedium`, `utmCampaign`. Left out when the lead has none |
 
 Keys without a value are left out rather than sent as `null`.
 
