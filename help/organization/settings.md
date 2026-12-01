@@ -23,7 +23,7 @@ Changing one setting never saves another. If you leave the page with a change yo
 
 - **Name**: what your organization is called across Studio and in the emails sent for it. After you save, the new name shows at the top of the page. A name cannot be empty.
 - **Icon**: a square image, at least 250 by 250 pixels. Click **Add icon** or **Change icon** to upload one; you see a preview before you save. **Remove icon** takes it away once you save.
-- **Beta features**: features that are still being built, turned on for this organization only. Tick or untick one, then save. If the page has been open for a while, reload it before changing these, so you save the current list.
+- **Beta features**: features that are still being built, turned on for this organization only. They are grouped by area (**Reports**, **Agency**, **Getting started** and **Help**), and each one shows a short name, a sentence on what it turns on and the date it was added. **Older settings**, a closed group at the bottom, holds earlier per-organization switches. Move a switch, then save. Saving changes only the switches you moved.
 - **Advanced**: **Edit as JSON** opens the whole organization as JSON, for the rare setting that has no field. Nothing changes until you close the editor and click **Save**. Because the JSON holds every setting, it and the fields above are edited one at a time: the fields are held while a JSON edit is unsaved, and **Edit as JSON** is held while a field is.
 
 ## Billing

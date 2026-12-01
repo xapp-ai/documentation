@@ -92,7 +92,7 @@ On the free traffic-only plan, the Traffic page keeps the last 90 days.
 ## Download a CSV and share the report
 
 :::info Beta
-CSV download and share links are in beta and are being turned on account by account. Contact [support](/help/support) to have them enabled.
+CSV download and share links are part of the **Reports** beta, together with the [Report page and caught vs missed](/help/traffic/caught-vs-missed) and [agent readiness](/help/traffic/agent-readiness). Reports is turned on account by account, all of it at once. Contact [support](/help/support) to have it enabled.
 :::
 
 On a location's Traffic page, two buttons next to the date filter export the report: **Download CSV** and **Share**.

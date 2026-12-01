@@ -5,7 +5,7 @@ description: How many visitors XAPP caught who would likely have slipped away, h
 ---
 
 :::info Beta
-Caught vs missed and the Report page are in beta and are being turned on account by account. Contact [support](/help/support) to have them enabled.
+Caught vs missed and the Report page are part of the **Reports** beta, together with [CSV download and share links](/help/traffic/overview#download-a-csv-and-share-the-report) and [agent readiness](/help/traffic/agent-readiness). Reports is turned on account by account, all of it at once. Contact [support](/help/support) to have it enabled.
 :::
 
 **Caught vs missed** puts two numbers side by side on the Traffic page: the people XAPP's chat, form or booking page caught who would likely have slipped away without it, and the people who showed they meant business and still left without getting in touch. It is for businesses that run XAPP's chat, form or booking page.
@@ -73,7 +73,7 @@ The dates are kept in the page's address, so a link you copy or bookmark opens t
 ## The weekly traffic email
 
 :::info Beta
-The weekly traffic email is in beta. It does not need the Report beta: it goes to the people listed under **Who gets it** without being turned on.
+The weekly traffic email is in beta. It does not need the Reports beta: it goes to the people listed under **Who gets it** without being turned on.
 :::
 
 A short email arrives every Monday morning with the week before: how many people visited, how many tried to reach the business, and how many slipped away. It is built for owners who do not sign in to Studio every week.
@@ -101,7 +101,7 @@ A location's email has:
 | **AI assistants that sent people** | Up to five assistants, by people sent. |
 | **Top sources** | Up to five sources, such as Google Search, Google Maps or Facebook. |
 | **How they tried to reach you** | Taps to call, forms sent, chats and bookings. |
-| **AI agents** | Where agent readiness is turned on: how many times AI agents tried to book and where they got stuck, and how many of the website's readiness checks pass. |
+| **AI agents** | Where Reports is turned on: how many times AI agents tried to book and where they got stuck, and how many of the website's readiness checks pass. |
 
 On the free plan, when people slipped away, the email also links to turning on an assistant that answers them. Every email links to the full report in Studio.
 
