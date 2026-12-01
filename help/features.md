@@ -54,6 +54,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | [Call Connect](/help/integrations/call-connect) | Available | Call your business the moment a lead arrives and connect you to the customer. |
 | [FieldPulse](/help/integrations/integration-fieldpulse) | Available | Send leads to FieldPulse. |
 | [GoHighLevel](/help/integrations/integration-gohighlevel) | Available | Send leads to GoHighLevel. |
+| [Google Analytics 4](/help/integrations/integration-ga4) | Available | Record every lead as a generate_lead conversion in GA4, credited to the traffic source that brought the visitor. |
 | [Housecall Pro](/help/integrations/integration-housecall-pro) | Available | Send leads to Housecall Pro. |
 | [Jobber](/help/integrations/integration-jobber) | Available | Send leads to Jobber as requests. |
 | [Less Annoying CRM](/help/integrations/integration-lacrm) | Available | Send leads to Less Annoying CRM. |

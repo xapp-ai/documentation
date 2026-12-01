@@ -93,6 +93,7 @@ const sidebars = {
         "integrations/integration-lacrm",
         "integrations/integration-zapier",
         "integrations/integration-gohighlevel",
+        "integrations/integration-ga4",
       ],
     },
     {
