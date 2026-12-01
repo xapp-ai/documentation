@@ -101,7 +101,7 @@ const sidebars = {
     {
       type: "category",
       label: "Leads",
-      items: ["leads/lead-capture", "leads/lead-lifecycle", "leads/revenue-and-roi"],
+      items: ["leads/lead-capture", "leads/lead-lifecycle", "leads/lead-origin", "leads/revenue-and-roi"],
     },
     {
       type: "category",
