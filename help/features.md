@@ -23,6 +23,8 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | --- | --- | --- |
 | [Book Online form choice](/help/channels/reserve-with-google#choose-which-form-is-your-book-online-form) | Beta | Choose which form widget opens from the BOOK ONLINE button on Google. |
 | [Booking page trust signals](/help/channels/booking-page-trust-signals) | Beta | Your Google rating, today's hours and short trust pills above the booking form. |
+| [Holiday hours check-in](/help/availability/availability-check-in) | Beta | A short run of yes/no questions on your phone that brings your days open, holidays and days off up to date. |
+| [Holiday hours suggestions](/help/availability/holidays-and-time-off#suggested-for-you) | Beta | Suggested holiday closures, or none for a business your website or Google listing says is open 24/7. |
 | [Reserve with Google](/help/channels/reserve-with-google) | Available | Take bookings from your Google Business Profile. |
 
 ## Channels
