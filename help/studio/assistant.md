@@ -70,6 +70,10 @@ The assistant never changes a setting straight away. It first shows you exactly 
 
 If the page for that setting is open beside the conversation, it updates to show the change once it has been applied.
 
+### See what the assistant changed
+
+Every change the assistant applies is listed on the business's settings, under **Changes made by the assistant** on the **General** settings page. Each entry shows who asked for it, when it was made, and what changed, from the old setting to the new one. The list cannot be edited, so it stays a record of what was done. Anyone who can view the business can see it.
+
 ### What it will not do
 
 - **Hours that differ by day.** The same arrival windows apply to every day you are open. The assistant can change the days and the windows, and tells you when what you asked for cannot be saved.
