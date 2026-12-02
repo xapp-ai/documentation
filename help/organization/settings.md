@@ -48,14 +48,14 @@ The partner API's address, reference and guides are on the **Developer Tools** p
 **Beta features** has its own section near the bottom of the page, just above **Danger zone**. It lists large features that are still being built, which you can turn on for this organization only.
 
 <div className="centered-image-container">
-<img src="/img/organization/org-settings-beta-features.jpg" alt="The Beta features section of Organization Settings, with features grouped under Reports, Agency, Getting started and Help, each with a checkbox, a description and the date it was added, a closed Older settings group, and the Danger zone section below"/>
+<img src="/img/organization/org-settings-beta-features.jpg" alt="The Beta features section of Organization Settings, with features grouped by area, such as Reports, Agency, Getting started and Help, each with a checkbox, a description and the date it was added, a closed Older settings group, and the Danger zone section below"/>
 </div>
 
 - The features are grouped by area, such as **Reports**, **Agency**, **Integrations**, **Getting started** and **Help**. Each shows a short name, a sentence on what it turns on and the date it was added, newest first.
 - **Older settings**, a closed group at the bottom, holds earlier per-organization switches.
 - Check or uncheck a feature, then click **Save** under the list. Saving changes only the features you moved.
 
-Anyone who can change the organization can change its beta features. The list is edited together with the **General** section's **Edit as JSON**: while one of them has an unsaved change, the other is held.
+Anyone who can change the organization can change its beta features. The list is edited together with **Advanced > Edit as JSON** in the **General** section: while one of them has an unsaved change, the other is held.
 
 ## Danger zone
 
