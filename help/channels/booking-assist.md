@@ -5,7 +5,7 @@ description: Help customers fill in your booking form - a "When we can come" car
 ---
 
 :::info Beta
-Booking assist is in beta. To use it, turn on **Booking assist** under **Beta features** in **Organization Settings** (in the **Booking page** group) and click **Save**, or contact [support](/help/support) to have it enabled. Then switch it on for each business as described below.
+Booking assist is in beta. To use it, turn on **Booking assist** under **Beta features** in **Organization Settings** (in the **Booking page** group) and click **Save**, or contact [support](/help/support) to have it enabled. Then switch it on for each business as described below: the **Booking assist** switch on **Settings → Booking Page** only appears once the organization's beta feature is on.
 :::
 
 **Booking assist** helps customers fill in your booking form faster and tell you more. It adds three things to the first step of the form:
@@ -35,7 +35,7 @@ A **When we can come** card above the form shows the next seven days, each with 
 - **Only times the form would accept can be tapped.** Days you are closed, holidays, time off, days inside your notice, today after your cutoff and fully booked times are crossed out, the same as on the form's own date step.
 - **Tapping a time requests it.** The form notes it at the top, for example _You asked for Fri, Dec 4 · 8 AM–12 PM_, and opens the date step on that day and time. The customer can pick a different time there. As the card says, you confirm the time with the customer.
 
-The card is left out when there is no opening in the next seven days, when your form schedules with a date-and-time picker rather than Morning / Afternoon choices, when the form doesn't schedule at all, and when the customer's link already asks for a day or a window with `date=` or `window=`. It is hidden from the date step on.
+The card is left out when there is no opening in the next seven days, when your form schedules with a date-and-time picker rather than Morning / Afternoon choices, when the form doesn't schedule at all, and when the customer arrived on a prefilled link that already asks for a day (`date=`) or an arrival window (`window=`). It is hidden from the date step on.
 
 ## Tap to add
 
