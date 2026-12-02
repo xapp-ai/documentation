@@ -5,7 +5,8 @@ const path = require("path");
 // replaced it instead of a 404. The list is the `redirects` option in docusaurus.config.js.
 // The site is static (GitHub Pages), so each one is a small HTML page at the old URL that sends
 // the browser on. The build fails on a redirect whose target is not a page, whose target heading
-// does not exist, or whose source is still a page.
+// does not exist, or whose source is still a page. Paths are written as given: the site is served
+// from the root (baseUrl "/").
 
 const escapeHtml = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const bare = (p) => (String(p).split("#")[0].replace(/\/+$/, "") || "/");
@@ -20,6 +21,7 @@ function redirectHtml(to) {
     <meta http-equiv="refresh" content="0; url=${href}">
     <meta name="robots" content="noindex">
     <link rel="canonical" href="${canonical}">
+    <script>location.replace(${JSON.stringify(String(to)).replace(/</g, "\\u003c")});</script>
     <title>This page has moved</title>
   </head>
   <body>
@@ -51,7 +53,9 @@ module.exports = function redirects(_context, options = {}) {
     name: "redirects",
     async postBuild({ outDir, routesPaths }) {
       const problems = checkRedirects(list, routesPaths);
-      for (const { from, to } of problems.length ? [] : list) {
+      if (problems.length) throw new Error(problems.join("\n"));
+      // Every target is a page; now the headings, which are only in the built HTML.
+      for (const { from, to } of list) {
         const hash = String(to).split("#")[1];
         if (!hash) continue;
         const page = fs.readFileSync(path.join(outDir, bare(to), "index.html"), "utf8");
