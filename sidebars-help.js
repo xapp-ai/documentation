@@ -3,7 +3,10 @@
 // between sections never changes a URL. Pages under /docs (the partner and agent guides)
 // are linked here so owners and partners find them from the help pages too.
 //
-// Adding a page: put it in the section that matches the task, one id per line.
+// Adding a page: put it in the section that matches the task, one id per line. If it is a
+// main guide for its section, link it from help/index.md (the /help/ home) too.
+// The type: "link" entries point at /docs pages: renaming one of those pages means updating
+// its href here.
 
 const doc = (id, label) => ({ type: "doc", id, label });
 
