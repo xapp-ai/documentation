@@ -43,7 +43,7 @@ Change a setting on the page and the calendar redraws with it a moment later. Wh
 
 For example, check **Day after Thanksgiving** on **Holidays & Time Off** and the preview shows that day closed as _Day after Thanksgiving_ straight away. Uncheck it again, or leave the page without saving, and your settings stay as they were.
 
-## Why you can trust it
+## How the preview is calculated
 
 The preview is computed by the same engine that answers booking partners, such as Google and AI assistants, through the [Availability API](/docs/partners/availability-api). What the preview shows open is what partners are offered, and the days it shows closed are left out of what they are offered.
 
