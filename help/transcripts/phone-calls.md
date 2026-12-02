@@ -4,10 +4,6 @@ sidebar_label: Phone Calls
 description: Read the calls your AI phone agent took, with or without a lead, on the Transcripts page in Studio.
 ---
 
-:::info Beta
-This feature is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
-:::
-
 If an AI phone agent answers calls for your business through one of our partners, every call it takes is analyzed and counted on your dashboard. The **Transcripts** page lets you read those calls, turn by turn, next to your website chats.
 
 Every call is listed, including the ones that did not become a lead: existing customers, questions, wrong numbers, spam and hang-ups. Reading those is how you check that the phone agent is not missing leads.

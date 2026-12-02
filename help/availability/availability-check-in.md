@@ -4,10 +4,6 @@ sidebar_label: Availability Check-In
 description: A short run of yes/no questions, built for your phone, that brings your days open, holidays and days off up to date, and the email that opens it.
 ---
 
-:::info Beta
-This feature is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
-:::
-
 The availability check-in brings your booking availability up to date in about a minute. It asks one yes/no question per screen: are you open around the clock, on weekends, on each of the coming holidays, and do you have any other days off. It is built for a phone held in one hand, and it works just as well on a computer.
 
 Each answer starts at what XAPP already has for you, so if nothing has changed you only need to tap through and save.
@@ -73,7 +69,7 @@ Everything the check-in saves is on the location's **Settings → Holidays & Tim
 
 ## Open the check-in yourself
 
-While you're signed in to Studio, the check-in for a location is at `/apps/<app id>/check-in` on Studio's address, where `<app id>` is the id in your app's Studio address. You need to be able to edit the location. If the check-in isn't turned on for your account, that address opens **Holidays & Time Off** instead.
+While you're signed in to Studio, the check-in for a location is at `/apps/<app id>/check-in` on Studio's address, where `<app id>` is the id in your app's Studio address. You need to be able to edit the location.
 
 ## Related
 

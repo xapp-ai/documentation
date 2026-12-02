@@ -4,10 +4,6 @@ sidebar_label: Action Bar Clicks
 description: See which buttons of your chat widget's action bar visitors click, on the Traffic page.
 ---
 
-:::info Beta
-This feature is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
-:::
-
 The action bar is the row of buttons your chat widget shows at the edge of your website: Chat, Contact, Book, Call and the others you set up. The **Action bar clicks** table on the **Traffic** page shows how many people clicked each one, so you can see which buttons your visitors use.
 
 ## Find the table

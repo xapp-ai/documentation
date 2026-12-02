@@ -4,10 +4,6 @@ sidebar_label: Filter by Device
 description: Narrow the Traffic page to visitors on mobile phones, tablets or desktop computers.
 ---
 
-:::info Beta
-This feature is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
-:::
-
 The **Traffic** page shows who visits your website: people, AI agents and crawlers, where they came from, the pages they loaded, and how many reached out. The **Device** filter narrows all of it to visits from one kind of device, so you can see how your mobile visitors behave apart from your desktop visitors.
 
 ## Choose a device
