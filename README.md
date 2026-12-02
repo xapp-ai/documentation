@@ -72,6 +72,11 @@ This feature is in beta and is being turned on account by account. Contact suppo
 :::
 ```
 
+**The All Features page** (`help/features.md`) is generated: do not edit it by hand. It comes from
+the feature directory in the dev-workspace repo and lists a feature once its page is in this repo.
+Regenerate it from a checkout of dev-workspace with
+`node development-dashboard/tools/features-index.js --docs <this checkout>`, and commit the result.
+
 **Writing rules.**
 
 - Technical and neutral: describe what the feature does and how to use it.
