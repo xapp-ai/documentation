@@ -33,7 +33,7 @@ The form you embed on your own website with the [form widget](/help/channels/for
 
 You can add details to your booking link so the form opens already filled in. A customer who has already told you what they need doesn't have to type it again, and can change anything before they send.
 
-Add the details to the end of your booking link as `name=value` pairs: the first after a `?`, the rest after `&`. If your link already has a `?` in it, start with `&`. Spaces and special characters must be URL-encoded, for example a space as `%20`.
+Copy your booking link from Studio and add the details to the end of it as `name=value` pairs, each starting with `&`. Your booking link already has a `?` in it (it looks like `https://book.xapp.ai/?key=YOUR_KEY`); if you use a link without one, start the first pair with `?` instead. Spaces and special characters must be URL-encoded, for example a space as `%20`.
 
 | Add | What it fills |
 |---|---|
@@ -47,18 +47,19 @@ Add the details to the end of your booking link as `name=value` pairs: the first
 | `phone` | The phone number. |
 | `email` | The email address. |
 | `date` | The day the calendar opens on, as `YYYY-MM-DD`. The top of the form says _You asked for Tue, Dec 8_, in amber when that day can't be booked. A past day is ignored. |
-| `window` | An exact arrival window, used by booking partners. When a link has both, `window` wins over `date`. |
+| `window` | An exact arrival window. Booking partners build these links for you (see the [Availability API](/docs/partners/availability-api)); it isn't meant to be written by hand. When a link has both, `window` wins over `date`. |
 | Any field's name | That field, for example `company=Acme`. |
 
 For example, this link opens the form on **Get Quote**, with the request and ZIP code filled in and the calendar on December 8:
 
 ```
-https://book.xapp.ai/YOUR_KEY?need=get_quote&zip=80220&message=Kitchen%20sink%20drains%20slowly&date=2026-12-08
+https://book.xapp.ai/?key=YOUR_KEY&need=get_quote&zip=80220&message=Kitchen%20sink%20drains%20slowly&date=2026-12-08
 ```
 
 A few rules:
 
 - **The customer can change every value** before sending the form.
+- **A value your business already sets on the form is kept**; the link never overwrites it.
 - **A choice your form doesn't offer is ignored**, and so is a value for a field your form doesn't have.
 - **Values are trimmed and capped** at 2,000 characters, or the field's own limit if it is shorter.
 - **The `date` parameter** applies to forms that schedule with a date and Morning / Afternoon choices.
