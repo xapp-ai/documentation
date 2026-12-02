@@ -18,7 +18,7 @@ Each lead becomes:
 2. **A job in the Lead milestone** for that contact. The job's location is filled in only when the street, city, state and ZIP are all known, as AccuLynx requires. The customer's own words are in the job notes either way.
 3. **The conversation as a job message** on that job.
 
-AccuLynx can't reliably find a returning customer, so a customer who contacts you again gets a new contact. If the same lead is sent again, it is posted to the job already in AccuLynx rather than creating a second one.
+AccuLynx can't reliably find a returning customer, so a customer who contacts you again gets a new contact. Merge the duplicate contacts in AccuLynx when you spot them. If the same lead is sent again, it is posted to the job already in AccuLynx rather than creating a second one.
 
 ## Connect AccuLynx
 
