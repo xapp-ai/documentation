@@ -80,6 +80,17 @@ You can connect your existing Service Titan account with AI Powered Chat, and Go
 
 </div>
 
+### Step 4
+
+#### Choose defaults for jobs, or send every lead as a booking
+
+After the booking provider, Studio asks for three defaults: **Default Job Type**, **Default Campaign** and **Default Business Unit**. You have two choices:
+
+- **Fill in all three** to let XAPP create jobs. A lead with a full address and a preferred date becomes a ServiceTitan job directly, filed under the campaign and business unit you chose. The default job type is used whenever a lead can't be matched to a more specific type.
+- **Leave all three blank** to have your office review every lead. Each lead is sent as a booking to accept or dismiss under **Calls -> Booking**, and none becomes a job directly. The confirm step then says **Leads: sent as bookings for your office to accept or dismiss**.
+
+Set all three or none: a partial set can't be saved, because a job needs all three. Leaving them blank also works when your ServiceTitan access can't read your job types.
+
 <hr/>
 
 # AI Scheduling
