@@ -14,7 +14,7 @@ A **test lead** is a lead you send yourself to see what your customers will send
 
 While the booking page is in test mode it shows a **Test mode** badge, and every lead sent from it in that browser session is a test lead. The lead arrives in Studio like any other lead, marked as a test.
 
-Test mode comes from `xa_test=1` in the booking page's address, so you can also add it to your booking link yourself: after a `?` if the link has none yet, otherwise after a `&`.
+Test mode comes from `xa_test=1` in the booking page's address, so you can also add it to your booking link yourself. Your booking link already has a `?` in it, so add `&xa_test=1` to the end, for example `https://book.xapp.ai/?key=YOUR_KEY&xa_test=1`.
 
 ## Find test leads in the Leads list
 
@@ -41,7 +41,7 @@ A test lead is left out of everything that measures or acts on real business:
 - **Going live**: a widget or booking page loaded in test mode never marks your business, or any of its channels, as live, and test visits don't count as usage.
 - **Other systems**: test leads are not sent to your CRM or field service software, webhooks, Zapier or Reserve with Google.
 
-To check that leads reach one of those systems, send a real lead instead, for example from your website's form with your own name and details, and delete it from that system afterwards.
+To check that leads reach one of those systems, send a real lead instead, for example from your website's form with your own name and details, and remove it from that system afterwards if it allows that. A real lead is handled like any other, so it may also send you the usual lead alerts.
 
 ## Related
 
