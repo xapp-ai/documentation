@@ -6,7 +6,7 @@ description: Set the arrival windows customers can book, and give a day of the w
 
 An **arrival window** is a stretch of time in which your team arrives for a job, such as 8 AM to 12 PM. The windows you set are what customers can pick on your booking form and what partners such as Google and AI assistants are offered. You confirm every booking yourself, so a window is a request, not a guaranteed appointment.
 
-To open the windows, go to your app in Studio and choose **Settings → Availability Classes**, then scroll to **Arrival Windows**. Nothing you change takes effect until you click **Save** at the top of the page.
+To open the windows, go to your app in Studio and choose **Settings → Bookings & Availability**, then scroll to **Arrival Windows**. Nothing you change takes effect until you click **Save** at the top of the page.
 
 ## The usual windows
 
@@ -38,7 +38,7 @@ You can give as many days their own windows as you need, and add or remove windo
 
 A few things to know:
 
-- **Which days you are open is set separately**, on **Settings → Bookings & Availability**. Giving a closed day its own windows does not open it.
+- **Which days you are open is set separately**, higher up on the same page. Giving a closed day its own windows does not open it.
 - **Changing the usual windows leaves the days with their own windows as they are.** Change those days separately if their hours change too.
 - **Holidays and time off still close the whole day**, whatever its windows. See [Holidays & Time Off](/help/availability/holidays-and-time-off).
 
