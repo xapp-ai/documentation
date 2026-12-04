@@ -21,7 +21,7 @@
     "@types/react": "19.3.3",
     "@types/react-helmet": "6.1.11",
     "@types/react-router-dom": "5.3.3",
-    "@xapp/chat-widget": "1.115.1",
+    "@xapp/chat-widget": "1.120.1",
     "@xapp/chat-widget-components": "file:./vendor/chat-widget-components",
     "clsx": "2.1.1",
     "react": "19.3.1",
