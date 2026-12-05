@@ -35,6 +35,22 @@ module.exports = {
     "./plugins/install-guides",
     // /version.json + <meta name="docs-build">: which commit the live site serves.
     "./plugins/build-marker",
+    // Removed pages, each sent to the page that replaced it. The build fails if a target is not a page.
+    [
+      "./plugins/redirects",
+      {
+        redirects: [
+          // A two-sentence stub; the help home lists the AI pages.
+          { from: "/help/ai", to: "/help/#ai-assistants-and-agents" },
+          // An overview that led to Google Business Messages, which Google shut down in 2024.
+          { from: "/help/channels", to: "/help/#widgets-and-channels" },
+          // An empty page; the Live Chat page covers the notification and joining a chat.
+          { from: "/help/live-chat/opportunity-alerts", to: "/help/live-chat/overview" },
+          // The Google Business Messages video.
+          { from: "/help/videos/gbm", to: "/help/videos/chat" },
+        ],
+      },
+    ],
     [
       "@docusaurus/plugin-content-docs",
       // This is to support the advanced documentation

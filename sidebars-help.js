@@ -207,7 +207,7 @@ const sidebars = {
         {
           type: "category",
           label: "Videos",
-          items: ["videos/chat", "videos/search", "videos/gbm"],
+          items: ["videos/chat", "videos/search"],
         },
         {
           type: "category",
