@@ -60,6 +60,7 @@ const sidebars = {
         doc("leads/lead-capture", "Lead Capture"),
         doc("leads/lead-lifecycle", "Lead Lifecycle and Stages"),
         doc("leads/lead-origin", "Lead Origin"),
+        doc("leads/test-leads", "Test Leads"),
         doc("leads/revenue-and-roi", "Revenue and ROI"),
         doc("leads/lead-alerts", "Lead Alerts"),
         doc("transcripts/phone-calls", "Phone Call Transcripts"),
