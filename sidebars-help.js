@@ -100,6 +100,7 @@ const sidebars = {
           type: "category",
           label: "Field Service Software",
           items: [
+            doc("integrations/integration-acculynx", "AccuLynx"),
             doc("integrations/integration-fieldpulse", "FieldPulse"),
             doc("integrations/integration-housecall-pro", "Housecall Pro"),
             {
@@ -108,8 +109,10 @@ const sidebars = {
               link: { type: "doc", id: "integrations/integration-jobber" },
               items: [doc("integrations/jobber/how-to-upgrade-request", "Upgrade a Request to a Job or Quote")],
             },
+            doc("integrations/integration-service-fusion", "Service Fusion"),
             doc("integrations/integration-serviceminder", "ServiceMinder"),
             doc("integrations/integration-service-titan", "ServiceTitan"),
+            doc("integrations/integration-workiz", "Workiz"),
           ],
         },
         {
