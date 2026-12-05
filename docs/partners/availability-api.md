@@ -110,7 +110,7 @@ curl "https://api.xapp.ai/availability/v1/businesses/app-1/windows?from=2026-11-
 
 In the example, `KEY` and `PLACE` stand for the business's form widget key and Google place id, which are public values in any booking link.
 
-Windows are sorted by start, then by service. Windows that have started, are in the past, or are full are left out.
+Windows are sorted by start, then by service. Windows that have started, are in the past, or are full are left out. So are days the business has closed: the holidays it observes, every day of a time-off range, and the days of the week it doesn't offer. Studio's [calendar preview](/help/availability/calendar-preview) shows a business the same days and windows this endpoint returns.
 
 ## Services of a business
 
