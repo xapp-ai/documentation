@@ -20,6 +20,16 @@ Every listed business has its own page, built from public sources and from what 
 
 Your business is shown for a job when your website says you do it. Naming each service plainly on your website is the most direct way to be shown for the work you take.
 
+## Get an AI agent
+
+Where it is turned on, The Right Pro's pages for businesses offer an AI agent through XAPP AI, the company behind The Right Pro: on the For businesses page, in the site's footer, on a business's own page (unless the business already has its own agent), and, for a claimed page, in your business area and on your AI readiness page. The link opens get.xapp.ai with the Growth plan selected, and with your business already picked where the page is about it. Signup works as described in [Book Online through get.xapp.ai](/help/get-xapp-ai); only the plan and its price differ from the $99/month plan that page describes.
+
+- **Your first 3 qualified leads are free.**
+- **After that it is the Growth plan at $249/month.**
+- **Why Growth.** It includes the AI chat agent and its MCP (Model Context Protocol) connection. Together they make your business bookable from The Right Pro, where your listing gets a **Book Now** button, and from AI assistants such as ChatGPT.
+
+The agent is a separate XAPP AI product. Your listing on The Right Pro stays free whether or not you sign up.
+
 ## What a claimed page adds
 
 | Page | What it covers |
