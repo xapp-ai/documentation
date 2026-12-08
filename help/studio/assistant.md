@@ -1,7 +1,7 @@
 ---
 title: The Studio Assistant
 sidebar_label: Studio Assistant
-description: Ask the assistant in Studio to find a page, tell you about your leads, walk you through connecting an integration, or change settings such as holidays, business hours and the chat greeting for you.
+description: Ask the assistant in Studio to find a page or setting, tell you about your leads, walk you through connecting an integration, or change settings such as holidays, business hours, booking settings and the chat greeting for you.
 ---
 
 :::info Beta
@@ -62,6 +62,8 @@ Ask where something is, or ask to be taken there:
 
 When you ask where something is, the assistant replies with a link. Select it and the page opens beside the conversation. When you ask to be taken there ("take me to", "open", "go to"), it opens the page for you and gives the link as well.
 
+**Straight to the setting.** On these settings pages the assistant can open the page scrolled to the setting you asked about, and it tells you which section to look at: **General**, **Availability**, **Holidays & Time Off**, **Booking**, **Chat**, **AI** and **Integrations**. Ask "where do I turn on trust signals?" and Booking opens at **Trust signals**. On Integrations it opens at the card of an integration the Location already has connected. If the page has no such setting, it opens at the top of the page.
+
 It can open these pages:
 
 | For | Pages |
@@ -98,6 +100,7 @@ The assistant can make these changes for a Location:
 | Holiday closures and days off | "Close us on Thanksgiving every year." "We have next Friday off." | Settings, [**Holidays & Time Off**](/help/availability/holidays-and-time-off) |
 | Business hours | "We're open Saturdays now." "We close at 4 on Fridays." | Settings, **Availability** |
 | Chat greeting | "Change our chat greeting to: Hi! How can we help today?" | Settings, **Chat** |
+| Booking settings | "Show trust signals above the booking form." "Turn off the Google rating on our booking page." | Settings, **Booking** |
 | Lead email recipients | "Add jane@example.com to our lead emails." | Settings, **General**, under **Lead Destinations** |
 | A lead's stage | "Mark this lead as booked." | The lead's page. See [Lead Lifecycle and Stages](/help/leads/lead-lifecycle). |
 | A note on a lead | "Add a note to this lead: called back, wants a quote on Monday." | The lead's page |
@@ -110,6 +113,7 @@ Details worth knowing:
 
 - **Business hours** covers the days of the week you are open and the arrival windows offered, including hours that differ by day. The assistant shows a table of each day's hours before and after.
 - **Chat greeting** is the first message a new visitor sees. The assistant shows the current greeting and the new one. If you ask it to write or improve a greeting, it proposes the wording first and changes nothing until you have agreed to it. The greeting is plain text. Quick replies, the menu and the greeting for returning visitors are changed on the Chat settings page.
+- **Booking settings** covers the on/off choices of the Booking settings page: tagging the Google Business Profile booking link, **Booking assist**, showing trust signals above the form, showing the Google rating, showing today's hours from Google, and how many pills show on mobile (0 to 4). Booking assist is offered only where your organization has it, and the Google rating and hours only when the Location has a Google Business Profile. The text fields, logos, colours and the pills themselves are changed on the page.
 - **Turning the chat or a form off** stops it showing on your website. Nothing is uninstalled and every setting is kept, so turning it back on restores it.
 - **Business description and FAQs** hold only what you told the assistant. It does not add services, prices or policies of its own.
 
