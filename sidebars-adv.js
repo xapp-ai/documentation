@@ -68,6 +68,7 @@ const sidebars = {
         "studio/export-import",
         "studio/organizations-applications-members",
         "studio/governance",
+        "studio/staff-access",
       ],
     },
     {
