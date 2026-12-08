@@ -9,7 +9,7 @@ To open it, choose your organization in Studio and go to **Settings**. Organizat
 
 ## How the page works
 
-The page opens with your organization's name, followed by four sections: **General**, **Billing**, **Partner API & webhooks** and **Danger zone**.
+The page opens with your organization's name, followed by five sections: **General**, **Billing**, **Partner API & webhooks**, **Beta features** and **Danger zone**.
 
 Every setting is edited in place and saved by itself:
 
@@ -23,7 +23,6 @@ Changing one setting never saves another. If you leave the page with a change yo
 
 - **Name**: what your organization is called across Studio and in the emails sent for it. After you save, the new name shows at the top of the page. A name cannot be empty.
 - **Icon**: a square image, at least 250 by 250 pixels. Click **Add icon** or **Change icon** to upload one; you see a preview before you save. **Remove icon** takes it away once you save.
-- **Beta features**: features that are still being built, turned on for this organization only. They are grouped by area (**Reports**, **Agency**, **Getting started** and **Help**), and each one shows a short name, a sentence on what it turns on and the date it was added. **Older settings**, a closed group at the bottom, holds earlier per-organization switches. Move a switch, then save. Saving changes only the switches you moved.
 - **Advanced**: **Edit as JSON** opens the whole organization as JSON, for the rare setting that has no field. Nothing changes until you close the editor and click **Save**. Because the JSON holds every setting, it and the fields above are edited one at a time: the fields are held while a JSON edit is unsaved, and **Edit as JSON** is held while a field is.
 
 ## Billing
@@ -43,6 +42,20 @@ This section is for white-label partners who set up and manage their businesses 
 - **Webhook**: the https address where XAPP sends events about your businesses, such as setup completed, live, and status changes. Enter the address and click **Save**. Once a webhook is set you can **Send a test event**, **Rotate secret** or **Delete webhook**. The signing secret is shown once, when it is made or rotated.
 
 The partner API's address, reference and guides are on the **Developer Tools** page, linked from the bottom of this section. See the [partner integration guide](/docs/partners/partner-integration).
+
+## Beta features
+
+**Beta features** has its own section near the bottom of the page, just above **Danger zone**. It lists large features that are still being built, which you can turn on for this organization only.
+
+<div className="centered-image-container">
+<img src="/img/organization/org-settings-beta-features.jpg" alt="The Beta features section of Organization Settings, with features grouped by area, such as Reports, Agency, Getting started and Help, each with a checkbox, a description and the date it was added, a closed Older settings group, and the Danger zone section below"/>
+</div>
+
+- The features are grouped by area, such as **Reports**, **Agency**, **Integrations**, **Getting started** and **Help**. Each shows a short name, a sentence on what it turns on and the date it was added, newest first.
+- **Older settings**, a closed group at the bottom, holds earlier per-organization switches.
+- Check or uncheck a feature, then click **Save** under the list. Saving changes only the features you moved.
+
+Anyone who can change the organization can change its beta features. The list is edited together with **Advanced > Edit as JSON** in the **General** section: while one of them has an unsaved change, the other is held.
 
 ## Danger zone
 
