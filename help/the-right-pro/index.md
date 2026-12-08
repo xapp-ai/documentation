@@ -29,3 +29,4 @@ Your business is shown for a job when your website says you do it. Naming each s
 | [Edit your page](/help/the-right-pro/edit-your-page) | Correcting your phone, website, service area, services, hours and description. Each change is reviewed before it shows. |
 | [AI readiness score](/help/the-right-pro/ai-readiness-score) | Whether AI assistants can find, understand, act with and trust your business, and whether one named you when asked. Private to you. |
 | [Pro Rank](/help/the-right-pro/pro-rank) | The evidence your business publishes about itself, added up, and what would raise it. |
+| [Weekly digest](/help/the-right-pro/weekly-digest) | An opt-in email each Monday with the week's numbers, what changed, and whether your website and links answered. |

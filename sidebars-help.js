@@ -190,6 +190,7 @@ const sidebars = {
         doc("the-right-pro/edit-your-page", "Edit Your Page"),
         doc("the-right-pro/ai-readiness-score", "AI Readiness Score"),
         doc("the-right-pro/pro-rank", "Pro Rank"),
+        doc("the-right-pro/weekly-digest", "Weekly Digest"),
       ],
     },
     {
