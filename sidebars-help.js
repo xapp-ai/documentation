@@ -19,6 +19,7 @@ const sidebars = {
       link: { type: "doc", id: "getting-started" },
       items: [
         doc("studio/getting-started", "Your Studio Home"),
+        doc("studio/assistant", "Studio Assistant"),
         doc("features", "All Features"),
         doc("use-cases", "Use Cases"),
         doc("technology", "How the AI Works"),
@@ -62,6 +63,8 @@ const sidebars = {
         doc("leads/lead-origin", "Lead Origin"),
         doc("leads/revenue-and-roi", "Revenue and ROI"),
         doc("leads/lead-alerts", "Lead Alerts"),
+        doc("leads/email-settings", "Email Settings"),
+        doc("leads/monthly-recap", "Monthly Recap"),
         doc("transcripts/phone-calls", "Phone Call Transcripts"),
         doc("get-more-leads", "Get More Leads"),
       ],
@@ -152,7 +155,10 @@ const sidebars = {
     {
       type: "category",
       label: "Organization Settings",
-      items: [doc("organization/settings", "Organization Settings")],
+      items: [
+        doc("organization/settings", "Organization Settings"),
+        doc("organization/agency-client-map", "Agency Client Map"),
+      ],
     },
     {
       type: "category",
