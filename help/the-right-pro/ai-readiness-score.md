@@ -44,7 +44,12 @@ One number out of 100, made of four parts, each also out of 100. The parts count
 | | AI crawlers (GPTBot, ClaudeBot, PerplexityBot and others) are allowed to read your website by its `robots.txt` file |
 | | Your website has a sitemap |
 | | Your website has an `llms.txt` file. This counts for little: it is a new convention, and few assistants are known to read it |
+| | Your website offers a search endpoint for AI agents at `/.well-known/search`. This also counts for little, for the same reason |
 | | Your business has a Google Business Profile |
+| | You have claimed your Google Business Profile |
+| | You have claimed your business profile on ChatGPT |
+| | You have claimed your Bing Places listing |
+| | You have claimed your place on Apple Maps (Apple Business) |
 | **Understand** | Your home page describes your business in LocalBusiness structured data (JSON-LD) |
 | | Your website names the services you do |
 | | Your website says where you work |
@@ -60,6 +65,65 @@ One number out of 100, made of four parts, each also out of 100. The parts count
 | | Your home page publishes your reviews in structured data |
 | | Your website shows it is kept up to date |
 
+### How Find is split
+
+Find counts for 25 of the 100. Being on the listings that assistants draw on counts as much as your website being reachable and open to AI crawlers:
+
+| Find check | Points |
+| --- | --- |
+| Your website loads over https | 5 |
+| AI crawlers are allowed to read your website | 5 |
+| Your website has a sitemap | 3 |
+| Your website has an `llms.txt` file | 1 |
+| Your website offers a search endpoint for AI agents | 1 |
+| Your business has a Google Business Profile | 2 |
+| You have claimed your Google Business Profile | 2 |
+| You have claimed your business profile on ChatGPT | 2 |
+| You have claimed your Bing Places listing | 2 |
+| You have claimed your place on Apple Maps (Apple Business) | 2 |
+| **Total** | **25** |
+
+## Your listings
+
+AI assistants also draw on business listings. How each claim is known:
+
+| Listing | How we know |
+| --- | --- |
+| Google Business Profile | Checked, from listing data |
+| ChatGPT business profile | A public verification record we can read, or what you tell us |
+| Bing Places | Only what you tell us: there is no public way for us to check it |
+| Apple Business (Apple Maps) | Only what you tell us: there is no public way for us to check it |
+
+**ChatGPT verification records.** When you claim your business in ChatGPT's Business Hub and verify it through your website, Business Hub asks you to add one of these:
+
+- a DNS TXT record at `openai-business-claim.` followed by your domain
+- a `business-profile-verification` meta tag on your home page
+
+If we find either one, the ChatGPT line passes. A record shows that you have started or completed a claim. It does not mean OpenAI has verified your business. If you verified by phone or email instead, nothing is public for us to find, so tell us yourself.
+
+**Telling us.** On each listing line, choose **I have claimed it** or **I have not claimed it**. Choose **Forget what I told you** to take your answer back.
+
+| You told us | The line shows | Score |
+| --- | --- | --- |
+| I have claimed it | **Passing**, marked "You told us on *date*. We have not checked this." | Counts |
+| I have not claimed it | **Not passing**, with how to fix it | Counts as not passing |
+| Nothing | **Not checked yet** | Left out of the score |
+
+What you tell us is kept with your claim. If someone else claims the page later, they start with no answers.
+
+**How to claim each listing.** Each listing line links to the provider's own instructions:
+
+- ChatGPT: [Setting up your business on ChatGPT](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt) (OpenAI)
+- Bing Places: [Bing Places for Business](https://www.bing.com/forbusiness) (Microsoft)
+- Apple Business: [Add a single location](https://support.apple.com/guide/business/add-a-single-location-abcb98816a34/web) (Apple)
+- Google: [Google Business Profile](https://business.google.com/)
+
+None of these charge for claiming a listing.
+
+## Agent search endpoint
+
+Some websites offer AI agents a search of their own content at `/.well-known/search`, announced by `agent:` meta tags on the home page. Cloudflare can switch this on as **Search for Agents** for a site it serves. When your home page announces one and it answers with search results, this line passes. It counts for 1 point because it is a new convention.
+
 ## Reading each line
 
 Each check shows:
@@ -69,6 +133,7 @@ Each check shows:
 - the date it was checked
 - a link to the file or page we read, so you can check it yourself
 - when it is not passing, one sentence on how to fix it
+- for a listing you told us about, "You told us" and the date instead of a checked date and a link
 
 Every fix is something you do on your own website or your own listings. None requires buying anything from us. For a chat or AI agent and for an MCP server, the fix names XAPP AI as one option among several: XAPP AI built The Right Pro and sells an AI agent. Whose agent you use, or whether you use one at all, makes no difference to your score or to where your business is shown.
 
