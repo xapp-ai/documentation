@@ -80,7 +80,7 @@ In the **Leads** list, the icon on each row shows the channel. Leads from AI age
 
 ### On the Leads Dashboard
 
-The **Leads Dashboard** has a chart for each origin field: **Contact Method**, **Agent Type**, **Capture Platform**, **Source System** and **Capture Surface**. Next to the UTM charts, the **AI Assistant** chart counts leads by the assistant that sent the visitor, using the names in the table above. Like the UTM charts, it appears only when at least one lead in the date range has a value. Here the values are written out: dashes and underscores become spaces and each word is capitalized, so `self_serve` shows as **Self Serve**, `partner-api` as **Partner Api** and `xapp-ai` as **XAPP AI**. A few have their own names: `chat-widget` and `widget` show as **Chat**, `form-widget` as **Form**, `mcp` as **MCP** and `webmcp` as **WebMCP**.
+The **Leads Dashboard** has a chart for each origin field: **Contact Method**, **Agent Type**, **Capture Platform**, **Source System** and **Capture Surface**. Next to the UTM charts, the **AI Assistant** chart counts leads by the assistant that sent the visitor, using the names in the table above. Like the UTM charts, it appears only when at least one lead in the date range has a value. Clicking it doesn't filter the dashboard. Here the values are written out: dashes and underscores become spaces and each word is capitalized, so `self_serve` shows as **Self Serve**, `partner-api` as **Partner Api** and `xapp-ai` as **XAPP AI**. A few have their own names: `chat-widget` and `widget` show as **Chat**, `form-widget` as **Form**, `mcp` as **MCP** and `webmcp` as **WebMCP**.
 
 ## Filter the dashboard by origin
 
@@ -91,6 +91,8 @@ The **Leads Dashboard** has a chart for each origin field: **Contact Method**, *
 You can combine an origin filter with the filters in **Add Filter**, such as Channel or Referring Source. The **Capture Surface** chart doesn't filter, and the origin fields aren't in the **Add Filter** menu.
 
 ## In lead emails and webhooks
+
+The AI assistant fields (`aiReferral`, `aiReferralMethod`) are not sent in lead emails or webhooks yet. They are in Studio and the lead API only.
 
 **Lead notification emails.** Each origin field that has a value is listed with the lead's other details, under the same names as in Studio: Contact method, Agent type, Source system, Capture surface, Capture platform, UTM source, UTM medium and UTM campaign.
 
