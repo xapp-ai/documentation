@@ -4050,12 +4050,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:19.2.2":
-  version: 19.2.2
-  resolution: "@types/react@npm:19.2.2"
+"@types/react@npm:19.3.3":
+  version: 19.3.3
+  resolution: "@types/react@npm:19.3.3"
   dependencies:
-    csstype: "npm:^3.0.2"
-  checksum: 10c0/f830b1204aca4634ce3c6cb3477b5d3d066b80a4dd832a4ee0069acb504b6debd2416548a43a11c1407c12bc60e2dc6cf362934a18fe75fe06a69c0a98cba8ab
+    csstype: "npm:^3.2.2"
+  checksum: 10c0/b435951e715578f769df747431bcdd95e07b93238008365622b76d46e3ec76235c869d3007b2ea9063c30f05c35dc3baa2d9833bf09c3faf1e548f0e028f79ec
   languageName: node
   linkType: hard
 
@@ -4364,24 +4364,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@xapp/chat-widget-core@npm:1.106.1":
-  version: 1.106.1
-  resolution: "@xapp/chat-widget-core@npm:1.106.1"
+"@xapp/chat-widget-core@npm:1.107.2":
+  version: 1.107.2
+  resolution: "@xapp/chat-widget-core@npm:1.107.2"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
-  checksum: 10c0/be668ab705ae7f4232bdaabc5ccb5af47902ff6b92f3b0788741bb1728a64e711e588a10c42e96ef49e3a8c0c8221d1d85876ef3f2f821b20efc372d5edeb74f
+  checksum: 10c0/b4f4b0b8109c7432bae9dca8e7026258d9cefe1e309ea8928505ae60be87d4c86412d772566edf246105bb25fc911191242e835b115d55ae3cd43e98c65bd57c
   languageName: node
   linkType: hard
 
-"@xapp/chat-widget@npm:1.115.1":
-  version: 1.115.1
-  resolution: "@xapp/chat-widget@npm:1.115.1"
+"@xapp/chat-widget@npm:1.120.1":
+  version: 1.120.1
+  resolution: "@xapp/chat-widget@npm:1.120.1"
   dependencies:
     "@microsoft/fetch-event-source": "npm:^2.0.1"
     "@rollup/plugin-replace": "npm:5.0.7"
-    "@xapp/chat-widget-core": "npm:1.106.1"
-    "@xapp/stentor-chat-widget": "npm:1.108.0"
+    "@xapp/chat-widget-core": "npm:1.107.2"
+    "@xapp/stentor-chat-widget": "npm:1.111.1"
     socket.io-client: "npm:4.8.4"
     store: "npm:2.0.12"
     tslib: "npm:2.8.1"
@@ -4390,7 +4390,7 @@ __metadata:
     react-dom: ^18.0.0 || ^19.0.0
     react-redux: ^9.0.0
     stentor-models: ^1.0.0
-  checksum: 10c0/dd9b6a442fe8672acf3fc32a9ea5b4615d8319855b018f42e255c293d48bce15c1d14e6916fa3ddedd666adb7d918581d0c5ce8b680996f08470d476dfdd6399
+  checksum: 10c0/7b9797083de5af79510abcade5b9d1ae4f8578b18b0019844ab6786191327776e149c03698e583c7049eec5d0e27441e5446186d248a63465fd8f40ad490eb2d
   languageName: node
   linkType: hard
 
@@ -4398,18 +4398,6 @@ __metadata:
   version: 2.0.3
   resolution: "@xapp/patterns@npm:2.0.3"
   checksum: 10c0/55517c28ca08ff3c1e8656bf56d3b701e950e1392eecc9be0788fdc4ebde02dcc4ddb88f854ea909b0fa8248fa0fadf4387b4c7b8da5dfc3153716c30b629694
-  languageName: node
-  linkType: hard
-
-"@xapp/stentor-chat-widget@npm:1.108.0":
-  version: 1.108.0
-  resolution: "@xapp/stentor-chat-widget@npm:1.108.0"
-  dependencies:
-    stentor-guards: "npm:1.74.11"
-  peerDependencies:
-    react: ^18.0.0 || ^19.0.0
-    stentor-models: ^1.0.0
-  checksum: 10c0/4fab008ee15600025a34a058590a094621c46fd82576385d479ac161ae72ba089de5243d733827a73d1cb02b0ae3e9efa57f6f4f2d0f1abfe1361c2c4b48237a
   languageName: node
   linkType: hard
 
@@ -4422,6 +4410,18 @@ __metadata:
   peerDependencies:
     stentor-models: 1.x
   checksum: 10c0/dc9261edc7079730045326556a42c677381ce55fa71d7a50b653e7b26a2971aad8797addbc3d0e51239db56dd817d97b306213611f6967fcdb496482c7dad50b
+  languageName: node
+  linkType: hard
+
+"@xapp/stentor-chat-widget@npm:1.111.1":
+  version: 1.111.1
+  resolution: "@xapp/stentor-chat-widget@npm:1.111.1"
+  dependencies:
+    stentor-guards: "npm:1.74.13"
+  peerDependencies:
+    react: ^18.0.0 || ^19.0.0
+    stentor-models: ^1.0.0
+  checksum: 10c0/1a8694acb8f53776b933ce44ec3034ccd20b738c3e7495230d5e50cceeab5068627956aaf0a91426df580d691e5ef1a3e22ea28da274d13ed9cc5ecb1dfa543a
   languageName: node
   linkType: hard
 
@@ -5870,6 +5870,13 @@ __metadata:
   version: 3.1.3
   resolution: "csstype@npm:3.1.3"
   checksum: 10c0/80c089d6f7e0c5b2bd83cf0539ab41474198579584fa10d86d0cafe0642202343cbc119e076a0b1aece191989477081415d66c9fefbf3c957fc2fc4b7009f248
+  languageName: node
+  linkType: hard
+
+"csstype@npm:^3.2.2":
+  version: 3.2.4
+  resolution: "csstype@npm:3.2.4"
+  checksum: 10c0/29568f520e1e47b2e6e88e2cffe3b5369f08c1245c73e69595623cafb38816bd353387e0d665ce4330cfe2c9244f2a4671abe761cbd0b535bc27fab12b6b8a25
   languageName: node
   linkType: hard
 
@@ -10169,18 +10176,18 @@ __metadata:
     "@docusaurus/theme-mermaid": "npm:3.10.2"
     "@mdx-js/react": "npm:^3.1.1"
     "@tsconfig/docusaurus": "npm:2.0.10"
-    "@types/react": "npm:19.2.2"
+    "@types/react": "npm:19.3.3"
     "@types/react-helmet": "npm:6.1.11"
     "@types/react-router-dom": "npm:5.3.3"
-    "@xapp/chat-widget": "npm:1.115.1"
+    "@xapp/chat-widget": "npm:1.120.1"
     "@xapp/chat-widget-components": "file:./vendor/chat-widget-components"
     clsx: "npm:2.1.1"
-    react: "npm:19.2.0"
-    react-dom: "npm:19.2.0"
+    react: "npm:19.3.1"
+    react-dom: "npm:19.3.1"
     react-redux: "npm:9.3.1"
     redux: "npm:5.0.1"
     redux-thunk: "npm:3.1.0"
-    stentor-models: "npm:1.85.0"
+    stentor-models: "npm:1.87.0"
   languageName: unknown
   linkType: soft
 
@@ -11588,14 +11595,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-dom@npm:19.2.0":
-  version: 19.2.0
-  resolution: "react-dom@npm:19.2.0"
+"react-dom@npm:19.3.1":
+  version: 19.3.1
+  resolution: "react-dom@npm:19.3.1"
   dependencies:
-    scheduler: "npm:^0.27.0"
+    scheduler: "npm:^0.28.0"
   peerDependencies:
-    react: ^19.2.0
-  checksum: 10c0/fa2cae05248d01288e91523b590ce4e7635b1e13f1344e225f850d722a8da037bf0782f63b1c1d46353334e0c696909b82e582f8cad607948fde6f7646cc18d9
+    react: ^19.3.1
+  checksum: 10c0/382700916313b2ebc46acee80642f300bb8601eac6a9e7fefade5b8b30e66b05bf3aaa56a3c964589fcd578d27b486e847470c2697d879264e766661ff49fac7
   languageName: node
   linkType: hard
 
@@ -11728,10 +11735,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:19.2.0":
-  version: 19.2.0
-  resolution: "react@npm:19.2.0"
-  checksum: 10c0/1b6d64eacb9324725bfe1e7860cb7a6b8a34bc89a482920765ebff5c10578eb487e6b46b2f0df263bd27a25edbdae2c45e5ea5d81ae61404301c1a7192c38330
+"react@npm:19.3.1":
+  version: 19.3.1
+  resolution: "react@npm:19.3.1"
+  checksum: 10c0/f0ed036d1223562c09c8347858ca712733ea6e27a30db709ee9c3f3f176d3e9e767afce735d59956addf3d030102e256bba82dea635fc1bdb0e01107e98fef10
   languageName: node
   linkType: hard
 
@@ -12237,10 +12244,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"scheduler@npm:^0.27.0":
-  version: 0.27.0
-  resolution: "scheduler@npm:0.27.0"
-  checksum: 10c0/4f03048cb05a3c8fddc45813052251eca00688f413a3cee236d984a161da28db28ba71bd11e7a3dd02f7af84ab28d39fb311431d3b3772fed557945beb00c452
+"scheduler@npm:^0.28.0":
+  version: 0.28.0
+  resolution: "scheduler@npm:0.28.0"
+  checksum: 10c0/783c8e5ce89d41273a02ed6dc0e3d24bd60e05c9e8f7e3adfc6c82e7c69935500d90e343f1ee26d592fc7504e8a2532573c6368def3e93bfe812391fa53efaf4
   languageName: node
   linkType: hard
 
@@ -12749,12 +12756,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stentor-constants@npm:1.74.11":
-  version: 1.74.11
-  resolution: "stentor-constants@npm:1.74.11"
+"stentor-constants@npm:1.74.13":
+  version: 1.74.13
+  resolution: "stentor-constants@npm:1.74.13"
   peerDependencies:
     stentor-models: 1.x
-  checksum: 10c0/2ac98d3bfe22dd567984bb0a11593aca689b73bf0cbc6dfe12c079c60854f7dbb0f8b349b1f921470f569d0b317debd64f0c0405c883723d8218a2fccb301269
+  checksum: 10c0/66c600fbc840c606ead9d09cd5a011204bac24f5a74902e740da24dd00c39166a796c212154a2860a352f1124a55a44758eab95c320d8de25c92ff82f5c91c73
   languageName: node
   linkType: hard
 
@@ -12769,23 +12776,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stentor-guards@npm:1.74.11":
-  version: 1.74.11
-  resolution: "stentor-guards@npm:1.74.11"
+"stentor-guards@npm:1.74.13":
+  version: 1.74.13
+  resolution: "stentor-guards@npm:1.74.13"
   dependencies:
-    stentor-constants: "npm:1.74.11"
+    stentor-constants: "npm:1.74.13"
   peerDependencies:
     stentor-models: 1.x
-  checksum: 10c0/ad3c7f7293aa8b9c500d966cc9c46b83d9c9b216a16e549aae74df0d2289f68afcbbb865dab381d027a9adb4e83b46fcde964628ab372b40009b4f86983ea507
+  checksum: 10c0/3dcf6d34fa8f36a284217c00f8baf49bfa1291b4ab02e6e7e524125778a66c21bb2adb141eee12b8486523a93d3721fec4e6d738fcb69a77571bd026b2ff9844
   languageName: node
   linkType: hard
 
-"stentor-models@npm:1.85.0":
-  version: 1.85.0
-  resolution: "stentor-models@npm:1.85.0"
+"stentor-models@npm:1.87.0":
+  version: 1.87.0
+  resolution: "stentor-models@npm:1.87.0"
   dependencies:
     "@xapp/patterns": "npm:2.0.3"
-  checksum: 10c0/8a9691e8dcc19c6d662cbee8dd72f8a80d7c0fd4d165e8c9b15283406eb61970e3f8cea82ee66cfaacae024a0aa93626d1fee95b0bcf887db8c2dccba1fd2103
+  checksum: 10c0/e433a35856e25f645dfd5778005b1f9545808b28b31e72e5cc8850d9ab2cec262e7af21f829fc5b42128e31a840b69289b6f8e2824e32d2189ec6e0c5e9ad8b9
   languageName: node
   linkType: hard
 

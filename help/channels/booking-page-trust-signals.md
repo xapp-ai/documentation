@@ -3,10 +3,6 @@ title: Booking Page Trust Signals
 sidebar_label: Booking Page Trust Signals
 ---
 
-:::info Beta
-This feature is in beta and is being turned on account by account. Contact [support](/help/support) to have it enabled.
-:::
-
 Trust signals add a header above the form on your booking page. It shows your Google rating and up to four short "pills" such as _Licensed and insured_ or _Free estimates_, so visitors see why to book with you before they fill in the form.
 
 ## What the booking page shows
