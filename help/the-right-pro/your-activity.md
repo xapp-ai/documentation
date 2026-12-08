@@ -13,7 +13,7 @@ Once you have [claimed your page](/help/the-right-pro/claim-your-page) on [The R
 ## Find it
 
 1. Open `theright.pro/pro`.
-2. Sign in with the same email address you claimed with. We email you a link; there is no password.
+2. Sign in with the same email address you claimed with. We email you a link; there is no password. The claim belongs to that address's account: another address at the same domain is a different account and does not see it.
 
 Each business you have claimed has its own section. Choose **Last 30 days** or **Last 90 days** at the top.
 

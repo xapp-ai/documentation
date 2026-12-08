@@ -30,7 +30,7 @@ The claim page shows the exact ending we expect for your business.
 2. At the bottom of the page, under **About this page**, press **Claim this page**.
 3. Enter your email address at your website's domain and press **Email me a sign-in link**.
 4. Open the email and press the button in it. Opening the link proves the address is yours. There is no password. If the link opens in another browser, type the code from the email into the claim page instead.
-5. Back on the claim page, press **Claim this page**.
+5. Back on the claim page, which now shows the address you are signed in as, press the **Claim this page** button to confirm.
 
 You land on your owner area, at `theright.pro/pro`, with your business listed and its activity for the last 30 days. Come back to that address any time and sign in the same way.
 
@@ -51,9 +51,10 @@ We check ownership by email only, so some businesses cannot claim online yet. In
 
 ## Give up or lose a claim
 
-- To give a claim up, open your owner area and press **Give up this claim** under the business. You stop seeing its activity, and you can claim the page again later. Once you give it up the page is open to be claimed again, by you or by another person with an address at the same website domain. If someone else claims it first, the page says it has already been claimed.
-- We can remove a claim that should not have been made, for example when a business changes hands.
+- **Giving a claim up.** Open your owner area and press **Give up this claim** under the business. You stop seeing its activity.
+- **Claiming again.** A page whose claim was given up is open to be claimed again, by you or by anyone else with an address at the same website domain. If someone else claims it first, the page says it has already been claimed.
+- **Losing a claim.** We can remove a claim that should not have been made, for example when a business changes hands.
 
 ## What happens to your details
 
-A claim records your account and the domain of the address you claimed with, not the address itself. Your email address is never shown on your page or sent to analytics.
+A claim belongs to the account you signed in with when you claimed. The claim itself records that account and the domain of your address, not the address. Your email address is never shown on your page or sent to analytics.
