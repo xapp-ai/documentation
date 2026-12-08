@@ -19,6 +19,7 @@ const sidebars = {
       link: { type: "doc", id: "getting-started" },
       items: [
         doc("studio/getting-started", "Your Studio Home"),
+        doc("studio/assistant", "Studio Assistant"),
         doc("features", "All Features"),
         doc("use-cases", "Use Cases"),
         doc("technology", "How the AI Works"),
@@ -62,6 +63,8 @@ const sidebars = {
         doc("leads/lead-origin", "Lead Origin"),
         doc("leads/revenue-and-roi", "Revenue and ROI"),
         doc("leads/lead-alerts", "Lead Alerts"),
+        doc("leads/email-settings", "Email Settings"),
+        doc("leads/monthly-recap", "Monthly Recap"),
         doc("transcripts/phone-calls", "Phone Call Transcripts"),
         doc("get-more-leads", "Get More Leads"),
       ],
@@ -152,7 +155,10 @@ const sidebars = {
     {
       type: "category",
       label: "Organization Settings",
-      items: [doc("organization/settings", "Organization Settings")],
+      items: [
+        doc("organization/settings", "Organization Settings"),
+        doc("organization/agency-client-map", "Agency Client Map"),
+      ],
     },
     {
       type: "category",
@@ -172,6 +178,19 @@ const sidebars = {
           ],
         },
         { type: "link", label: "AI Agent Discovery", href: "/docs/ai-agents/ai-agent-discovery" },
+      ],
+    },
+    {
+      type: "category",
+      label: "The Right Pro",
+      link: { type: "doc", id: "the-right-pro/index" },
+      items: [
+        doc("the-right-pro/claim-your-page", "Claim Your Page"),
+        doc("the-right-pro/your-activity", "Your Activity"),
+        doc("the-right-pro/edit-your-page", "Edit Your Page"),
+        doc("the-right-pro/ai-readiness-score", "AI Readiness Score"),
+        doc("the-right-pro/pro-rank", "Pro Rank"),
+        doc("the-right-pro/weekly-digest", "Weekly Digest"),
       ],
     },
     {
