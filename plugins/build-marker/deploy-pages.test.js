@@ -8,6 +8,8 @@ const path = require("path");
 // - it finds the site by the default artifact name, uploaded by the build job of the same run.
 // - it needs pages: write and id-token: write, and the github-pages environment.
 // - v5.0.1 changed how reporting_interval is used (backoff up to 30 s): we pass no inputs at all.
+// - upload-pages-artifact v4+ leaves every file or folder starting with a dot out of the artifact.
+//   Only .nojekyll is one, and Pages runs no Jekyll on a site deployed from an artifact.
 // - its success is not the last word: the live site must then serve this commit.
 // Plain text, no YAML parser: install-guides.yml runs these tests without installing dependencies.
 
@@ -26,6 +28,14 @@ test("the build job uploads one Pages artifact, under the default name", () => {
   assert.strictEqual(code.match(/actions\/upload-pages-artifact@/g).length, 1);
   const upload = build.slice(build.indexOf("actions/upload-pages-artifact@"));
   assert.match(upload, /^\S+\n\s+with:\n\s+path: build\s*$/);
+});
+
+test("nothing the site serves is a hidden file, which the Pages artifact leaves out", () => {
+  const hidden = fs
+    .readdirSync(path.join(__dirname, "..", "..", "static"), { recursive: true })
+    .filter((f) => path.basename(f).startsWith(".") && path.basename(f) !== ".DS_Store");
+  // To publish one (.well-known, say), set include-hidden-files: true on upload-pages-artifact (v5+).
+  assert.deepStrictEqual(hidden, [".nojekyll"]);
 });
 
 test("the deploy job publishes main only, after the build, with the access Pages needs", () => {
