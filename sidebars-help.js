@@ -176,6 +176,14 @@ const sidebars = {
     },
     {
       type: "category",
+      label: "The Right Pro",
+      items: [
+        doc("the-right-pro/claim-your-page", "Claim Your Page"),
+        doc("the-right-pro/your-activity", "Your Activity"),
+      ],
+    },
+    {
+      type: "category",
       label: "Partner API",
       items: [
         { type: "link", label: "Partner Integration", href: "/docs/partners/partner-integration" },
