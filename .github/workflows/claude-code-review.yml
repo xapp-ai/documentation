@@ -47,6 +47,30 @@ jobs:
             Use the repository's CLAUDE.md for guidance on style and conventions. Be constructive and helpful in your feedback.
 
             Use `gh pr comment` with your Bash tool to leave your review as a comment on the PR.
+
+            Post exactly ONE comment, in this format:
+
+            ## Claude Code Review
+
+            **Verdict:** either "LGTM -- no verified findings" or "N verified finding(s)"
+
+            ### Must fix before merge
+
+            ### Optional suggestions
+
+            The verdict line is read by the merge tooling, so write it exactly:
+            - N counts ONLY the must-fix findings: something a reader would be misled by or that
+              breaks the site (a wrong fact or instruction, a broken link, a missing sidebar
+              entry or redirect, a build error, leaked private information, a CLAUDE.md rule
+              broken). Verify each one against the diff and the repository before counting it.
+            - With no must-fix findings the line is `**Verdict:** LGTM -- no verified findings`,
+              however many optional suggestions you have. Optional suggestions (wording, style,
+              nice-to-haves) never withhold the LGTM and are never counted. Never write
+              "0 verified findings".
+            - Otherwise the line is `**Verdict:** N verified finding(s)` and each must-fix finding
+              is listed under "Must fix before merge" with its file and line and a suggested fix.
+            - Leave a section out when it has nothing in it. Always post the comment, also when
+              the verdict is LGTM.
           
           # See https://github.com/anthropics/claude-code-action/blob/main/docs/usage.md
           # or https://docs.claude.com/en/docs/claude-code/sdk#command-line for available options
