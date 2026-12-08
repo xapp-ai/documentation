@@ -11,6 +11,7 @@ Guides for setting up XAPP AI and getting the most from your leads. New here? St
 
 - [Getting Started](./getting-started.md): create your account and put XAPP on your site.
 - [Your Studio Home](./studio/getting-started.md): the setup checklist, search and the Agentic Inbox.
+- [Studio Assistant](./studio/assistant.md) (beta): ask Studio to find a page, tell you about your leads or change a setting for you.
 - [Install on your website](./install.md): step-by-step guides for WordPress, site builders and frameworks.
 
 ## Leads
