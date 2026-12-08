@@ -89,7 +89,7 @@ The **Leads Dashboard** has a chart for each origin field: **Contact Method**, *
 2. Click a slice in the **Contact Method**, **Agent Type**, **Capture Platform** or **Source System** chart. For example, click **MCP** to see only leads from AI agents.
 3. The whole dashboard now counts only those leads, and the filter shows as a chip at the top, named after the chart you clicked. Remove the chip to clear it.
 
-You can combine an origin filter with the filters in **Add Filter**, such as Channel or Referring Source. The **Capture Surface** chart doesn't filter, and the origin fields aren't in the **Add Filter** menu.
+You can combine an origin filter with the filters in **Add Filter**, such as Channel or Referring Source. The **Capture Surface** chart doesn't filter, and the other origin fields aren't in the **Add Filter** menu (Device is, see [Filter leads by device](#filter-leads-by-device)).
 
 ## Filter leads by device
 
@@ -108,7 +108,7 @@ The list shows only leads from that device, a **Device** chip shows the filter, 
 
 **On the Leads Dashboard:** click **Add Filter**, then pick **Desktop**, **Mobile** or **Tablet** under **Device**. The whole dashboard then counts only those leads. Remove the chip to clear it.
 
-**How the device is decided.** The chat and form widgets record the visitor's device on each visit, from the browser's user agent, its client hints and the screen size. This is the same classification as the device filter on the Traffic page. A lead takes the device of the visit it was sent from.
+**How the device is decided.** The chat and form widgets record the visitor's device on each visit, from the browser's user agent, its client hints and the screen size. This is the same classification as the [device filter on the Traffic page](../traffic/filter-by-device.md). A lead takes the device of the visit it was sent from.
 
 **Leads with no device.** Leads from before this feature have no device, and neither do leads that did not come through a widget (phone calls, partner leads, leads that AI agents send through the API, emailed leads). While a device filter is on, these leads are left out.
 
