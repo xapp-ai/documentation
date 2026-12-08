@@ -8,7 +8,7 @@ description: An opt-in email in the first days of each month with last month's l
 This feature is in beta. It is available to every account and is marked **Beta** in Studio; details may change while it is in beta.
 :::
 
-The monthly recap is an email about how last month went for the businesses in one organization. It is opt-in: you get one only if you set it up in your [Email settings](./email-settings.md).
+The monthly recap is an email about how last month went for the businesses in one organization. It is opt-in: you get one only if you set it up on the [Email Notifications](./email-settings.md) tab of your Settings.
 
 A recap is about one organization, and covers all of its apps or the ones you choose. You can set up several recaps, for example one per organization. Each is its own email, and the subject names the organization so you can tell them apart.
 
@@ -53,7 +53,7 @@ Everything else in the email is not written by AI: **every figure, label and lin
 
 ## Set one up
 
-1. Select your account icon at the top right of Studio to open your **Settings** page, and find **Email settings**.
+1. Select your account icon at the top right of Studio to open your **Settings** page, and select the **Email Notifications** tab.
 2. Under **Monthly recaps**, select **Add a monthly recap**.
 3. Choose the **Organization**.
 4. Under **Apps**, leave **All apps, including apps added later** ticked, or untick it and tick the apps you want.
@@ -69,4 +69,4 @@ Every recap email has an **Unsubscribe** link at the bottom. Select it and confi
 
 The link stops that one recap. Any other recaps you set up keep coming.
 
-An unsubscribed recap stays in your Email settings marked **Unsubscribed**, where you can **Resume** it or **Remove** it. You can also stop a recap at any time by removing it in Email settings.
+An unsubscribed recap stays on your Email Notifications tab marked **Unsubscribed**, where you can **Resume** it or **Remove** it. You can also stop a recap at any time by removing it on the Email Notifications tab.

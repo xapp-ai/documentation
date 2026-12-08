@@ -8,15 +8,15 @@ description: See every email XAPP sends you for each of your businesses, whether
 This feature is in beta. It is available to every account and is marked **Beta** in Studio; details may change while it is in beta.
 :::
 
-**Email settings** is the one place that shows every email XAPP sends you: whether you get it for each of your businesses, why, and where it is changed. It is also where you set up your [monthly recaps](./monthly-recap.md).
+The **Email Notifications** tab of your Settings page is the one place that shows every email XAPP sends you: whether you get it for each of your businesses, why, and where it is changed. It is also where you set up your [monthly recaps](./monthly-recap.md).
 
 These are your own settings. Nothing here changes what anyone else receives.
 
 ## Where it is
 
-Select your account icon at the top right of Studio to open your **Settings** page, then find **Email settings**.
+Select your account icon at the top right of Studio to open your **Settings** page, then select the **Email Notifications** tab. Its address is `/settings#email-settings`, so you can bookmark it.
 
-The section has three parts, in this order:
+The tab has three parts, in this order:
 
 1. **Monthly recaps**: the recaps you have set up, and the button to add one.
 2. **Lead notifications**: your own lead alerts and lead summaries.
@@ -51,7 +51,7 @@ Every email shows a status and one sentence that gives the reason.
 
 ## Who controls each email
 
-**You.** Lead alerts, the weekly and monthly lead summaries, and the monthly recap are on only when you subscribe. New lead notifications can also be a subscription of your own. Lead alerts and summaries are changed under **Lead notifications** in the same section; the row has a link that takes you there. Monthly recaps are changed at the top of the section.
+**You.** Lead alerts, the weekly and monthly lead summaries, and the monthly recap are on only when you subscribe. New lead notifications can also be a subscription of your own. Lead alerts and summaries are changed under **Lead notifications** on the same tab; the row has a link that takes you there. Monthly recaps are changed at the top of the tab.
 
 **The business's lead email list.** A business sends each new lead to the addresses on its own lead email list. If your address is on that list, **New lead notifications** shows **On** with the reason "Your address is on this business's lead email list." That list belongs to the business, not to you: the **Lead email list** link on the row opens the business's settings, where someone who can edit the business changes it.
 
