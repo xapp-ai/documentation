@@ -183,9 +183,11 @@ const sidebars = {
     {
       type: "category",
       label: "The Right Pro",
+      link: { type: "doc", id: "the-right-pro/index" },
       items: [
         doc("the-right-pro/claim-your-page", "Claim Your Page"),
         doc("the-right-pro/your-activity", "Your Activity"),
+        doc("the-right-pro/edit-your-page", "Edit Your Page"),
       ],
     },
     {
