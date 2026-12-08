@@ -59,7 +59,7 @@ Every client and competitor can carry two links and one line about advertising.
 ### Google ads and Facebook ads
 
 - **Google ads** opens Google's Ads Transparency Center, filtered to the business's website domain. The link is shown when the business has a website of its own; a social media profile or a directory listing used as a website does not count.
-- **Facebook ads** opens Meta's Ad Library, searched for the business's active ads in the United States: by its Facebook page when that is known, otherwise by the business's name. A search by name can include other advertisers with a similar name.
+- **Facebook ads** opens Meta's Ad Library, searched for the business's active ads in the United States: by its Facebook page when that is known, otherwise by the business's name. A search by name can include other advertisers with a similar name. Results are limited to the United States.
 
 Both links open the public library in a new tab. **XAPP links to the libraries and does not copy ads.** No ad is fetched, stored or shown in Studio, so what you see is whatever the library shows at that moment. A business that is not running ads has an empty result there.
 
