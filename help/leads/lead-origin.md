@@ -1,7 +1,7 @@
 ---
 title: Lead Origin
 sidebar_label: Lead Origin
-description: The fields that say where each lead came from (chat, form, AI agent, partner or phone) and which AI assistant sent the visitor, where they show in Studio (the Source card on a lead), how to filter by them, and where they appear in emails and webhooks.
+description: The fields that say where each lead came from (chat, form, AI agent, partner or phone) and which AI assistant sent the visitor, the device the visitor was on, where they show in Studio (the Source card on a lead), how to filter by them, and where they appear in emails and webhooks.
 ---
 
 Every lead records where it came from: the channel it arrived on, how the person got in touch, whether an AI or a person handled it, and which system captured it. Together these fields are the lead's **origin**. You see them in Studio, you can filter the leads dashboard by them, and they are sent with lead emails and webhooks.
@@ -18,6 +18,7 @@ Every lead records where it came from: the channel it arrived on, how the person
 | `capturePlatform` | **Capture platform** | The platform it was captured on | `xapp-ai`, or for a partner lead the partner's platform name (lowercase, with dashes) |
 | `utmSource`, `utmMedium`, `utmCampaign` | **UTM source**, **UTM medium**, **UTM campaign** | The marketing campaign that brought the visitor | Whatever the page's UTM tags said |
 | `aiReferral`, `aiReferralMethod` | **AI assistant** (beta) | The AI assistant that sent the visitor to the website, and how XAPP knows | See [AI assistant referrals](#ai-assistant-referrals) |
+| `deviceType` | **Device** (beta) | The kind of device the visitor was on when they sent the lead | `desktop`, `mobile`, `tablet`. See [Filter leads by device](#filter-leads-by-device) |
 
 A field is left empty when it isn't known. Values the lead arrives with always win; XAPP fills in only the ones that are missing.
 
@@ -88,11 +89,32 @@ The **Leads Dashboard** has a chart for each origin field: **Contact Method**, *
 2. Click a slice in the **Contact Method**, **Agent Type**, **Capture Platform** or **Source System** chart. For example, click **MCP** to see only leads from AI agents.
 3. The whole dashboard now counts only those leads, and the filter shows as a chip at the top, named after the chart you clicked. Remove the chip to clear it.
 
-You can combine an origin filter with the filters in **Add Filter**, such as Channel or Referring Source. The **Capture Surface** chart doesn't filter, and the origin fields aren't in the **Add Filter** menu.
+You can combine an origin filter with the filters in **Add Filter**, such as Channel or Referring Source. The **Capture Surface** chart doesn't filter, and the other origin fields aren't in the **Add Filter** menu (Device is, see [Filter leads by device](#filter-leads-by-device)).
+
+## Filter leads by device
+
+:::info Beta
+This filter is in beta and may change.
+:::
+
+You can narrow leads to the kind of device the visitor was on when they sent the lead: **Desktop**, **Mobile** or **Tablet**.
+
+**On the Leads list** (an app's **Leads** page, or the organization's):
+
+1. Click **Filters**.
+2. Pick a value in **Device**.
+
+The list shows only leads from that device, a **Device** chip shows the filter, and **Clear All** removes it. Like the other filters, it is kept in the page's address (`deviceType=mobile`), so you can bookmark the view. **View Leads Dashboard** carries it to the dashboard.
+
+**On the Leads Dashboard:** click **Add Filter**, then pick **Desktop**, **Mobile** or **Tablet** under **Device**. The whole dashboard then counts only those leads. Remove the chip to clear it.
+
+**How the device is decided.** The chat and form widgets record the visitor's device on each visit, from the browser's user agent, its client hints and the screen size. This is the same classification as the [device filter on the Traffic page](../traffic/filter-by-device.md). A lead takes the device of the visit it was sent from.
+
+**Leads with no device.** Leads from before this feature have no device, and neither do leads that did not come through a widget (phone calls, partner leads, leads that AI agents send through the API, emailed leads). While a device filter is on, these leads are left out.
 
 ## In lead emails and webhooks
 
-The AI assistant fields (`aiReferral`, `aiReferralMethod`) are not sent in lead emails or webhooks yet. They are in Studio and the lead API only.
+The AI assistant fields (`aiReferral`, `aiReferralMethod`) and the device (`deviceType`) are not sent in lead emails or webhooks yet. They are in Studio and the lead API only.
 
 **Lead notification emails.** Each origin field that has a value is listed with the lead's other details, under the same names as in Studio: Contact method, Agent type, Source system, Capture surface, Capture platform, UTM source, UTM medium and UTM campaign.
 
