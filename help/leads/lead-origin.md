@@ -1,7 +1,7 @@
 ---
 title: Lead Origin
 sidebar_label: Lead Origin
-description: The fields that say where each lead came from (chat, form, AI agent, partner or phone), where they show in Studio (the Source card on a lead), how to filter by them, and where they appear in emails and webhooks.
+description: The fields that say where each lead came from (chat, form, AI agent, partner or phone) and which AI assistant sent the visitor, where they show in Studio (the Source card on a lead), how to filter by them, and where they appear in emails and webhooks.
 ---
 
 Every lead records where it came from: the channel it arrived on, how the person got in touch, whether an AI or a person handled it, and which system captured it. Together these fields are the lead's **origin**. You see them in Studio, you can filter the leads dashboard by them, and they are sent with lead emails and webhooks.
@@ -17,6 +17,7 @@ Every lead records where it came from: the channel it arrived on, how the person
 | `captureSurface` | **Capture surface** | The exact place it was captured | `chat-widget`, `form-widget`, `widget`, `mcp`, `webmcp`, `partner-api` |
 | `capturePlatform` | **Capture platform** | The platform it was captured on | `xapp-ai`, or for a partner lead the partner's platform name (lowercase, with dashes) |
 | `utmSource`, `utmMedium`, `utmCampaign` | **UTM source**, **UTM medium**, **UTM campaign** | The marketing campaign that brought the visitor | Whatever the page's UTM tags said |
+| `aiReferral`, `aiReferralMethod` | **AI assistant** (beta) | The AI assistant that sent the visitor to the website, and how XAPP knows | See [AI assistant referrals](#ai-assistant-referrals) |
 
 A field is left empty when it isn't known. Values the lead arrives with always win; XAPP fills in only the ones that are missing.
 
@@ -33,6 +34,38 @@ A field is left empty when it isn't known. Values the lead arrives with always w
 
 Leads from older chat widgets (`widget`) get contact method `chat` and agent type `unknown`. Leads captured from email get their origin from the email they came in, for example `servicetitan`, `jobber-booking` or `direct-email` as the source system.
 
+## AI assistant referrals
+
+:::info Beta
+The AI assistant field is in beta. It is filled in on every account for leads captured after it shipped; leads from before then have no value.
+:::
+
+When someone asks an AI assistant such as ChatGPT for a pro, follows its link to the business's website and then leaves a lead there, the lead records which assistant sent them. This is different from a lead an AI agent created itself through your MCP endpoint (Channel `mcp`): that lead is the agent's own and has no AI assistant value.
+
+| `aiReferral` | Shown as |
+|---|---|
+| `chatgpt` | ChatGPT |
+| `gemini` | Gemini |
+| `claude` | Claude |
+| `perplexity` | Perplexity |
+| `copilot` | Copilot |
+| `meta-ai` | Meta AI |
+| `grok` | Grok |
+| `deepseek` | DeepSeek |
+| `you` | You.com |
+| `phind` | Phind |
+| `google-ai-overview` | Google AI Overview |
+
+`aiReferralMethod` says how the assistant was found. The first of these that names an assistant wins:
+
+1. `utm`: the visitor's link carried the assistant's UTM tag, for example `utm_source=chatgpt.com`, which ChatGPT adds to many of its links.
+2. `referrer`: the browser reported the assistant's site (for example `chatgpt.com`) as the page the visitor came from.
+3. `visit`: the widget recorded the assistant on an earlier page of the same visit, before the lead was left.
+
+It applies to chat, form, booking page and Reserve with Google leads alike.
+
+**What it can't see.** Assistant apps, such as ChatGPT's phone app, often open links without a referrer or a UTM tag, so those visits look like someone typed the address and are not attributed. A homeowner who calls the phone number shown on an assistant's business listing never reaches the website, so that call is not attributed either. Treat the count as a floor, not a total.
+
 ## Where it shows in Studio
 
 ### On a lead
@@ -41,12 +74,13 @@ Open a lead from **Leads**. The **Source** card shows:
 
 - **Channel**, **Referring source** and **Received** on the first row. Click Channel or Referring source to see every lead with the same value.
 - Below them, each origin field that has a value: **Contact method**, **Agent type**, **Source system**, **Capture surface**, **Capture platform**, **UTM source**, **UTM medium** and **UTM campaign**. These show the stored value as it is, for example `self_serve` or `chat-widget`.
+- **AI assistant**, when an assistant sent the visitor: its name and how it was found, for example **ChatGPT (UTM tag)**, **Gemini (referrer)** or **Claude (visit)**.
 
 In the **Leads** list, the icon on each row shows the channel. Leads from AI agents (MCP and WebMCP) have a robot icon.
 
 ### On the Leads Dashboard
 
-The **Leads Dashboard** has a chart for each origin field: **Contact Method**, **Agent Type**, **Capture Platform**, **Source System** and **Capture Surface**. Here the values are written out: dashes and underscores become spaces and each word is capitalized, so `self_serve` shows as **Self Serve**, `partner-api` as **Partner Api** and `xapp-ai` as **XAPP AI**. A few have their own names: `chat-widget` and `widget` show as **Chat**, `form-widget` as **Form**, `mcp` as **MCP** and `webmcp` as **WebMCP**.
+The **Leads Dashboard** has a chart for each origin field: **Contact Method**, **Agent Type**, **Capture Platform**, **Source System** and **Capture Surface**. Next to the UTM charts, the **AI Assistant** chart counts leads by the assistant that sent the visitor, using the names in the table above. Like the UTM charts, it appears only when at least one lead in the date range has a value. Here the values are written out: dashes and underscores become spaces and each word is capitalized, so `self_serve` shows as **Self Serve**, `partner-api` as **Partner Api** and `xapp-ai` as **XAPP AI**. A few have their own names: `chat-widget` and `widget` show as **Chat**, `form-widget` as **Form**, `mcp` as **MCP** and `webmcp` as **WebMCP**.
 
 ## Filter the dashboard by origin
 
