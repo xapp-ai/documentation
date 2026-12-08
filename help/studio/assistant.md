@@ -5,7 +5,7 @@ description: Ask the assistant in Studio to find a page, tell you about your lea
 ---
 
 :::info Beta
-This feature is in beta. It is turned on per organization or per user: switch it on for yourself under [Turn it on](#turn-it-on), or contact [support](/help/support) to have it enabled for your organization.
+This feature is in beta. It is turned on per organization or per user: switch it on for yourself as described below, or contact [support](/help/support) to have it enabled for your organization.
 :::
 
 The Studio assistant is a chat that sits beside your work in Studio. It knows which Location (a business in Studio) and page you have open, so you can ask it to find things, tell you about your leads, or make a change for you.
@@ -87,7 +87,7 @@ Some pages are shown only to some accounts, depending on role, plan or the featu
 - "What integrations do we have connected?"
 - "What changed recently?"
 
-Every answer about leads states the period it covers. Totals link to the dashboard for the same period, and each lead links to its own page, so you can open what the assistant is talking about.
+Answers about leads state the period they cover. Totals link to the dashboard for the same period, and each lead links to its own page, so you can open what the assistant is talking about.
 
 ## Things it can do for you
 
@@ -146,7 +146,7 @@ You can also ask the assistant "what changed recently?". Both cover changes made
 - **Handle credentials.** It never asks for, accepts or enters an API key, password or token.
 - **Add, change or disconnect an integration itself.** It walks you through it; you connect it on the Integrations page.
 - **Change anything for someone with view-only access.** See [What you are allowed to change](#what-you-are-allowed-to-change).
-- **Leave nobody receiving leads.** It will not remove the last email address that receives your leads. To replace an address, ask it to add the new one and remove the old one together.
+- **Remove the last lead email recipient.** It will not remove the last email address that receives your leads. To replace an address, ask it to add the new one and remove the old one together.
 - **Guess an email address.** It only uses an address you typed in the conversation.
 - **Change text alerts.** It changes who receives lead emails, not text alerts.
 
