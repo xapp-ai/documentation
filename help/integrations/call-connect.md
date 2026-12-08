@@ -44,6 +44,26 @@ Because we dial the customer as soon as you press 1, the 8 am to 9 pm limit appl
 
 A lead that arrives after hours is called at the next time both are open, for example a lead at 11 pm is called at 8 am the next morning.
 
+## What your customer is told
+
+After sending a request through your form or booking page, the customer's confirmation says that you will try to call, when, and from which number when it is your own Call Connect number:
+
+| When the request arrives            | What the customer reads                                                                                                          |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Inside your calling hours           | "Your Business will try to call you within a few minutes, from (555) 123-4567. Please keep your phone nearby."                   |
+| Before you open, the same day       | "Your Business will try to call you later today, around 8:30 AM, from (555) 123-4567."                                           |
+| After hours                         | "Your Business is closed right now. They will try to call you when they open, around 8:30 AM tomorrow (Tuesday), from (555) 123-4567." |
+| On a day you marked closed          | "Your Business will try to call you when they are next open, from (555) 123-4567."                                               |
+
+- The time comes from your calling hours in [Settings](#settings), including the short wait after you open, and is always shown in your business's time zone.
+- No time is promised when the day of the call is a holiday or time off in your booking availability.
+- The message says "will try to call" because a call depends on [which leads get a call](#which-leads-get-a-call-and-when) and on you answering.
+- The message appears once the request has been sent, not on the review step before it.
+
+**Integrations → Call Connect → When to call** shows a preview, "What your customer sees after sending a request", with one example inside your calling hours and one outside them. It follows the hours as you edit them.
+
+Businesses without Call Connect keep the standard confirmation.
+
 ## What you hear
 
 You answer and hear a short spoken briefing, then the keypad options. For example:
