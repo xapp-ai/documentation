@@ -14,7 +14,7 @@ If a page is about your business, you can **claim** it. Claiming proves the page
 
 ## What claiming costs and changes
 
-- **Claiming is free.** There is nothing to buy, now or later, to keep the claim.
+- **Claiming is free.** There is nothing to buy to claim a page or to keep the claim.
 - **Claiming does not change your ranking.** A claimed business is shown in the same place, and as often, as it would be unclaimed. Nobody can pay for a higher place.
 - **Your page looks the same to homeowners.** There is no "claimed" badge, on the website or in an AI assistant.
 
@@ -51,7 +51,7 @@ We check ownership by email only, so some businesses cannot claim online yet. In
 
 ## Give up or lose a claim
 
-- To give a claim up, open your owner area and press **Give up this claim** under the business. You stop seeing its activity, and you can claim the page again later.
+- To give a claim up, open your owner area and press **Give up this claim** under the business. You stop seeing its activity, and you can claim the page again later. Once you give it up the page is open to be claimed again, by you or by another person with an address at the same website domain. If someone else claims it first, the page says it has already been claimed.
 - We can remove a claim that should not have been made, for example when a business changes hands.
 
 ## What happens to your details

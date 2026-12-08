@@ -1,7 +1,7 @@
 ---
 title: Your Activity on The Right Pro
 sidebar_label: Your Activity
-description: What each number in your owner area on The Right Pro means - shown, page opens, link presses and calls started, by job, area and assistant - and what is left out for privacy.
+description: "What each number in your owner area on The Right Pro means: shown, page opens, link presses and calls started, by job, area and assistant. Also what is left out for privacy."
 ---
 
 :::info Beta
