@@ -180,7 +180,7 @@ You can also ask the assistant "what changed recently?". Both cover changes made
 Ask "set up *business name* in *town*" on your organization's page, or name the organization in your request. The assistant:
 
 1. **Looks the business up** in Google's listings. When several listings match, it asks which one you mean; it never guesses. You can also give the business's name and website instead.
-2. **Shows what it will create** and asks first: the business as found (name, address, website), the organization it goes into, each step that will run, and whom it will invite. If the business is already a Location in that organization, it says so and links to it instead.
+2. **Shows what it will create** and asks first: the business as found (name, address, website), the organization it goes into, each step that will run, and whom it will invite. If the business is already a Location in that organization, it says it is already set up and links to it, or offers to finish any steps that are missing.
 3. **Creates it after your yes**, and answers with each step's outcome, a link to the new Location in Studio, its install code and its booking page link.
 
 What is created:
@@ -212,14 +212,14 @@ A bulk run sets up several businesses, or makes the same change to several Locat
 
 **What a run can do.**
 
-- **Set up businesses** from a list: each by its Google listing, or by name and website. Each one is set up as in [Set up a new business](#set-up-a-new-business).
+- **Set up businesses** from a list: each by its Google listing, or by name and website. Each one gets the Location, chat, form and website reading described in [Set up a new business](#set-up-a-new-business). A bulk run invites no owners: invite people on the **Members** page, or set the business up on its own with the assistant in Studio. A business that already exists in the organization is shown as already set up, with a link.
 - **Make one change to many Locations**: a holiday closure (dates and a name), the chat greeting, or one booking setting. Name the Locations, or ask for all of the organization's Locations.
 
-**One table, one yes.** Before anything happens, the assistant shows the whole run as a table with one row per business: what will be created, or each Location's setting as it is now and as it would be. A row that needs nothing (already so) or cannot be done (a business that cannot be found) is shown as skipped, with the reason. One yes starts the whole run. If the list changes before you say yes, the assistant shows the new table and asks again. A table that is not confirmed expires after 24 hours.
+**One table, one yes.** Before anything happens, the assistant shows the whole run as a table with one row per business: what will be created, or each Location's setting as it is now and as it would be. A row that needs nothing (already so) or cannot be done (a business that cannot be found) is shown as skipped, with the reason. One yes starts the whole run. If the list changes before you say yes, the assistant shows the new table and asks again. Your yes must come within 10 minutes of the table being shown; after that the assistant shows the table again and asks again.
 
 **Limits.**
 
-- At most **25 businesses** in a run. With more, the assistant says how many there are and asks for a smaller set.
+- At most **25 businesses** in a run. A longer list is refused with its count, and the assistant asks you to split it. If you ask for all of an organization's Locations and there are more than 25, it says how many there are and asks for a smaller set.
 - One run at a time per organization.
 - A run works through **one business at a time**, in the background. Results come in as each business finishes. A business that fails does not stop the run.
 - Your access is checked again for each business as the run reaches it. If it has changed, that business is not done.
