@@ -175,6 +175,7 @@ const sidebars = {
             doc("analyst/getting-access", "Getting Access"),
             doc("analyst/sample-queries", "Sample Queries & Reports"),
             doc("analyst/update-availability", "Update Availability"),
+            doc("analyst/studio-tools", "Studio Assistant Tools"),
           ],
         },
         { type: "link", label: "AI Agent Discovery", href: "/docs/ai-agents/ai-agent-discovery" },
