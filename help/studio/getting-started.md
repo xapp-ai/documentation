@@ -20,7 +20,7 @@ Open your business in Studio and you land on **Home**. The **Get more leads from
 | Send your leads somewhere | Leads are emailed to you or sent to a connected integration. |
 | XAPP is reviewing your page | XAPP reviews the page before it goes to Google. |
 | Going live on Google | Book Online is on its way to your Google Business Profile. |
-| Send yourself a test lead | Try the booking page as a customer would. Test leads are left out of your totals. |
+| Send yourself a test lead | Try the booking page as a customer would. Test leads are left out of your totals; see [Test leads](/help/leads/test-leads). |
 | Add a Book button to your website | Put the XAPP snippet on your website. |
 | Ingest more leads with Agentic Inbox | Forward lead emails from other systems to XAPP. |
 | Use your booking link everywhere | Share the booking link outside Google and your website. |
