@@ -121,6 +121,7 @@ const sidebars = {
           items: [
             doc("integrations/integration-gohighlevel", "GoHighLevel"),
             doc("integrations/integration-lacrm", "Less Annoying CRM"),
+            doc("integrations/integration-leadperfection", "LeadPerfection"),
           ],
         },
         {
