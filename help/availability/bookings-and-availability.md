@@ -42,7 +42,11 @@ On the original settings, the box at the top is titled **Use the new consolidate
 
 Click **Switch to the new settings** to confirm. The page then shows the new settings, and the box says who switched and when.
 
-Some booking forms cannot be switched automatically yet: a form that uses the **time picker** (Appointment Schedule), and custom forms. The preview says so under **Needs a look before switching**, and the switch stays off until it is fixed. Contact support to move these over.
+Your booking form is moved too, standard or custom. A time choice that names a time of day gets those times (_Morning_ becomes 8 AM to 12 PM, _9:00 - 4:00_ becomes 9 AM to 4 PM), and a custom form's date reads your open days from this page. The preview lists each change.
+
+Anything it cannot read, such as a time choice called _Weekend visit_ or a custom form step with its own time picker, is listed under **Needs a look** and left exactly as it is; the rest switches. A standard form that uses the **time picker** (Appointment Schedule) cannot switch yet: the preview says so under **Needs a look before switching**. Contact support to move it over.
+
+New businesses start on the new consolidated availability settings. A copy of an existing business keeps the settings of the business it was copied from.
 
 ## Switching back
 
