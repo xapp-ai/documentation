@@ -61,7 +61,7 @@ The Meta Pixel setting applies to the stand-alone form pages we host for your fo
 Setting a Pixel ID sends a `Lead` conversion into that Meta ad account for every completed form submission. Don't also add your own submit tracking to the same pixel on these pages (a button-click event from Meta's Event Setup Tool, a Google Tag Manager tag, or a custom conversion on the page address). Those can't share our event ID, so every lead would be counted twice. Use one or the other.
 :::
 
-What the hosted page sends:
+What the hosted page sends, from the visitor's browser through your Meta Pixel:
 
 - `PageView` when the page loads.
 - `Lead` once per completed submission, after the last step, with the shared event ID. Never for partial or abandoned forms, and never in preview.
