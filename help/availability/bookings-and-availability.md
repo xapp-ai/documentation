@@ -30,7 +30,7 @@ One set of availability settings drives your booking form, your chat, Google and
 
 Your booking form's time choices follow your arrival windows: add a window and customers can pick it; remove one and it is no longer offered.
 
-On the new settings, **Bookings & Availability** is two pages under **Settings**:
+On the new settings, **Bookings & Availability** is two pages, each with its own item in the navigation:
 
 - **Booking**: the booking form itself. The fields it gathers, its request options, and what it says at the date and time step (whether customers can choose _First Available_, the confirmation text and a notice at the top of the step).
 - **Availability & Calendar**: everything that changes what customers can book. Your open days, same-day bookings and the same-day cutoff, how far ahead customers can book, the after-hours rule, your arrival windows (per day of the week), and a link to holidays and time off. The calendar stays beside the settings (above them on a narrow screen) and redraws as you edit; until you click **Save** it is marked as showing unsaved changes.
