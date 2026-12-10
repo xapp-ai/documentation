@@ -89,6 +89,7 @@ const sidebars = {
         doc("channels/chat-widget", "Website Chat"),
         doc("live-chat/overview", "Live Chat"),
         doc("channels/form-widget", "Contact & Scheduling Form"),
+        doc("channels/booking-assist", "Booking Assist"),
         doc("forms/address-fields", "Form Address Fields"),
         doc("channels/intelligent-search", "Intelligent Search"),
       ],
