@@ -151,6 +151,48 @@ If the page says **The readiness checks are not available for this business yet*
 
 **Check again** reads your website again. A website is read at most once an hour, so the dates may not change if you press it twice in a row.
 
+## Informational sections below the score
+
+Below the score, the page can show two more sections. The result of the [free AI readiness check](https://theright.pro/ai-readiness) shows them as well. They are informational: **they do not change the score**, carry no points, and have no fix. Each item is shown as **Yes**, **No** or **Not checked yet**, with what we saw, the date it was checked and a link to what we read.
+
+The sections appear only when we have these readings for your business. Without them, the page is the same as before.
+
+### What Google's Lighthouse checks for AI agents
+
+Lighthouse, Google's website audit, which also powers PageSpeed Insights, has an [Agentic Browsing category](https://developer.chrome.com/docs/lighthouse/agentic-browsing/). Google labels the category experimental and says it is based on proposed standards. This section shows the three of its checks that can be read from your website's files as served:
+
+| Item | What is read |
+| --- | --- |
+| `llms.txt` follows Lighthouse's recommendations | `/llms.txt`: a text file, not a web page, with an H1 heading, at least one Markdown link and 50 characters or more |
+| A valid ARD (Agentic Resource Discovery) manifest | The manifest your site advertises, or `/.well-known/ard.json`: JSON with an `entries` array whose entries have the required members |
+| WebMCP tools | Forms with a `toolname` attribute, and inline scripts that register a tool, on the home page as served |
+
+Each item is marked **Emerging**: a new convention, and we have not seen evidence that assistants use it yet. Each item links to the page that defines what is checked. Where Lighthouse's own verdict can be worked out, it is shown:
+
+- **passes**
+- **fails**
+- **not applicable**: Lighthouse does not count the check for a site without the file
+
+Lighthouse checks WebMCP in a browser with WebMCP switched on. We read the page as served, so the WebMCP item is not Lighthouse's verdict. Tools registered by external scripts, after the page loads, or on other pages are not seen.
+
+The section also notes what is known about real use, and how common each item is among the home-service websites we measured. Nothing we have found shows that these items change whether an assistant finds or recommends a business.
+
+### For home-service businesses
+
+What an assistant may need to know about a home-service business, read from your home page as served:
+
+| Item | What is read |
+| --- | --- |
+| A home-service type | The structured data (JSON-LD) names HomeAndConstructionBusiness or a subtype such as Plumber, HVACBusiness or Electrician |
+| Opening hours | The structured data states `openingHours` or `openingHoursSpecification` |
+| Area served | The structured data states `areaServed` |
+| Emergency service | The page's text mentions emergency, 24/7, after-hours or same-day service |
+| Click-to-call | The page has a `tel:` link |
+
+Beside each item is how common it is among the home-service websites we measured. Where we measured your trade, the figure is for your trade; otherwise it covers all trades. The section gives the number of sites measured and the month.
+
+Schema.org has no type of its own for some trades, such as pest control, landscaping, pool service and cleaning. For those trades, a missing home-service type is shown as **No type for this trade**, with a note. It is not a shortfall.
+
 ## Do assistants mention you?
 
 This section shows whether an AI assistant named your business when asked a question a homeowner might ask.

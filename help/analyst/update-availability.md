@@ -17,7 +17,7 @@ You can ask about your holiday hours and days off in a conversation, get suggest
 | [XAPP Analyst](/help/analyst) in ChatGPT or Claude | Yes | Not yet |
 | The support chat in Studio | Not yet | Not yet |
 
-XAPP Analyst can already answer questions about your availability and suggest holiday hours. Changing them from XAPP Analyst is not switched on yet; until it is, XAPP Analyst stays [read-only](/help/analyst#read-only-by-design) and you make the change in [Holidays & Time Off](/help/availability/holidays-and-time-off).
+XAPP Analyst can already answer questions about your availability and suggest holiday hours. Changing them from XAPP Analyst is not switched on yet; until it is, XAPP Analyst stays [read-only](/help/analyst#reading-and-changing) and you make the change in [Holidays & Time Off](/help/availability/holidays-and-time-off).
 
 The support chat in Studio doesn't yet carry your Studio sign-in to these tools, so it can't read or change your availability. This page describes how it will work there once it does.
 

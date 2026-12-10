@@ -23,11 +23,14 @@ XAPP Analyst brings your XAPP lead data into the AI assistant you already use. A
 
 You sign in with your **XAPP Studio login** — no new account or password is needed.
 
-## Read-only by design
+## Reading and changing
 
-XAPP Analyst only **reads** your data. It can't create, change, or delete leads, schedule appointments, or change your settings. It also only knows about your XAPP data — it doesn't have ad-spend, billing, or payroll information.
+XAPP Analyst's analysis tools only **read** your data: the reports, comparisons and lead reviews above change nothing. XAPP Analyst also only knows about your XAPP data — it doesn't have ad-spend, billing, or payroll information.
+
+Changes are made through the [Studio assistant tools](/help/analyst/studio-tools), which work in the same ChatGPT or Claude connection: for example business hours, the chat greeting or Call Connect settings. Every change is shown to you as a preview first and is made only after you confirm it. You don't need XAPP Analyst access to use them.
 
 ## Next steps
 
 - [Getting Access](/help/analyst/getting-access) — connect XAPP Analyst to ChatGPT or Claude
 - [Sample Queries & Reports](/help/analyst/sample-queries) — questions to try and reports you can run
+- [Studio Assistant Tools](/help/analyst/studio-tools) — find, read and change Studio settings from ChatGPT or Claude

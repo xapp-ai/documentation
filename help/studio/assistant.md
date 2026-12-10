@@ -1,7 +1,7 @@
 ---
 title: The Studio Assistant
 sidebar_label: Studio Assistant
-description: Ask the assistant in Studio to find a page or setting, tell you about your leads, walk you through connecting an integration, or change settings such as holidays, business hours, booking settings and the chat greeting for you.
+description: Ask the assistant in Studio to find a page or setting, tell you about your leads, walk you through connecting an integration, or change settings such as holidays, business hours, booking settings, the chat greeting and Call Connect for you, set up a new business, or run one change across many businesses.
 ---
 
 :::info Beta
@@ -108,6 +108,7 @@ The assistant can make these changes for a Location:
 | Business description | "Add that we also service tankless water heaters to our business description." | **App Info**. See [Business Description](/help/ai/business-description). |
 | FAQs | "Add an FAQ: do you offer financing? Yes, through our financing partner." | **Answers** |
 | Send the install instructions | "Email the install instructions to dev@example.com." | **Install** |
+| Call Connect settings | "Pause Call Connect." "Also call 555-201-0199, labelled Office." | Integrations, **Call Connect**. See [Call Connect](#call-connect) below. |
 
 Details worth knowing:
 
@@ -139,16 +140,106 @@ Ask "connect my CRM" or name the system you use. The assistant:
 - **Show the install code.** Ask "give me the install code" or "what do I paste on my WordPress site?". The assistant replies with the Location's script tag, exactly as the **Install** page shows it, where to paste it, the [install guide](/help/install) for your platform when you named one, and a link to the Install page.
 - **Email the install instructions.** Ask it to send the instructions to whoever runs your website, and give the address in your message. The email is the same one the **Install** page sends. It goes to one address at a time, and only to an address you typed in the conversation. The assistant shows who will be emailed, and for which Location, and sends only after you say yes. A personal note cannot be added to the email.
 
+### Call Connect
+
+[Call Connect](/help/integrations/call-connect) calls the business when a form lead arrives and connects them to the customer. The assistant can tell you how it is set up, change its settings and add it to a Location.
+
+**Ask about it.** Ask "is Call Connect on?" or "who does Call Connect call?". The assistant says whether the Location has Call Connect and how it was added, whether it is set up, and each setting in plain words: whether calls are on or paused, the numbers it calls in order, which leads it calls for, the calling hours, the waits, calling again, announcing the source, recording, the caller ID and the daily cap. When the Location does not have Call Connect, it says what adding it would cost and links to the Call Connect card on the Integrations page.
+
+**Change its settings.** Name only what you want changed; the rest stays as it is.
+
+| Setting | What you can ask for |
+| --- | --- |
+| Pause | Pause calls or start them again. While paused, every lead is still emailed and the number is kept. |
+| Numbers to call | Add, remove, reorder or relabel the numbers it calls: one to three US numbers, called in order. At least one has to stay. The assistant only uses a number you typed in the conversation, never one from a lead. |
+| Which leads | High-value leads only, or any lead of the urgencies and kinds of request you choose. |
+| When to call | The Location's own business hours, or calling hours of its own with a time zone, set day by day. |
+| Wait after opening | How long after opening calls start, 0 to 240 minutes. |
+| If the customer doesn't answer | Call the business again or not, whether that also follows a voicemail pickup, and how long to wait first (up to 24 hours). |
+| Call me back later | How long pressing 2 waits before calling back, 1 to 240 minutes. |
+| On the call | Whether the call says who the lead came from, and whether calls are recorded where one-party consent applies. |
+| Caller ID name | The name shown with the Call Connect number: up to 15 letters, digits and spaces. |
+
+The preview shows each changed setting as it is now and as it would be. The caller ID number, the daily cap, the time between calls and the **Test call** are changed or used on the Call Connect card itself; the assistant points you there.
+
+**Add Call Connect.** Ask "add Call Connect" or "set up Call Connect". It works in two steps, and each is shown to you first and needs its own yes:
+
+1. **Adding it.** Before anything is added, the assistant shows what it costs, when any free period ends and what happens then, and asks whether to go ahead. When the Location's organization has a subscription, Call Connect is added to it. When it has none, the assistant gives you a checkout link where you pay yourself; the assistant never pays for anything.
+2. **Setting it up.** The numbers to call (one to three, only numbers you typed), which leads it calls for (high-value leads only unless you say otherwise) and when it calls (the Location's own hours unless you give hours of its own). Call Connect provides the number it calls from.
+
+Numbers you give before Call Connect is added are kept for the second step; they never skip the first. Adding and setting up Call Connect needs the same access as changing the Location in Studio.
+
 ### See what the assistant changed
 
-Every change the assistant applies is listed on the Location's settings, under **Changes made by the assistant** on the **General** settings page. Each entry shows who asked for it, when it was made, and what changed. The list cannot be edited, so it stays a record of what was done. It is shown while the assistant is turned on for you or your organization.
+Every change the assistant applies is listed on the Location's settings, under **Changes made by the assistant** on the **General** settings page. Each entry shows who asked for it, when it was made, and what changed. A change made through the [Studio assistant tools in Claude or ChatGPT](/help/analyst/studio-tools) is marked **in Claude or ChatGPT**; an entry without the mark was made in Studio. A change made by a [bulk run](#bulk-runs) is listed on each Location it changed, under the name of the person who started the run. The list cannot be edited, so it stays a record of what was done. It is shown while the assistant is turned on for you or your organization.
 
-You can also ask the assistant "what changed recently?". Both cover changes made through the assistant, not edits made by hand in Studio.
+You can also ask the assistant "what changed recently?". Both cover changes made through the assistant, in Studio or in Claude or ChatGPT, not edits made by hand in Studio.
+
+## Set up a new business
+
+Ask "set up *business name* in *town*" on your organization's page, or name the organization in your request. The assistant:
+
+1. **Looks the business up** in Google's listings. When several listings match, it asks which one you mean; it never guesses. You can also give the business's name and website instead.
+2. **Shows what it will create** and asks first: the business as found (name, address, website), the organization it goes into, each step that will run, and whom it will invite. If the business is already a Location in that organization, it says it is already set up and links to it, or offers to finish any steps that are missing.
+3. **Creates it after your yes**, and answers with each step's outcome, a link to the new Location in Studio, its install code and its booking page link.
+
+What is created:
+
+- A Location with the listing's name, address, phone number, website and hours.
+- The chat and the form for the business's website.
+- A start on reading the business's website for its knowledge base, when the website is known. This carries on in the background after the answer.
+- An invitation to the owner, when you give their email address.
+
+Setting up a business starts **no subscription and no billing**. A business added to an existing organization is on that organization's plan.
+
+If a step fails after the Location has been created, the assistant says which one. Asking again completes the missing steps for the same Location; it does not create a second one.
+
+Afterwards, the assistant can carry on with the usual changes: business hours, booking settings, and sending the install instructions to whoever runs the website.
+
+**Who can do it.**
+
+| To | You need |
+| --- | --- |
+| Add a business to an existing organization | Edit access to the whole organization. Someone whose access is limited to particular Locations, or who can only view, cannot. |
+| Set up a business in a new organization of its own | XAPP staff only. |
+| Invite the owner | Owner or admin of the organization. In a new organization the person invited becomes its owner; in an existing one they get access to that one Location. The address must be one you typed in the conversation. |
+
+## Bulk runs
+
+A bulk run sets up several businesses, or makes the same change to several Locations, from one request.
+
+**Who can use them.** XAPP staff, and owners and admins of agency organizations for the Locations in their own organization. Anyone else is told that bulk runs are not available to them.
+
+**What a run can do.**
+
+- **Set up businesses** from a list: each by its Google listing, or by name and website. Each one gets the Location, chat, form and website reading described in [Set up a new business](#set-up-a-new-business). A bulk run invites no owners: invite people on the **Members** page, or set the business up on its own with the assistant in Studio. A business that already exists in the organization is shown as already set up, with a link.
+- **Make one change to many Locations**: a holiday closure (dates and a name), the chat greeting, or one booking setting. Name the Locations, or ask for all of the organization's Locations.
+
+**One table, one yes.** Before anything happens, the assistant shows the whole run as a table with one row per business: what will be created, or each Location's setting as it is now and as it would be. A row that needs nothing (already so) or cannot be done (a business that cannot be found) is shown as skipped, with the reason. One yes starts the whole run. If the list changes before you say yes, the assistant shows the new table and asks again. Your yes must come within 10 minutes of the table being shown; after that the assistant shows the table again and asks again.
+
+**Limits.**
+
+- At most **25 businesses** in a run. A longer list is refused with its count, and the assistant asks you to split it. If you ask for all of an organization's Locations and there are more than 25, it says how many there are and asks for a smaller set.
+- One run at a time per organization.
+- A run works through **one business at a time**, in the background. Results come in as each business finishes. A business that fails does not stop the run.
+- Your access is checked again for each business as the run reaches it. If it has changed, that business is not done.
+
+**Check, cancel and resume.**
+
+- **Check:** ask "how did the run go?". The assistant shows each business's result, with links to the Locations in Studio.
+- **Cancel:** the business in progress finishes; the rest are not done.
+- **Resume:** a cancelled run, or one where some businesses failed, carries on with the businesses not yet done and the ones that failed. A business already done is never done twice.
+
+Cancelling and resuming are shown to you first, with how many businesses are left, and need your yes.
+
+Each change a run makes is listed on that Location under [Changes made by the assistant](#see-what-the-assistant-changed).
 
 ## What it will not do
 
 - **Handle credentials.** It never asks for, accepts or enters an API key, password or token.
 - **Add, change or disconnect an integration itself.** It walks you through it; you connect it on the Integrations page.
+- **Pay for anything.** When adding Call Connect needs a payment, it gives you a checkout link.
+- **Place a test call.** Use **Test call** on the Call Connect card.
 - **Change anything for someone with view-only access.** See [What you are allowed to change](#what-you-are-allowed-to-change).
 - **Remove the last lead email recipient.** It will not remove the last email address that receives your leads. To replace an address, ask it to add the new one and remove the old one together.
 - **Guess an email address.** It only uses an address you typed in the conversation.
