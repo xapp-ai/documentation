@@ -30,6 +30,13 @@ One set of availability settings drives your booking form, your chat, Google and
 
 Your booking form's time choices follow your arrival windows: add a window and customers can pick it; remove one and it is no longer offered.
 
+On the new settings, **Bookings & Availability** is two pages under **Settings**:
+
+- **Booking**: the booking form itself. The fields it gathers, its request options, and what it says at the date and time step (whether customers can choose _First Available_, the confirmation text and a notice at the top of the step).
+- **Availability & Calendar**: everything that changes what customers can book. Your open days, same-day bookings and the same-day cutoff, how far ahead customers can book, the after-hours rule, your arrival windows (per day of the week), and a link to holidays and time off. The calendar stays beside the settings (above them on a narrow screen) and redraws as you edit; until you click **Save** it is marked as showing unsaved changes.
+
+There are no preferred times on the new settings: the arrival windows are the times customers choose from.
+
 Holidays and time off work the same way on both settings (see [Holidays & Time Off](./holidays-and-time-off.md)).
 
 ## Switching to the new settings
@@ -40,7 +47,7 @@ Every business is moving to the new consolidated availability settings. On the o
 - **What will be set**: each preferred time with a start and end becomes an arrival window with the same times, every day you are open. Your open days, same-day and advance-booking rules, holidays and time off stay as they are, so customers see the same days and times.
 - **What will be different**, when anything is. For example, Google and other booking partners are offered the same times as your booking form from then on, and on a day you take same-day bookings a time is offered today only until it starts.
 
-Click **Switch to the new settings** to confirm. **This cannot be undone**: once switched, the business stays on the new settings. The page then shows the new settings, and the box says who switched and when.
+Click **Switch to the new settings** to confirm. **This cannot be undone**: once switched, the business stays on the new settings. The page then becomes the **Booking** and **Availability & Calendar** pages, and the box on Availability & Calendar says who switched and when.
 
 Your booking form is moved too, standard or custom. A time choice that names a time of day gets those times (_Morning_ becomes 8 AM to 12 PM, _9:00 - 4:00_ becomes 9 AM to 4 PM), and a custom form's date reads your open days from this page. The preview lists each change.
 
