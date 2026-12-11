@@ -24,6 +24,7 @@ Guides for setting up XAPP AI and getting the most from your leads. New here? St
 ## Booking and availability
 
 - [Book Online (get.xapp.ai)](./get-xapp-ai.md) and [Reserve with Google](./channels/reserve-with-google.md): take bookings from your Google Business Profile.
+- [Bookings & availability](./availability/bookings-and-availability.md): which availability settings you are on, and switching to the new consolidated ones.
 - [Holidays & time off](./availability/holidays-and-time-off.md): keep your open days and closures up to date.
 
 ## Widgets and channels
