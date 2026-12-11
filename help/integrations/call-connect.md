@@ -137,6 +137,7 @@ Open **Integrations → Call Connect** in Studio.
 | If the customer doesn't answer | Call me again after: 15, 30 or 45 minutes, 1, 2 or 4 hours | 45 minutes                                                                   |
 | If the customer doesn't answer | Pressing 2 calls me back in: 5, 10, 15, 30 or 60 minutes   | 15 minutes                                                                   |
 | On the call                    | Say who the lead came from                                 | On: your partner brand's name if partner branding is on, otherwise XAPP AI   |
+| On the call                    | Record calls (only where one-party consent allows); never in Canada | Off |
 
 The **Test call** button rings your first number with a sample lead. It starts with "This is a test call" and never dials a customer.
 
@@ -160,7 +161,7 @@ You need two phones: one to act as the business and one as the customer. A free 
 
 ### What does the customer hear?
 
-Their phone rings with your Call Connect number and your caller ID name. When they answer, you're already on the line: there is no recording or robot voice on their side.
+Their phone rings with your Call Connect number and your caller ID name. When they answer, you're already on the line: there is no recorded message or robot voice on their side.
 
 ### What if I'm busy or on another call?
 
