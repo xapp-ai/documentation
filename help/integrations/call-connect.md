@@ -37,7 +37,7 @@ When a lead is not called, Studio shows **Skipped** and the reason on the lead:
 Calls are placed only when both sides can take them:
 
 - **Your business hours**, from your Google listing, unless you set calling hours in [Settings](#settings).
-- **The customer's local time**, 8 am to 9 pm.
+- **The customer's local time**, 8 am to 9 pm. A customer in Canada is called only 9 am to 9 pm on weekdays and 10 am to 6 pm on weekends.
 - **At least 5 minutes apart** by default, so two leads never ring you at once.
 
 Because we dial the customer as soon as you press 1, the 8 am to 9 pm limit applies to calls to you as well. Even if your listing says "Open 24 hours", you only get calls between 8 am and 9 pm the customer's time.
@@ -137,6 +137,7 @@ Open **Integrations → Call Connect** in Studio.
 | If the customer doesn't answer | Call me again after: 15, 30 or 45 minutes, 1, 2 or 4 hours | 45 minutes                                                                   |
 | If the customer doesn't answer | Pressing 2 calls me back in: 5, 10, 15, 30 or 60 minutes   | 15 minutes                                                                   |
 | On the call                    | Say who the lead came from                                 | On: your partner brand's name if partner branding is on, otherwise XAPP AI   |
+| On the call                    | Record calls (only where one-party consent allows); never in Canada | Off |
 
 The **Test call** button rings your first number with a sample lead. It starts with "This is a test call" and never dials a customer.
 
@@ -160,7 +161,7 @@ You need two phones: one to act as the business and one as the customer. A free 
 
 ### What does the customer hear?
 
-Their phone rings with your Call Connect number and your caller ID name. When they answer, you're already on the line: there is no recording or robot voice on their side.
+Their phone rings with your Call Connect number and your caller ID name. When they answer, you're already on the line: there is no recorded message or robot voice on their side.
 
 ### What if I'm busy or on another call?
 
@@ -192,8 +193,15 @@ We keep it for 30 days. If you add Call Connect again within 30 days, you get th
 
 ### Does it work outside the US?
 
-Not yet. Call Connect calls US phone numbers only.
+In Canada, yes, for businesses in British Columbia and Alberta. Call Connect is available in the United States and, in Canada, in British Columbia and Alberta only. A business elsewhere in Canada can't add it, and a Canadian area code from another province can't be chosen for your number.
+
+In British Columbia and Alberta:
+
+- Your Call Connect number is a local Canadian number. Few are free, so it may be from another town in your province; the setup tells you where it is.
+- Calls are never recorded, whatever the setting, so there is no transcript or call summary on the lead.
+- Customers in Canada are called only 9 am to 9 pm on weekdays and 10 am to 6 pm on weekends.
+- With **Use my business hours**, a business in British Columbia is called on Pacific time. If yours keeps Mountain time (the East Kootenay or the Peace River region), turn it off, set your hours and pick your time zone.
 
 ### Are calls recorded?
 
-No.
+Only if you turn on **Record calls**, and then only when your state and the customer's both allow one-party consent. Calls are never recorded in Canada: not for a business there, and not for a customer with a Canadian phone number or postal code.
