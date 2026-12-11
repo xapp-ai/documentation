@@ -4,7 +4,7 @@ sidebar_label: Bookings & Availability
 description: Which availability settings your business is on, what each one does, and how to switch to the new consolidated availability settings.
 ---
 
-**Bookings & Availability** sets when customers can book you: the days you are open, how soon they can book, and the times they can choose. To open it, go to your app in Studio and choose **Settings → Bookings & Availability**. Nothing you change takes effect until you click **Save** at the top of the page.
+**Bookings & Availability** sets when customers can book you: the days you are open, how soon they can book, and the times they can choose. To open it, go to your app in Studio and choose **Settings → Bookings & Availability**. Nothing you change takes effect until you click **Save** at the top of the page. Saving this page never changes your holidays or time off.
 
 A business is on one of two sets of availability settings. The box at the top of the page says which, and the page shows only that one's settings.
 
@@ -28,12 +28,12 @@ One set of availability settings drives your booking form, your chat, Google and
 - **Booking limits** per day and per arrival window, when they are set up.
 - **Live availability**: if your scheduling software is connected, times it reports as taken are not offered.
 
-Your booking form's time choices follow your arrival windows: add a window and customers can pick it; remove one and it is no longer offered.
+Your booking form's time choices follow your arrival windows: add a window and customers can pick it; remove one and it is no longer offered. _First Available Time_, if your form offers it, stays among them.
 
 On the new settings, **Bookings & Availability** is two pages, each with its own item in the navigation:
 
-- **Booking**: the booking form itself. The fields it gathers, its request options, and what it says at the date and time step (whether customers can choose _First Available_, the confirmation text and a notice at the top of the step).
-- **Availability & Calendar**: everything that changes what customers can book. Your open days, same-day bookings and the same-day cutoff, how far ahead customers can book, the after-hours rule, your arrival windows (per day of the week), and a link to holidays and time off. The calendar stays beside the settings (above them on a narrow screen) and redraws as you edit; until you click **Save** it is marked as showing unsaved changes.
+- **Booking**: the booking form itself. The fields it gathers, its request options, and what it says at the date and time step (the confirmation text and a notice at the top of the step).
+- **Availability & Calendar**: everything that changes what customers can book. Your open days, same-day bookings and the same-day cutoff, how far ahead customers can book, the after-hours rule, your arrival windows (per day of the week), whether customers can choose **First Available Date** instead of picking a day (off unless you turn it on), and a link to holidays and time off. The calendar stays beside the settings (above them on a narrow screen) and redraws as you edit; until you click **Save** it is marked as showing unsaved changes.
 
 There are no preferred times on the new settings: the arrival windows are the times customers choose from.
 
