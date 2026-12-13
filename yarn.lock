@@ -4364,23 +4364,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@xapp/chat-widget-core@npm:1.107.2":
-  version: 1.107.2
-  resolution: "@xapp/chat-widget-core@npm:1.107.2"
+"@xapp/chat-widget-core@npm:1.108.0":
+  version: 1.108.0
+  resolution: "@xapp/chat-widget-core@npm:1.108.0"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
-  checksum: 10c0/b4f4b0b8109c7432bae9dca8e7026258d9cefe1e309ea8928505ae60be87d4c86412d772566edf246105bb25fc911191242e835b115d55ae3cd43e98c65bd57c
+  checksum: 10c0/1d76f6539ed0e199c78e39ffa478aa2bbfe28f921b1e262983d70debe71c8af365b9545ed583406aaca18672d6988e9e043aac4fa9203e9ca15293ac9b6907d9
   languageName: node
   linkType: hard
 
-"@xapp/chat-widget@npm:1.120.1":
-  version: 1.120.1
-  resolution: "@xapp/chat-widget@npm:1.120.1"
+"@xapp/chat-widget@npm:1.120.2":
+  version: 1.120.2
+  resolution: "@xapp/chat-widget@npm:1.120.2"
   dependencies:
     "@microsoft/fetch-event-source": "npm:^2.0.1"
     "@rollup/plugin-replace": "npm:5.0.7"
-    "@xapp/chat-widget-core": "npm:1.107.2"
+    "@xapp/chat-widget-core": "npm:1.108.0"
     "@xapp/stentor-chat-widget": "npm:1.111.1"
     socket.io-client: "npm:4.8.4"
     store: "npm:2.0.12"
@@ -4390,7 +4390,7 @@ __metadata:
     react-dom: ^18.0.0 || ^19.0.0
     react-redux: ^9.0.0
     stentor-models: ^1.0.0
-  checksum: 10c0/7b9797083de5af79510abcade5b9d1ae4f8578b18b0019844ab6786191327776e149c03698e583c7049eec5d0e27441e5446186d248a63465fd8f40ad490eb2d
+  checksum: 10c0/df683f49b848e5c0aaeab7ef1fb5bbe038451a5fb5ac74be0c5d53f60e00098b2b1ab9cbe6feba3dc47e5d8fa96e39b63f13fe2c7dc33bd172915ec0ba03bcf2
   languageName: node
   linkType: hard
 
@@ -10179,7 +10179,7 @@ __metadata:
     "@types/react": "npm:19.3.3"
     "@types/react-helmet": "npm:6.1.11"
     "@types/react-router-dom": "npm:5.3.3"
-    "@xapp/chat-widget": "npm:1.120.1"
+    "@xapp/chat-widget": "npm:1.120.2"
     "@xapp/chat-widget-components": "file:./vendor/chat-widget-components"
     clsx: "npm:2.1.1"
     react: "npm:19.3.1"
