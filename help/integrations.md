@@ -23,3 +23,6 @@ Call Connect phones you the moment a high-value lead comes in and puts you throu
 - [Zapier](https://zapier.com/) - [Read More](/help/integrations/integration-zapier)
 - [Less Annoying CRM](https://www.lessannoyingcrm.com/) - [Read More](/help/integrations/integration-lacrm)
 - [GoHighLevel](https://www.gohighlevel.com/) - [Read More](/help/integrations/integration-gohighlevel)
+- [Service Fusion](https://www.servicefusion.com/) (beta) - [Read More](/help/integrations/integration-service-fusion)
+- [Workiz](https://www.workiz.com/) (beta) - [Read More](/help/integrations/integration-workiz)
+- [AccuLynx](https://acculynx.com/) (beta) - [Read More](/help/integrations/integration-acculynx)
