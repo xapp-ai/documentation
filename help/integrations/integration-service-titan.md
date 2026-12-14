@@ -128,6 +128,21 @@ Outcome tracking needs version 2 of the XAPP AI app in ServiceTitan, which adds 
 
 <hr/>
 
+## See and change your current settings
+
+When ServiceTitan is connected, its row on the **Integrations** tab lists the saved settings: tenant ID, client ID, booking provider, the default job type, campaign and business unit, and whether lead import and outcome tracking are on. The client secret and App Key are shown only by their last four characters, for example `****9999`, so you can tell which ones are saved without revealing them.
+
+To change the connection, click **Settings** on the ServiceTitan row, then **Change connection settings**. The setup steps open with the saved values:
+
+- The **Client Secret** and **App Key** fields start empty, with the saved value's last four characters shown. Leave them empty to keep the saved ones, or type new ones to replace them.
+- The booking provider and defaults lists load from your ServiceTitan account using the saved credentials, so you do not need to enter the secret again to change them.
+- To send every lead as a booking instead of creating jobs, clear all three defaults.
+- Lead import and outcome tracking are kept as they are. Change them with their own switches under **Settings**.
+
+The saved settings are shown only to people who can edit the app.
+
+<hr/>
+
 # AI Scheduling
 
 :::important
