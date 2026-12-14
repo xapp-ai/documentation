@@ -66,6 +66,7 @@ Shown when a form is picked under **On your site**.
 | Setting | What it does |
 |---|---|
 | **Show Side Button** | The tab on the side of the page that opens the form. It also shows beside the action bar on larger screens; on phones the bar replaces it. |
+| **Hide Side Button on Mobile** | Hides the side button on screens up to 768px wide and keeps it on larger screens. Visitors on phones then need another way into the form, such as the action bar, a link or auto-open. Unavailable while **Show Side Button** is off. |
 | **Side Button Label** | The text on the side button. |
 | **Form Color** | The form's main color. It starts as the chat's theme color. |
 
