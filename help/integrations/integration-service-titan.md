@@ -19,7 +19,7 @@ You can connect your existing Service Titan account with AI Powered Chat, and Go
 
 ## Connect your Service Titan account to XAPP AI
 
-You need a ServiceTitan user who can manage API application access, and admin access to your app in XAPP Studio. XAPP AI does not create anything in your ServiceTitan account. You create the connection and the booking provider yourself, and in Studio you pick from the job types, campaigns and business units your account already has.
+You need a ServiceTitan user who can manage API application access. You connect the XAPP AI app and add a booking provider in ServiceTitan; XAPP AI then creates the app's credentials and finishes the connection in XAPP Studio. You do not need to copy or enter any keys or secrets.
 
 ### Step 1
 
@@ -38,13 +38,13 @@ You need a ServiceTitan user who can manage API application access, and admin ac
 
 ### Step 2
 
-#### Connect the XAPP AI app and get its client ID and secret
+#### Connect the XAPP AI app
 
 :::note
 XAPP AI must add your tenant ID before you can complete this step. You will be told when it is ready.
 :::
 
-1. On the same **API Application Access** page, click **Connect New App**.
+1. In ServiceTitan, go to **Integrations → API Application Access** and click **Connect New App**.
 
 <div className="centered-image-container">
 <img src="/img/integrations/service-titan/connect-new-app.png" alt="ServiceTitan Connect New App"/>
@@ -62,14 +62,7 @@ XAPP AI must add your tenant ID before you can complete this step. You will be t
 <img src="/img/integrations/service-titan/allow-access.png" alt="ServiceTitan Allow Access"/>
 </div>
 
-4. Open the connected app. Under **Application Details**, copy the **Client ID**.
-5. Next to **Client Secret**, click **Generate** and copy the secret right away. Keep it somewhere safe until you enter it in Studio in Step 4. If you lose it, generate a new one and use that instead.
-
-<div className="centered-image-container">
-<img src="/img/integrations/service-titan/client-and-secret.png" alt="ServiceTitan Client ID and Client Secret"/>
-</div>
-
-You will enter the tenant ID, client ID and client secret in Studio. Studio also asks for an **App Key**. This is the key of XAPP AI's ServiceTitan app, not something in your ServiceTitan account; XAPP AI provides it.
+That is all you need to do here. Once you allow access, XAPP AI can see the connection and creates the credentials for it.
 
 ### Step 3
 
@@ -84,7 +77,7 @@ XAPP AI sends your leads to ServiceTitan as bookings under a booking provider, s
 </div>
 
 - If there is no provider for XAPP AI yet, click **Add new provider** and create one.
-- Note the provider's ID.
+- Note the provider's ID and name.
 
 <div className="centered-image-container">
 <img src="/img/integrations/service-titan/booking-selection.png" alt="ServiceTitan Booking Selection"/>
@@ -94,24 +87,23 @@ XAPP AI sends your leads to ServiceTitan as bookings under a booking provider, s
 <img src="/img/integrations/service-titan/booking-id.png" alt="ServiceTitan Booking ID"/>
 </div>
 
-Studio lists the booking providers that have already taken bookings in your account. A new provider has no bookings yet, so it is not listed: type its ID in **Booking Provider ID** instead, and Studio checks it against your account before you continue.
+If you want XAPP AI's leads reported separately from your other website leads, you can also create a campaign for them in ServiceTitan (for example, named "XAPP AI") under **Settings → Operations → Campaigns**. This is optional; an existing campaign, such as your website campaign, works too.
 
 ### Step 4
 
-#### Finish the connection in XAPP Studio
+#### Tell XAPP AI you have connected
 
-In XAPP Studio, open your app's **Integrations** page and connect **ServiceTitan**. The setup has four steps:
+Let XAPP AI know that you have connected the app, and tell them:
 
-1. **Credentials.** Enter the **Tenant ID**, **Client ID** and **Client Secret** from Steps 1 and 2, and the **App Key** from XAPP AI. Enter the secret only here in Studio. Never send it by email.
-2. **Booking Provider.** Pick your provider from the list, or type its ID from Step 3.
-3. **Defaults.** Pick a **Default Job Type**, **Default Campaign** and **Default Business Unit** from the ones already in your ServiceTitan account, or leave all three blank. With all three set, a lead with a full address and a preferred date can become a job directly, and the default job type is used whenever a lead can't be matched to a more specific type. With all three blank, every lead is sent as a booking for your office to accept or dismiss. Set all three or none.
-4. **Confirm.** Check the summary and click **Connect**.
+- The **booking provider** from Step 3.
+- The **default business unit**, **job type** and **campaign** to use. With all three set, a lead with a full address and a preferred date can become a job directly, and the default job type is used whenever a lead can't be matched to a more specific type. They must already exist in your ServiceTitan account.
+- Or, instead of defaults, that you want **bookings only**. Every lead is then sent as a booking for your office to accept or dismiss, and none becomes a job directly.
 
-If you want XAPP AI's leads reported separately from your other website leads, first create a campaign for them in ServiceTitan (for example, named "XAPP AI") under **Settings → Operations → Campaigns**, then pick it as the default campaign. This is optional; you can pick an existing campaign, such as your website campaign, instead.
+XAPP AI then creates the credentials for your connection and completes the setup in XAPP Studio. When it is done, **ServiceTitan** shows as connected on your app's **Integrations** page in XAPP Studio.
 
-Leads that are sent as bookings appear in ServiceTitan under **Calls → Bookings**, labelled with the booking provider you chose. They do not appear under **Follow Up → Leads**.
+Leads that are sent as bookings appear in ServiceTitan under **Calls → Bookings**, labelled with your booking provider. They do not appear under **Follow Up → Leads**.
 
-If ServiceTitan later rejects the client secret, or it stops working, generate a new secret in ServiceTitan (Step 2) and connect again in Studio with the new one.
+If leads stop reaching ServiceTitan, or you want to change the booking provider or defaults, contact XAPP AI.
 
 ## After you connect
 
