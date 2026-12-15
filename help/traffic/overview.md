@@ -18,7 +18,9 @@ Where the consolidated report is turned on (beta), the organization's Traffic pa
 
 Pick the dates with the date filter at the top. The page opens on the last 30 days. A range can be up to a year long; for a longer range the page shows its most recent year and says so.
 
-The page's address keeps the dates (and the device, when one is chosen), so a link you copy or bookmark opens the same view.
+The page's address keeps the dates and any filters, so a link you copy or bookmark opens the same view.
+
+The filter bar under the title narrows the whole page by source, visitor type, widget, page, UTM campaign, new or returning visitors, ad click and device. See [Filter Traffic](/help/traffic/filter-by-device).
 
 ## People, AI agents and crawlers
 
@@ -57,10 +59,10 @@ The **People** section breaks down your human visitors. Each table shows its fir
 |---|---|
 | **Traffic sources** | Where people came from: Google search, Google Business Profile / Maps, Google Ads, Facebook, Instagram, other social networks, AI assistants, other search engines, email, other websites, or direct (no referrer). With the visitors from the period before and the form submits from each source. |
 | **Pages visited** | Each page people loaded, linked to the live page, with its visitors and its form and chat submits. Organization and location pages only. |
-| **Devices** | Mobile, tablet and desktop, with each one's share of visitors and its form and chat submits. See [Filter by device](/help/traffic/filter-by-device) to narrow the whole page to one device. |
+| **Devices** | Mobile, tablet and desktop, with each one's share of visitors and its form and chat submits. To narrow the whole page to one device, add a **Device** filter: see [Filter Traffic](/help/traffic/filter-by-device). |
 | **Action bar clicks** | Clicks on each button of your chat widget's action bar. See [Action bar clicks](/help/traffic/action-bar-clicks). |
 | **Top cities** | Where people are, from each visitor's IP address, with the period before and the form submits from each city. When your location has an address, a **Service area** column marks each city in or out of your area, and a line above the table says what share of the people who could be placed were within that distance of your business. |
-| **UTM campaigns** | Visits tagged with UTM parameters, by source, medium and campaign (and term and content when they are used). |
+| **UTM campaigns** | Visits tagged with UTM parameters, grouped by source, then medium, then campaign, each with its total. It opens with one row per source; click a row to open what is under it. See [UTM campaigns](/help/traffic/filter-by-device#utm-campaigns). |
 | **Ad clicks** | Visits that arrived from an ad click on Google Ads, Meta Ads or Microsoft Ads. |
 | **Referred by AI assistants** | People who arrived from an AI assistant such as ChatGPT, Gemini, Perplexity or Copilot, by assistant. |
 
@@ -131,6 +133,6 @@ The report shows everything on the location's Traffic page, including visitors' 
 
 ## Related
 
-- [Filter Traffic by device](/help/traffic/filter-by-device)
+- [Filter Traffic](/help/traffic/filter-by-device)
 - [Action bar clicks](/help/traffic/action-bar-clicks)
 - [XAPP Analyst](/help/analyst): ask questions about your traffic in plain language.
