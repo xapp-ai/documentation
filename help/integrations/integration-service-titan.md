@@ -19,7 +19,7 @@ You can connect your existing Service Titan account with AI Powered Chat, and Go
 
 ## Connect your Service Titan account to XAPP AI
 
-You need a ServiceTitan user who can manage API application access. You add a booking provider and connect the XAPP AI app in ServiceTitan; XAPP AI then creates the app's credentials and finishes the connection in XAPP Studio. You do not need to copy or enter any keys or secrets.
+You need a ServiceTitan user who can manage API application access. You add a booking provider and connect the XAPP AI app in ServiceTitan; XAPP AI then creates the app's credentials and finishes the connection in XAPP Studio. You do not need to copy or enter any keys or secrets. In your ServiceTitan account, XAPP AI only creates bookings, and jobs if you choose defaults in Step 4.
 
 ### Step 1
 
@@ -85,7 +85,7 @@ XAPP AI must add your tenant ID before you can complete this step. You will be t
 <img src="/img/integrations/service-titan/ai-for-home-services.png" alt="ServiceTitan XAPP App"/>
 </div>
 
-3. When asked for a booking provider, choose the one from Step 2. Then review the access request and click **Allow Access**.
+3. ServiceTitan shows the access the app asks for. In the **Restriction by "booking_provider" for Bookings** drop-down, choose the booking provider you created in Step 2 (or click **Add new provider** beside it if you have not created one yet). Then click **Allow Access**.
 
 <div className="centered-image-container">
 <img src="/img/integrations/service-titan/allow-access.png" alt="ServiceTitan Allow Access"/>
