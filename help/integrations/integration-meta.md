@@ -48,6 +48,14 @@ One `Lead` event for every completed lead, as soon as the lead is captured. Part
 
 Names, emails and phone numbers are hashed before they leave our server; Meta matches the hashes against its users. The more of these a lead has, the better the match. A phone number entered without its country code (for example `(555) 123-4567` instead of `+1 555 123 4567`) matches less often.
 
+## See and change your current settings
+
+When the Conversions API is connected, its row on the **Integrations** tab lists the Pixel ID and test event code, and shows the access token only by its last four characters, for example `****1234`.
+
+To change the Pixel ID or test event code, click the row, edit it and connect. Leave **Access Token** empty to keep the saved one. Clear **Test Event Code** to stop sending test events. The Pixel ID on your hosted form pages changes with it.
+
+The saved settings are shown only to people who can edit the app.
+
 ## Turn on the Meta Pixel for hosted form pages
 
 The Meta Pixel setting applies to the stand-alone form pages we host for your form widget, such as the page your **Book Online** button or a booking link opens. It does not add the pixel to your own website.

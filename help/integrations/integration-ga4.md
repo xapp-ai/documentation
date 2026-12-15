@@ -46,6 +46,14 @@ The API secret is stored encrypted and is never shown again. To change it, disco
 
 **Several locations on one website?** Enter the same Measurement ID and API secret on each location. Every event carries the page it came from and the location's name, so you can report by page, landing page or location.
 
+## See and change your current settings
+
+When GA4 is connected, its row on the **Integrations** tab lists the Measurement ID and shows the API secret only by its last four characters, for example `****1234`.
+
+To change the Measurement ID, click the GA4 row, edit it and connect. Leave **API Secret** empty to keep the saved one. The new Measurement ID is used for every page and lead from then on.
+
+The saved settings are shown only to people who can edit the app.
+
 ## Events and parameters
 
 ### `generate_lead`

@@ -57,6 +57,8 @@ Click the webhook's row to change it. The **HTTP Headers** box opens with the sa
 - Empty the box to remove all headers.
 - To send the webhook to a new endpoint, type the header values again. Saved header values are only ever sent to the endpoint they were saved for.
 
+A custom field mapping, when one is set up for you, is listed with the other settings. It cannot be changed from Studio; ask XAPP support to change it.
+
 The saved settings are shown only to people who can edit the app.
 
 ## Two payload shapes
