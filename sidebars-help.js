@@ -76,6 +76,7 @@ const sidebars = {
         doc("get-xapp-ai", "Book Online (get.xapp.ai)"),
         doc("channels/reserve-with-google", "Reserve with Google"),
         doc("channels/booking-page-trust-signals", "Booking Page Trust Signals"),
+        doc("availability/bookings-and-availability", "Bookings & Availability"),
         doc("availability/holidays-and-time-off", "Holidays & Time Off"),
         doc("availability/availability-check-in", "Availability Check-In"),
         doc("guides/create-google-business-profile", "Create a Google Business Profile"),

@@ -115,6 +115,24 @@ If leads stop reaching ServiceTitan, or you want to change the booking provider 
 
 The days and times your booking form and chat offer come from your app's **Bookings & Availability** page in Studio, not from a ServiceTitan calendar. On top of those settings, XAPP AI checks the appointments already scheduled in ServiceTitan and stops offering a day once it has as many as your **Appointments Per Day** limit (4 if you have not set one). This works the same whether your app uses the original booking settings or the new consolidated availability settings; the **Bookings & Availability** page shows which one is in use and offers the switch to the new settings.
 
+#### Only offer times when ServiceTitan has capacity
+
+:::info Beta
+This feature is in beta and is being turned on account by account. Contact support to have it enabled.
+:::
+
+If you run capacity planning in ServiceTitan, you can have XAPP AI check each arrival window against it. Turn on **Only offer times when ServiceTitan has capacity** on your app's **Bookings & Availability** page. It is off unless you turn it on.
+
+With it on, your arrival windows, hours and days off still come from **Bookings & Availability**. Before a window is offered, XAPP AI asks ServiceTitan for capacity and hides any window that does not overlap a ServiceTitan time frame with capacity left. The booking form, the chat, your booking page and partners that read your availability all show the same times.
+
+- **What to set up in ServiceTitan:** capacity planning, with shifts for the technicians who take these jobs. A technician without a shift counts as no capacity. Capacity is checked for the default job type and business unit set when your account was connected.
+- **How fresh it is:** ServiceTitan's answer is reused for up to 15 minutes, so a window can stay offered for a few minutes after it fills.
+- **If a window fills before the customer books:** the booking is still sent to ServiceTitan for your office, and the lead is marked in Studio so you can follow up.
+- **If ServiceTitan does not answer:** when ServiceTitan is slow, unavailable, or refuses the request, XAPP AI offers your **Bookings & Availability** windows without the check rather than showing no times, and the setting shows a warning with the time of the last failed check.
+- **When the switch is unavailable:** it is shown but cannot be turned on when your app still uses the original booking settings (switch to the new availability settings first), or when your ServiceTitan account has not accepted the latest version of the XAPP AI app (see [Accepting the new app version](#accepting-the-new-app-version)).
+
+Bookings sent to ServiceTitan carry only a start time, so XAPP AI writes the arrival window the customer chose at the top of the booking summary, for example "Requested arrival window: Fri Dec 18, 9:00 AM - 1:00 PM (America/New_York)".
+
 ### Lead import and outcome tracking
 
 Once ServiceTitan is connected, open it on the **Integrations** page to see two optional switches, both off unless you turn them on:
@@ -124,7 +142,7 @@ Once ServiceTitan is connected, open it on the **Integrations** page to see two 
 
 ### Accepting the new app version
 
-Outcome tracking needs version 2 of the XAPP AI app in ServiceTitan, which adds read access to invoices. Until your account accepts it, Studio shows **ServiceTitan app upgrade needed** on the Integrations page and the outcome tracking switch is turned off. A ServiceTitan administrator needs to accept the new app version in your ServiceTitan account; the switch then becomes available. Sending leads to ServiceTitan works without the upgrade.
+Outcome tracking needs version 2 of the XAPP AI app in ServiceTitan, which adds read access to invoices. Until your account accepts it, Studio shows **ServiceTitan app upgrade needed** on the Integrations page and the outcome tracking switch is turned off. A ServiceTitan administrator needs to accept the new app version in your ServiceTitan account; the switch then becomes available. Sending leads to ServiceTitan works without the upgrade. Checking times against ServiceTitan capacity also needs the latest app version, which adds access to ServiceTitan capacity.
 
 <hr/>
 
