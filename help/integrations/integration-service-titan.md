@@ -19,7 +19,7 @@ You can connect your existing Service Titan account with AI Powered Chat, and Go
 
 ## Connect your Service Titan account to XAPP AI
 
-You need a ServiceTitan user who can manage API application access. You connect the XAPP AI app and add a booking provider in ServiceTitan; XAPP AI then creates the app's credentials and finishes the connection in XAPP Studio. You do not need to copy or enter any keys or secrets.
+You need a ServiceTitan user who can manage API application access. You add a booking provider and connect the XAPP AI app in ServiceTitan; XAPP AI then creates the app's credentials and finishes the connection in XAPP Studio. You do not need to copy or enter any keys or secrets.
 
 ### Step 1
 
@@ -36,7 +36,36 @@ You need a ServiceTitan user who can manage API application access. You connect 
 <img src="/img/integrations/service-titan/get-tenantid.png" alt="ServiceTitan Tenant ID"/>
 </div>
 
-### Step 2
+<a id="step-3"></a>
+
+### Step 2 {#booking-provider}
+
+#### Add a booking provider
+
+XAPP AI sends your leads to ServiceTitan as bookings under a booking provider, so you can see where each booking came from. You must add the booking provider in ServiceTitan yourself; XAPP AI cannot create one for you. Do this before you connect the XAPP AI app: ServiceTitan asks you to choose a booking provider when you allow access in Step 3.
+
+- In ServiceTitan, click the **Settings** (gear) icon, then **Integrations → Booking Providers**.
+
+<div className="centered-image-container">
+<img src="/img/integrations/service-titan/find-booking-providers.png" alt="ServiceTitan Booking Providers location"/>
+</div>
+
+- If there is no provider for XAPP AI yet, click **Add new provider** and create one.
+- Note the provider's name and ID. You will pick it when you allow access in Step 3, and send it to XAPP AI in Step 4.
+
+<div className="centered-image-container">
+<img src="/img/integrations/service-titan/booking-selection.png" alt="ServiceTitan Booking Selection"/>
+</div>
+
+<div className="centered-image-container">
+<img src="/img/integrations/service-titan/booking-id.png" alt="ServiceTitan Booking ID"/>
+</div>
+
+If you want XAPP AI's leads reported separately from your other website leads, you can also create a campaign for them in ServiceTitan (for example, named "XAPP AI") under **Settings → Operations → Campaigns**. This is optional; an existing campaign, such as your website campaign, works too.
+
+<a id="step-2"></a>
+
+### Step 3 {#connect-app}
 
 #### Connect the XAPP AI app
 
@@ -56,7 +85,7 @@ XAPP AI must add your tenant ID before you can complete this step. You will be t
 <img src="/img/integrations/service-titan/ai-for-home-services.png" alt="ServiceTitan XAPP App"/>
 </div>
 
-3. Review the access request and click **Allow Access**.
+3. When asked for a booking provider, choose the one from Step 2. Then review the access request and click **Allow Access**.
 
 <div className="centered-image-container">
 <img src="/img/integrations/service-titan/allow-access.png" alt="ServiceTitan Allow Access"/>
@@ -64,38 +93,13 @@ XAPP AI must add your tenant ID before you can complete this step. You will be t
 
 That is all you need to do here. Once you allow access, XAPP AI can see the connection and creates the credentials for it.
 
-### Step 3
-
-#### Add a booking provider
-
-XAPP AI sends your leads to ServiceTitan as bookings under a booking provider, so you can see where each booking came from. You must add the booking provider in ServiceTitan yourself; XAPP AI cannot create one for you.
-
-- In ServiceTitan, click the **Settings** (gear) icon, then **Integrations → Booking Providers**.
-
-<div className="centered-image-container">
-<img src="/img/integrations/service-titan/find-booking-providers.png" alt="ServiceTitan Booking Providers location"/>
-</div>
-
-- If there is no provider for XAPP AI yet, click **Add new provider** and create one.
-- Note the provider's ID and name.
-
-<div className="centered-image-container">
-<img src="/img/integrations/service-titan/booking-selection.png" alt="ServiceTitan Booking Selection"/>
-</div>
-
-<div className="centered-image-container">
-<img src="/img/integrations/service-titan/booking-id.png" alt="ServiceTitan Booking ID"/>
-</div>
-
-If you want XAPP AI's leads reported separately from your other website leads, you can also create a campaign for them in ServiceTitan (for example, named "XAPP AI") under **Settings → Operations → Campaigns**. This is optional; an existing campaign, such as your website campaign, works too.
-
 ### Step 4
 
 #### Tell XAPP AI you have connected
 
 Let XAPP AI know that you have connected the app, and tell them:
 
-- The **booking provider** from Step 3.
+- Which **booking provider** you created or chose in Steps 2 and 3: its name and ID.
 - The **default business unit**, **job type** and **campaign** to use. With all three set, a lead with a full address and a preferred date can become a job directly, and the default job type is used whenever a lead can't be matched to a more specific type. They must already exist in your ServiceTitan account.
 - Or, instead of defaults, that you want **bookings only**. Every lead is then sent as a booking for your office to accept or dismiss, and none becomes a job directly.
 
