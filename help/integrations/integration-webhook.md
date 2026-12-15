@@ -47,6 +47,18 @@ An app can send its leads to more than one webhook, for example one to your CRM 
 
 To add another webhook, click **Add Integration** on the **Integrations** page, choose **Webhook** again and connect it as above.
 
+## See and change a webhook's settings
+
+Each connected webhook's row on the **Integrations** tab lists its saved settings: the endpoint, the service, whether the simplified payload is on, and its HTTP headers. Header names are shown, but each value is shown only by its last four characters, for example `Authorization: ****1234`, or not at all when it is short.
+
+Click the webhook's row to change it. The **HTTP Headers** box opens with the saved headers, each value masked:
+
+- Leave a masked value as it is to keep it. Type a new value to replace it, add a line for a new header, or remove a line to drop that header.
+- Empty the box to remove all headers.
+- To send the webhook to a new endpoint, type the header values again. Saved header values are only ever sent to the endpoint they were saved for.
+
+The saved settings are shown only to people who can edit the app.
+
 ## Two payload shapes
 
 | | Nested (default) | Flat |
