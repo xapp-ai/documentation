@@ -56,9 +56,11 @@ After a lead is captured, and after a Call Connect call ends, XAPP reads the con
 | The conversation shows | The lead |
 |---|---|
 | The job was booked | Moves to **Booked**. When a date and time were agreed, they become the booked window. |
-| Not booked yet, with a price quoted | Moves to **Quoted**. |
+| Not booked yet, with a price quoted for the job | Moves to **Quoted**. |
 | The customer said no | Moves to **Lost**, with the reason when one was given: price, timing, went elsewhere, not a fit or other. A lead already Booked or Won is not moved to Lost. |
-| A single price was quoted | The price becomes the **quoted value**. |
+| A single price was quoted for the job | The price becomes the **quoted value**. |
+
+Only a price for doing the job counts as a quote. A fee for coming out, such as a service call, trip, dispatch or diagnostic fee, or a charge for the customer's area, is shown on the lead's call analysis as **Service fee** and never becomes the quoted value or moves the lead to **Quoted**. A price range, or a price "starting at" a figure, moves the lead to **Quoted** but sets no quoted value. A free estimate is not a quote. A quoted value you entered yourself is never replaced.
 
 Spam and wrong numbers change nothing. When the business answered Call Connect's "did you book it?" question on the keypad, that answer decides the stage, and the conversation adds only the price and the booked window.
 
