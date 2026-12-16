@@ -123,7 +123,7 @@ This feature is in beta and is being turned on account by account. Contact suppo
 
 If you run capacity planning in ServiceTitan, you can have XAPP AI check each arrival window against it. Turn on **Only offer times when ServiceTitan has capacity** on your app's **Bookings & Availability** page. It is off unless you turn it on.
 
-With it on, your arrival windows, hours and days off still come from **Bookings & Availability**. Before a window is offered, XAPP AI asks ServiceTitan for capacity and hides any window that does not overlap a ServiceTitan time frame with capacity left. The booking form, the chat, your booking page and partners that read your availability all show the same times.
+With it on, your arrival windows, hours and days off still come from **Bookings & Availability**. Before a window is offered, XAPP AI asks ServiceTitan for capacity and hides any window that does not overlap a ServiceTitan time frame with capacity left. The booking form and the chat check ServiceTitan directly. Your booking page and partners that read your availability use the most recent check (from the last 15 minutes); when there is none, they show your windows without the check.
 
 - **What to set up in ServiceTitan:** capacity planning, with shifts for the technicians who take these jobs. A technician without a shift counts as no capacity. Capacity is checked for the default job type and business unit set when your account was connected.
 - **How fresh it is:** ServiceTitan's answer is reused for up to 15 minutes, so a window can stay offered for a few minutes after it fills.
