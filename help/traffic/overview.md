@@ -70,11 +70,29 @@ A visit gets its source from the website that sent it. Moving between pages on y
 
 ## AI agents
 
-The **AI agents** section lists each agent with its visitors and form and chat submits, the pages AI agents loaded, and their UTM campaigns and ad clicks. Some agents are named from what they did rather than who they said they were, for example **Unbranded Chromium (possible agent)** or **Automated browser (webdriver)**.
+The **AI agents** section lists each agent with its **Operator**, its **Type**, its visitors and its form and chat submits, then the pages AI agents loaded, and their UTM campaigns and ad clicks. Some agents are named from what they did rather than who they said they were, for example **Unbranded Chromium (possible agent)** or **Automated browser (webdriver)**.
 
 ## Crawlers
 
-The **Crawlers** section lists each crawler by name with its visitors, the XAPP Crawler among them.
+The **Crawlers** section lists each crawler by name with its **Operator**, its **Type** and its visitors, the XAPP Crawler among them (operator **XAPP**, type **Our own crawler**).
+
+## Who runs each agent and crawler, and what it is for
+
+The **Operator** column names the company that runs an agent or crawler, such as Google, OpenAI, Anthropic, Microsoft, Meta, Perplexity or Apple. The **Type** column says what it is for:
+
+| Type | What it does | What it means for you |
+|---|---|---|
+| **Browsing agent** | An AI agent browsing your site for a person right now, such as ChatGPT agent or Google-Agent. | A potential customer, acting through an AI. |
+| **AI assistant fetch** | An AI assistant reading a page because a person asked it to, such as ChatGPT-User. | Someone asked an assistant about you. |
+| **AI search** | An AI search engine's indexer, such as OAI-SearchBot or PerplexityBot. | Decides whether AI search can find and cite your site. |
+| **AI training** | A crawler that collects pages to train AI models, such as GPTBot or ClaudeBot. | No direct benefit to you. |
+| **Search engine** | A search engine's crawler, such as Googlebot or Bingbot. | Decides how you show in search results. |
+| **SEO tool** | A crawler from an SEO service, such as Ahrefs or Semrush. | Someone, perhaps a competitor, is analysing sites. |
+| **Link preview** | A fetch that builds the preview card when your link is shared in an app such as Slack or X. | Someone shared a link to your site. |
+| **Platform service** | A fetch by a platform for one of its own services, such as Google checking your booking page for Reserve with Google or verifying your business links. | Usually routine. |
+| **Automation** | A general automated browser or script. | Usually routine. |
+
+An agent or crawler that isn't in our list shows a dash (**—**) in both columns. A product variant takes its family's entry, so **Googlebot-Image** shows as Google, Search engine. The list is built from each operator's own published documentation of its crawlers, and the columns describe your traffic for any date range, including visits from before they were added.
 
 ## When each kind of data starts
 
