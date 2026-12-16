@@ -74,7 +74,7 @@ const sidebars = {
     {
       type: "category",
       label: "AI Agents",
-      items: ["ai-agents/ai-agent-discovery"],
+      items: ["ai-agents/ai-agent-discovery", "integrations/agentic-readiness-api"],
     },
     {
       type: "category",

@@ -10,6 +10,12 @@ The AI readiness score is in beta and is being turned on gradually, together wit
 
 Once you have [claimed your page](/help/the-right-pro/claim-your-page) on [The Right Pro](https://theright.pro), you can see whether AI assistants can find, understand, act with and trust your business, and what would change each answer.
 
+:::info Beta
+This feature is in beta and is being turned on account by account. Contact support to have it enabled.
+:::
+
+The same score is in Studio, for each [location](/help/traffic/agentic-readiness) and for a whole [organization](/help/organization/agentic-readiness).
+
 ## Find it
 
 Open `theright.pro/pro` and sign in with the address you claimed with. Each business has an **AI readiness** line. Follow it for the full page.

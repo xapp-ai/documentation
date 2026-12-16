@@ -156,6 +156,7 @@ const sidebars = {
         doc("traffic/action-bar-clicks", "Action Bar Clicks"),
         doc("traffic/filter-by-device", "Filter by Device"),
         doc("traffic/agent-readiness", "Agent Readiness"),
+        doc("traffic/agentic-readiness", "Agentic Readiness"),
       ],
     },
     {
@@ -164,6 +165,7 @@ const sidebars = {
       items: [
         doc("organization/settings", "Organization Settings"),
         doc("organization/agency-client-map", "Agency Client Map"),
+        doc("organization/agentic-readiness", "Agentic Readiness"),
       ],
     },
     {
