@@ -22,6 +22,8 @@ If nothing says you are open around the clock, the block lists the holidays most
 4. New Year's Day
 5. Independence Day
 
+For a business in Canada the five are Thanksgiving (the second Monday of October), Christmas Day, Boxing Day, New Year's Day and Canada Day.
+
 Click **Use these** to check all five in the holiday checklist below. Holidays you already have stay as they are, and any of the five you had unchecked are checked.
 
 ### Open 24/7: no holiday closures
@@ -44,9 +46,22 @@ A suggestion only fills in the checklist. **Nothing is blocked until you click S
 
 The **Holidays** section lists holidays in three groups:
 
-- **Federal holidays**
+- **Federal holidays** (United States) or **Public holidays** (Canada)
 - **Common business holidays**
 - **Your holidays**: the ones you added yourself
+
+### Country
+
+The list is for one country: the United States or Canada. XAPP picks it from your business address. To see the other country's holidays, choose it under **Country** at the top of the section.
+
+Changing the country only changes which holidays are offered. Holidays you already checked stay checked, and nothing is blocked or unblocked until you click **Save**.
+
+| | United States | Canada |
+|---|---|---|
+| Public holidays | New Year's Day, Martin Luther King Jr. Day, Presidents' Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus / Indigenous Peoples' Day, Veterans Day, Thanksgiving, Christmas Day | New Year's Day, Good Friday, Victoria Day, Canada Day, Labour Day, National Day for Truth and Reconciliation, Thanksgiving, Remembrance Day, Christmas Day, Boxing Day |
+| Common business holidays | New Year's Eve, Good Friday, Day after Thanksgiving, Christmas Eve, Day after Christmas | Family Day, Easter Monday, Civic Holiday, Christmas Eve, New Year's Eve |
+
+A Canadian holiday with a fixed date, such as Canada Day, is blocked on that date even when it falls on a weekend. If you close on the Monday after instead, add that Monday under **Time off**, or edit the holiday.
 
 Check a holiday to close on it every year; uncheck it to stay open. **Select all** checks or unchecks a whole group. Each holiday shows its next date (for example _Next: Nov 26, 2026_), so you can see when it falls this year.
 
