@@ -91,6 +91,19 @@ Some pages are shown only to some accounts, depending on role, plan or the featu
 
 Answers about leads state the period they cover. Totals link to the dashboard for the same period, and each lead links to its own page, so you can open what the assistant is talking about.
 
+### Agentic Readiness
+
+:::info Beta
+This feature is in beta and is being turned on account by account. Contact support to have it enabled.
+:::
+
+With a Location open, ask about its [Agentic Readiness](/help/traffic/agentic-readiness), how ready it is for AI assistants:
+
+- "What is my agentic readiness score?"
+- "What should I fix first for AI assistants?"
+
+The assistant answers with the score out of 100, its band, and up to five things to fix next, each with why it matters and the steps to fix it. If the Location's website is still being read, it says so and asks you to ask again in a few minutes. It reads only the Locations you can access.
+
 ## Things it can do for you
 
 The assistant can make these changes for a Location:
