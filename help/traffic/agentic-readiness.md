@@ -56,7 +56,7 @@ Below the parts, every check is listed in three groups:
 | Group | What it means |
 |---|---|
 | **Not passing** | The check was read and failed. It counts for none of its points. |
-| **Not confirmed** | The check could not be read, for example because the website did not answer in time. It counts for half its points. |
+| **Not confirmed** | The check could not be read, for example because the website did not answer in time. It is left out of the score until it is confirmed: it neither adds nor takes away points. A part with nothing confirmed is left out of the overall score. |
 | **Passing** | The check was read and passed. It counts for all its points. |
 
 Open a check to see:
