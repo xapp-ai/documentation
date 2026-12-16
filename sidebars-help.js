@@ -76,6 +76,7 @@ const sidebars = {
       items: [
         doc("get-xapp-ai", "Book Online (get.xapp.ai)"),
         doc("channels/reserve-with-google", "Reserve with Google"),
+        doc("channels/booking-page-form", "Booking Page Form and Links"),
         doc("channels/booking-page-trust-signals", "Booking Page Trust Signals"),
         doc("availability/bookings-and-availability", "Bookings & Availability"),
         doc("availability/holidays-and-time-off", "Holidays & Time Off"),
