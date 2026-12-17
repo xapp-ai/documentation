@@ -48,3 +48,11 @@ To connect XAPP to ServiceMinder, you will first need to create an API key withi
 </div>
 
 7. Send a test lead, you should see the lead appear under contacts.
+
+## See and change your current settings
+
+When ServiceMinder is connected, its row on the **Integrations** tab lists the saved settings: the default job type and whether live calendar & booking is on. The API key is shown only by its last four characters, for example `****1234`.
+
+To replace the key, click **Settings** on the ServiceMinder row, paste the new key and click **Connect**. Leave the key field empty to keep the saved one: the default job type and live calendar setting stay as they are.
+
+The saved settings are shown only to people who can edit the app.
