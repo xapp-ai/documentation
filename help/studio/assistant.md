@@ -168,9 +168,9 @@ Every business is moving from the original booking settings to the new availabil
 - what changes on your booking form so it reads the new settings;
 - that **the switch cannot be undone**.
 
-It switches only after your yes. The switch is the same one as on the **Availability** settings page: your preferred times become arrival windows, so customers see the same days and times. Holidays and time off carry over unchanged.
+It switches only after your yes. The switch is the same one as on the [Bookings & Availability](/help/availability/bookings-and-availability#switching-to-the-new-settings) page: your preferred times become arrival windows, so customers see the same days and times. Holidays and time off carry over unchanged.
 
-**When the assistant will not switch for you.** If switching could change what your customers can book, the assistant does not switch. It tells you why and opens the **Availability** settings page at the setting to look at:
+**When the assistant will not switch for you.** If switching could change what your customers can book, the assistant does not switch. It tells you why and opens the **Bookings & Availability** page at the setting to look at:
 
 - your booking form uses the time picker (**Appointment Schedule**): set **Preferred Time Input** to **Time Ranges** first, or ask [support](/help/support) to move it over;
 - part of your booking form could not be moved automatically and needs a look;
