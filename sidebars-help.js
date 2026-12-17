@@ -154,7 +154,7 @@ const sidebars = {
       items: [
         doc("traffic/caught-vs-missed", "Caught vs Missed"),
         doc("traffic/action-bar-clicks", "Action Bar Clicks"),
-        doc("traffic/filter-by-device", "Filter by Device"),
+        doc("traffic/filter-by-device", "Filter Traffic"),
         doc("traffic/agent-readiness", "Agent Readiness"),
         doc("traffic/agentic-readiness", "Agentic Readiness"),
       ],
