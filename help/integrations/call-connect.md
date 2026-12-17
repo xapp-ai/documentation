@@ -124,6 +124,10 @@ If you call one of these numbers back, you'll hear a short message; the customer
 
 ## The Call Connect report
 
+:::info Beta
+The Call Connect report is in beta. To use it, turn on **Call Connect reports** under **Beta features** in **Organization Settings** (in the **Reports** group) and click **Save**, or contact [support](/help/support) to have it enabled.
+:::
+
 The report shows how your calls went over the days you pick: open **Call Connect** in your organization's menu, or the Call Connect card under **Integrations** for one business. Pick the days with the date control at the top, the same one the Leads dashboard uses (Last 7 Days, Last 30 Days, Previous Month and so on). Days are counted in your own time zone, and a lead counts on the day it came in.
 
 ### Time to connect
@@ -151,7 +155,7 @@ The by-business and by-day tables have the same columns. Hover a column heading 
 | Scheduled             | Calls set for later instead of placed right away: outside calling hours, a later time the customer asked for, or a busy line    |
 | Skipped               | Leads we did not call, for the reasons in [Which leads get a call](#which-leads-get-a-call-and-when). Hover a count for reasons |
 
-The by-day table shows the last 7 days; select **Show all** to see every day in the range.
+The by-day table shows the last 7 days; select **Show all _N_ days** to see every day in the range.
 
 ### Paused businesses
 
