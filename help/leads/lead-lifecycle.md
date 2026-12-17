@@ -1,7 +1,7 @@
 ---
 title: Lead Lifecycle and Stages
 sidebar_label: Lead Lifecycle
-description: The stages a lead moves through from capture to won or lost, how to set one, what updates it automatically, and how to filter leads by stage.
+description: The stages a lead moves through from capture to won or lost, whether the lead is a new or an existing customer, how to set them, what updates them automatically, and how to filter leads by them.
 ---
 
 Every lead in XAPP Studio has a **lifecycle stage**: where it stands, from the moment it is captured to the job being won or lost. Stages let you see which leads still need a call, which are waiting on a quote, and which turned into work. They also feed [Revenue and ROI](/help/leads/revenue-and-roi), which adds up what your leads were quoted and invoiced at.
@@ -13,7 +13,7 @@ Stages run in this order:
 | Stage | What it means | Counts as a conversion |
 |---|---|---|
 | **New** | Captured and not followed up yet. A lead whose stage was never set counts as New. | No |
-| **Current** | Already your customer before this lead came in. | No |
+| **Current/Existing** | Already your customer before this lead came in. Also marks the lead an **Existing customer** (see below). | No |
 | **Contacted** | You've reached out to the customer. | No |
 | **Quoted** | You've given a quote or an estimate. | No |
 | **Verbal** | The customer said yes, but nothing is booked or signed yet. | No |
@@ -24,6 +24,22 @@ Stages run in this order:
 Moving a lead to **Booked** or **Won** marks it converted; moving it back below Booked unmarks it.
 
 Alongside the stage, a lead's lifecycle holds its **lost reason**, **quoted value**, **invoiced value**, **acquisition costs** and, for a booked job, the **booked date and arrival window**.
+
+## New or existing customer
+
+Besides its stage, every lead records whether it came from a **New customer** or an **Existing customer** of yours, or **Unknown** while nobody has said. Unlike the stage, this never changes as the lead moves along: an existing customer you book and win is still an existing customer. That is what lets you compare new and existing customers on the dashboard after the jobs are done.
+
+It is set in three ways, and the stronger one wins:
+
+| Who | When | Shown as |
+|---|---|---|
+| **You** (or XAPP Analyst for you) | You pick **Customer** on the lead, or move it to **Current/Existing**. | Set by You |
+| **An integration** | **PoolBrain** looks up each lead by phone and email when it receives it: a match is an **Existing customer**, a customer it creates is a **New customer**. Only the lead's first delivery counts. | From PoolBrain's customer match |
+| **AI** | The lead analysis, or the analysis of a chat or Call Connect call, reads that the person is already your customer: a cancellation, a bill, a reschedule, a missed appointment, or a complaint about earlier work. The AI never marks anyone a new customer. | From the AI's reading of the lead |
+
+What you set is never replaced by an integration or the AI. An integration's answer is never replaced by the AI. Setting **Unknown** clears the value.
+
+To set it, open the lead's **Booking & revenue** card, choose **New customer**, **Existing customer** or **Unknown** under **Customer**, and click **Save**. The line under it says where the current value came from. Choosing the stage **Current/Existing** sets **Existing customer** for you, and it stays when you later move the lead to another stage.
 
 ## Set a stage by hand
 
@@ -73,7 +89,7 @@ Spam and wrong numbers change nothing. When the business answered Call Connect's
 
 ### See who changed a stage
 
-Open the lead's **Lifecycle** window and click **Show history** to see every change, oldest first: what changed, from what to what, when, and who made it. Changes are labeled **You**, **XAPP Analyst**, **Call Connect**, **ServiceTitan**, **Import** or **Conversation analysis**.
+Open the lead's **Lifecycle** window and click **Show history** to see every change, oldest first: what changed, from what to what, when, and who made it. Changes are labeled **You**, **XAPP Analyst**, **Call Connect**, **ServiceTitan**, **PoolBrain**, **Import** or **Conversation analysis**. A change to the customer type reads, for example, "Customer: — → Existing customer".
 
 ## Filter leads by stage
 
@@ -82,9 +98,9 @@ On the **Leads** page, for a location, your organization or all your leads:
 1. Click **Filters**.
 2. Under **Stage**, choose one or more stages.
 
-The list shows leads in any of the stages you chose. A lead whose stage was never set counts as **New**. The same filter row has minimum and maximum amounts for **Quoted**, **Invoiced** and **Cost** (the lead's total acquisition cost). The filters are kept in the page's address, so you can bookmark a view such as "every Quoted lead over $1,000".
+The list shows leads in any of the stages you chose. A lead whose stage was never set counts as **New**. Next to it, **Customer** narrows the list to **New customer**, **Existing customer** or **Unknown** leads; a lead at **Current/Existing** with no customer type counts as an existing customer. The list shows a known customer type beside the stage, for example "Won · Existing customer". The same filter row has minimum and maximum amounts for **Quoted**, **Invoiced** and **Cost** (the lead's total acquisition cost). The filters are kept in the page's address, so you can bookmark a view such as "every Quoted lead over $1,000".
 
-On the leads dashboard, the stage filter narrows the dashboard, including its revenue and ROI cards, to leads in one stage.
+On the leads dashboard, the stage filter narrows the dashboard, including its revenue and ROI cards, to leads in one stage. To compare new and existing customers, click **Add Filter** and pick one under **Customer**: the whole dashboard follows it, including the revenue and ROI cards and **How your marked outcomes compare with the AI labels**.
 
 ## How stages feed Revenue and ROI
 
