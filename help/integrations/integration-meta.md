@@ -25,11 +25,11 @@ Your plan must include integrations. Contact [support](/help/support) if Faceboo
 1. In Studio, open the app (location) and go to **Integrations**.
 2. Click **Add Integration** and choose **Facebook Conversions API**. The **Facebook Conversions API Setup** dialog opens.
 3. Enter the **Meta Pixel ID**.
-4. Enter the **Access Token**. It is stored encrypted and never shown again.
+4. Enter the **Access Token**. It is stored encrypted and never shown in full again.
 5. Optional: enter a **Test Event Code** (see [Check it in Events Manager](#check-it-in-events-manager)). While it's set, events go only to **Test events**, not to your ad reporting.
 6. Click **Connect**.
 
-To change the token or remove a test event code, disconnect the integration and connect it again.
+To change the token or remove a test event code later, see [See and change your current settings](#see-and-change-your-current-settings).
 
 ### What the server sends, and when
 
@@ -50,9 +50,9 @@ Names, emails and phone numbers are hashed before they leave our server; Meta ma
 
 ## See and change your current settings
 
-When the Conversions API is connected, its row on the **Integrations** tab lists the Pixel ID and test event code, and shows the access token only by its last four characters, for example `****1234`.
+When the Conversions API is connected, its row on the **Integrations** tab lists the **Meta Pixel ID** and **Test Event Code**, and shows the access token only by its last four characters, for example `****1234`.
 
-To change the Pixel ID or test event code, click the row, edit it and connect. Leave **Access Token** empty to keep the saved one. Clear **Test Event Code** to stop sending test events. The Pixel ID on your hosted form pages changes with it.
+To change a setting, click **Settings** on the Facebook Conversions API row, change what you need and click **Connect**. Leave **Access Token** empty to keep the saved one, or enter a new token to replace it. Clear **Test Event Code** to stop sending test events. The Pixel ID on your hosted form pages changes with it.
 
 The saved settings are shown only to people who can edit the app.
 
@@ -82,9 +82,9 @@ There is no consent banner step, so check with your own privacy advisor before u
 ## Check it in Events Manager
 
 1. In Meta Events Manager, open your pixel and go to **Test events**. Copy the test code it shows.
-2. In Studio, connect **Facebook Conversions API** with that code in **Test Event Code** (disconnect and reconnect if it's already connected).
+2. In Studio, connect **Facebook Conversions API** with that code in **Test Event Code** (if it is already connected, add the code under **Settings** on its row).
 3. Submit a test lead on your form or chat widget. Within a minute or so, a `Lead` event appears under **Test events**, received from **Server**. A lead from a hosted form page with the pixel on also shows a **Browser** `Lead`, marked as deduplicated.
-4. When it works, disconnect and connect again **without** the test code, so events count in your ad reporting.
+4. When it works, open **Settings** on the row again, clear **Test Event Code** and click **Connect**, so events count in your ad reporting.
 
 After that, the pixel's **Overview** in Events Manager shows `Lead` events by connection method (Browser and Server) and Meta's event match quality.
 

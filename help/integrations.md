@@ -28,8 +28,10 @@ Call Connect phones you the moment a high-value lead comes in and puts you throu
 
 ## See and change saved settings
 
-For every integration you connect with a form (ServiceTitan, Housecall Pro, ServiceMinder, FieldPulse, FieldRoutes, JobNimbus, PoolBrain, GoHighLevel, HubSpot, Service Fusion, Workiz, AccuLynx, Webhook, Surefire Local, Opta, LeadPerfection, Contractor Appointments, boberdoo, Free-2-Grow, Meta Conversions API, OpenAI Conversions, GA4 and Call Connect), the integration's row on the **Integrations** tab lists what is saved, so you can check how it is set up without sending a test lead. Secrets such as API and authentication keys are never shown: you see only that one is saved and its last four characters, for example `****D7F9`, or nothing at all for a short one.
+For these integrations, the integration's row on the **Integrations** tab lists what is saved, so you can check how it is set up without sending a test lead: ServiceTitan, Housecall Pro, ServiceMinder, FieldPulse, FieldRoutes, JobNimbus, PoolBrain, GoHighLevel, HubSpot, Service Fusion, Workiz, AccuLynx, Webhook, Surefire Local, Opta, LeadPerfection, Contractor Appointments, boberdoo, Free-2-Grow, Facebook Conversions API, OpenAI Conversions API and Google Analytics 4. Secrets such as API keys, tokens and authentication keys are never shown in full. A secret of 12 or more characters shows only its last four, for example `****D7F9`; a shorter one shows only `****`.
 
-Click **Settings** on the row to change a value. The form opens with the saved values. Change what you need and save; a secret field you leave empty keeps the saved secret, so you never have to enter a key again just to change another setting.
+Click **Settings** on the row to change a value. The form opens with the saved values. Change what you need and click **Connect**. A secret field starts empty, with the saved secret's masked value shown; leave it empty to keep the saved secret, so you do not have to enter a key again to change another setting.
+
+Where a setting decides where a secret is sent, such as a webhook endpoint or the Opta subdomain, changing it means entering the secret again.
 
 Saved settings are shown only to people who can edit the app.

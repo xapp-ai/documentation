@@ -23,7 +23,7 @@ Every request is:
 2. Click **Add Integration** and choose **Webhook**. The **Webhook Setup** dialog opens.
 3. Enter the **Webhook Endpoint URL**. It must start with `http://` or `https://`; use `https://`, because the payload carries the customer's contact details and your headers may carry a token.
 4. Optional: pick a **Service (Optional)**. Set this only when the webhook feeds a platform that you also identify the location by, such as a field service platform with an account or location id. When the service matches the one on the app or on the lead's location, that id is sent as `reference_id` (`referenceId` in the nested payload).
-5. Optional: add **HTTP Headers (Optional, JSON format)** as a JSON object, for example `{"Authorization": "Bearer your-token"}`. Saved headers are never shown again; when you edit the webhook later, leave the box empty to keep them.
+5. Optional: add **HTTP Headers (Optional, JSON format)** as a JSON object, for example `{"Authorization": "Bearer your-token"}`. Saved header values are never shown in full again; see [See and change a webhook's settings](#see-and-change-a-webhooks-settings).
 6. Optional: tick **Send simplified (flat) payload** to receive the [flat payload](#flat-payload) instead of the nested one. The dialog shows a short example when it's ticked.
 7. Click **Connect**.
 
@@ -49,15 +49,17 @@ To add another webhook, click **Add Integration** on the **Integrations** page, 
 
 ## See and change a webhook's settings
 
-Each connected webhook's row on the **Integrations** tab lists its saved settings: the endpoint, the service, whether the simplified payload is on, and its HTTP headers. Header names are shown, but each value is shown only by its last four characters, for example `Authorization: ****1234`, or not at all when it is short.
+Each connected webhook's row on the **Integrations** tab lists its saved settings: the endpoint, the service, whether the simplified payload is on, and its HTTP headers. Header names are shown, but each value is shown only by its last four characters, for example `Authorization: ****1234`, or as `****` when it is shorter than 12 characters.
 
-Click the webhook's row to change it. The **HTTP Headers** box opens with the saved headers, each value masked:
+To change it, click **Settings** on the webhook's row. The **HTTP Headers (Optional, JSON format)** box opens with the saved headers as JSON, each value masked:
 
-- Leave a masked value as it is to keep it. Type a new value to replace it, add a line for a new header, or remove a line to drop that header.
+- Leave a masked value as it is to keep it. Type a new value to replace it, add a header to the JSON object, or remove one to drop it.
 - Empty the box to remove all headers.
 - To send the webhook to a new endpoint, type the header values again. Saved header values are only ever sent to the endpoint they were saved for.
 
-A custom field mapping, when one is set up for you, is listed with the other settings. It cannot be changed from Studio; ask XAPP support to change it.
+Click **Connect** to save.
+
+A custom field mapping, when one is set up for you, is listed with the other settings. It cannot be changed from Studio; contact [support](/help/support) to change it.
 
 The saved settings are shown only to people who can edit the app.
 

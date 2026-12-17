@@ -69,7 +69,7 @@ Allow XAPP AI access to your Housecall Pro instance, we'll manage customer reque
 
 When Housecall Pro is connected, its row on the **Integrations** tab lists the saved settings. The API key is shown only by its last four characters, for example `****1234`.
 
-To replace the key, click the Housecall Pro row, paste the new key and connect. Leave the key field empty to keep the saved one: the scheduling settings stay as they are.
+To replace the key, click **Settings** on the Housecall Pro row, paste the new key and click **Connect**. Leave the key field empty to keep the saved one: the scheduling settings stay as they are.
 
 The saved settings are shown only to people who can edit the app.
 

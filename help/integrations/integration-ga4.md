@@ -42,7 +42,7 @@ Your plan must include integrations. Contact [support](/help/support) if Google 
 4. Enter the **API Secret**.
 5. Click **Connect**. You'll see **Google Analytics 4 Connected**.
 
-The API secret is stored encrypted and is never shown again. To change it, disconnect and connect again.
+The API secret is stored encrypted and is never shown in full again. To change it, see [See and change your current settings](#see-and-change-your-current-settings).
 
 **Several locations on one website?** Enter the same Measurement ID and API secret on each location. Every event carries the page it came from and the location's name, so you can report by page, landing page or location.
 
@@ -50,7 +50,7 @@ The API secret is stored encrypted and is never shown again. To change it, disco
 
 When GA4 is connected, its row on the **Integrations** tab lists the Measurement ID and shows the API secret only by its last four characters, for example `****1234`.
 
-To change the Measurement ID, click the GA4 row, edit it and connect. Leave **API Secret** empty to keep the saved one. The new Measurement ID is used for every page and lead from then on.
+To change the Measurement ID or the API secret, click **Settings** on the Google Analytics 4 row, change what you need and click **Connect**. Leave **API Secret** empty to keep the saved one, or enter a new secret to replace it. The new Measurement ID is used for every page and lead from then on.
 
 The saved settings are shown only to people who can edit the app.
 
@@ -112,4 +112,4 @@ Mark only `generate_lead`. Don't mark `lead_details`: it describes the same lead
 
 Events sent from our server, which is every chat lead, every `lead_details` and form leads on pages without the Google tag, don't carry the debug flag, so they don't appear in DebugView. Check those in **Realtime**, or in your reports the next day.
 
-**Nothing arrives?** Check the Measurement ID matches the property you're looking at. Google accepts events sent with a wrong API secret without an error and then drops them, so if form leads appear but chat leads don't, create a new API secret and reconnect.
+**Nothing arrives?** Check the Measurement ID matches the property you're looking at. Google accepts events sent with a wrong API secret without an error and then drops them, so if form leads appear but chat leads don't, create a new API secret and enter it under **Settings** on the Google Analytics 4 row.

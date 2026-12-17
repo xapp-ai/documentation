@@ -9,13 +9,13 @@ You can send your leads to Opta, which forwards them into the company's own CRM.
 
 | Setting | Opta field | Required | What it is |
 | --- | --- | --- | --- |
-| Opta subdomain | The part before `.opta.io` | Yes | For `https://example.opta.io`, enter `example`. You can paste the docs page address instead. |
+| Opta subdomain | The part before `.opta.io` | Yes | For `https://example.opta.io`, enter `example`. You can paste the docs page address instead, and the subdomain is taken from it. |
 | Company ID | `compid` | Yes | The company's id in Opta. |
 | Source ID | `pubid` | Yes | Opta's id for XAPP as the lead source. |
 | Campaign ID | `campid` | Yes | The campaign leads are sent to. |
-| Authentication key | `auth` | Yes | The key that lets XAPP submit leads. It is a secret and is never shown again after you save it. |
+| Authentication key | `auth` | Yes | The key that lets XAPP submit leads. It is a secret and is never shown in full after you save it. |
 | Test mode | `test` | No | On by default. See [Test mode](#test-mode). |
-| Sub ID 1, Sub ID 2 | `subid1`, `subid2` | No | Optional tracking ids. |
+| Sub ID 1, Sub ID 2 | `subid1`, `subid2` | No | Optional tracking ids, labelled **Sub ID 1 (Optional)** and **Sub ID 2 (Optional)**. |
 
 1. In Studio, open your app and go to the **Integrations** tab.
 2. Click **Add integration** and choose **Opta**.
@@ -49,6 +49,7 @@ To change a setting, click **Settings** on the Opta row. The form opens with the
 
 - Change only what you need and click **Connect**. Everything else stays as it is.
 - The **Authentication key** field starts empty, with the saved key's last four characters shown. Leave it empty to keep the saved key, or type a new key to replace it.
+- Changing **Opta subdomain** means entering the authentication key again: a saved key is only sent to the subdomain it was saved for.
 - To remove a sub id, clear the field and click **Connect**.
 
 The saved settings are shown only to people who can edit the app.
