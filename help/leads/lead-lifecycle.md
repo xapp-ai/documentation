@@ -35,7 +35,7 @@ It is set in three ways, and the stronger one wins:
 |---|---|---|
 | **You** (or XAPP Analyst for you) | You pick **Customer** on the lead, or move it to **Current/Existing**. | Set by You |
 | **An integration** | **PoolBrain** looks up each lead by phone and email when it receives it: a match is an **Existing customer**, a customer it creates is a **New customer**. Only the lead's first delivery counts. | From PoolBrain's customer match |
-| **AI** | The lead analysis or the conversation reads that the person is already your customer: a cancellation, a bill, a reschedule, a missed appointment, or a complaint about earlier work. The AI never marks anyone a new customer. | From the AI's reading of the lead |
+| **AI** | The lead analysis, or the analysis of a chat or Call Connect call, reads that the person is already your customer: a cancellation, a bill, a reschedule, a missed appointment, or a complaint about earlier work. The AI never marks anyone a new customer. | From the AI's reading of the lead |
 
 What you set is never replaced by an integration or the AI. An integration's answer is never replaced by the AI. Setting **Unknown** clears the value.
 
