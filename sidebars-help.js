@@ -46,6 +46,7 @@ const sidebars = {
             "install/voolt",
             "install/landing-page",
             "install/javascript",
+        "install/embed-form",
             "install/react",
             "install/vue",
             "install/angular",
