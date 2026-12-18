@@ -43,21 +43,24 @@ Rules that matter:
 - The box must be on the page **before** the script loads. The script looks for it when it starts.
 - The box must have `id="xapp-form-widget"`, and the script tag must keep `id="xapp-form-js"`. The form needs that id to find its own stylesheet; without it the box stays empty.
 - Use `class="embedded"`, or `class="xapp-embedded"` if your site's own CSS already styles `.embedded`. Either works.
-- Embedded, the form fills the box. It has no dimmed backdrop, does not lock page scrolling, and does not show the side button.
+- Embedded, the form fills the box and is always shown. It has no dimmed backdrop, no close button, does not lock page scrolling, and does not show the side button.
 
-## Make the form appear
+## How the form loads
 
-An embedded form is shown when something opens it. Choose one:
+An embedded form is always shown. It does not wait to be opened, and it ignores the form's Auto-Open and side button settings (those still apply to the floating form opened from a button). It appears in three steps, in the same box, so the page does not jump:
 
-- **Auto-open.** In the form's settings, open **Chat, Side Button & Auto-Open Settings**, turn on **Enable Auto-Open** and leave the triggers empty. The form shows as soon as the page loads. Auto-open is a setting of the form channel, so it applies wherever that form's key is used, and turning it on clears the side button label. If you also use this form as a site-wide button, create a second form channel for the embedded page.
-- **A button on your page.** Give any button the class `xapp-form-button` and clicking it opens the form in the box. A **Trigger Selector** set in the same settings dialog does this for existing elements without changing your page.
+1. **Reserved space.** The box keeps the size you gave it. If you gave it no height, it reserves 560px straight away.
+2. **Loading view.** The same placeholder card the booking page shows while the form loads.
+3. **The form**, replacing the loading view in place.
 
-If neither is set up, the box stays empty.
+If the form cannot be loaded, the box shows a short message with your business phone number (when one is set) and a **Try again** button, never an empty box. The loading view respects visitors' reduced-motion settings.
+
+There is no close button, since closing would leave an empty box. A button on your page with the class `xapp-form-button` (or an element matching the **Trigger Selector** in the form's settings) scrolls to the form and focuses it instead of opening a window.
 
 ## Size and mobile
 
 - Set `width: 100%` with a `max-width` (500 to 600px reads well) so the box shrinks on phones and never causes sideways scrolling.
-- Give the box a fixed `height`, about 640px for a typical form. If the form is taller than the box, it scrolls inside the box. A taller box avoids scrolling inside scrolling on small screens.
+- Give the box a fixed `height`, about 640px for a typical form. Without one, the box reserves a minimum of 560px. If the form is taller than the box, it scrolls inside the box. A taller box avoids scrolling inside scrolling on small screens.
 - Make sure no ancestor of the box has `overflow: hidden` with a smaller height, as that clips the form.
 - When a visitor taps a field on a phone, the page scrolls to keep the field in view above the keyboard.
 
@@ -76,6 +79,6 @@ Caveat: this describes a chat that is not set up to hand visitors off to the for
 
 | Symptom | Cause |
 | --- | --- |
-| Box is empty | Nothing opens the form yet (see **Make the form appear**), the script is missing `id="xapp-form-js"`, or the box was added after the script. |
+| Box stays blank or shows "We couldn't load the form" | The script is missing `id="xapp-form-js"` (the stylesheet cannot load), the box was added after the script, or the visitor is offline. |
 | Form opens as a window over the page | The box is missing the `embedded` or `xapp-embedded` class, or is missing `id="xapp-form-widget"`. |
 | Form is cut off | A parent element is clipping it, or the box `height` is too small. |
