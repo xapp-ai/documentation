@@ -18,7 +18,7 @@
     "@docusaurus/theme-mermaid": "3.10.2",
     "@mdx-js/react": "^3.1.1",
     "@tsconfig/docusaurus": "2.0.10",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-helmet": "6.1.11",
     "@types/react-router-dom": "5.3.3",
     "@xapp/chat-widget": "1.120.2",
