@@ -63,6 +63,10 @@ Where pages go:
 A new page needs front matter (`title`, and `sidebar_label` when the title is long) and an entry
 in the matching sidebar, or it builds but cannot be found.
 
+**Removing or moving a page.** Add its old URL to the `redirects` list in `docusaurus.config.js`
+(`plugins/redirects`), pointing at the page that replaced it, so old links and bookmarks still
+land somewhere. The build fails when a redirect's target, or the heading it names, does not exist.
+
 **Features behind a flag (beta).** Document them when the code merges, not when the flag comes
 off. The page opens with this note, and the change that removes the flag also removes the note:
 
