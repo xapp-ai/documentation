@@ -12,20 +12,25 @@ Every Studio feature with a page on this site, by area. **Available** features a
 
 | Feature | Status | What it does |
 | --- | --- | --- |
+| [Agentic Inbox](/help/studio/getting-started#the-agentic-inbox) | Available | Forward lead emails from other systems and have them read into your leads. |
 | [Lead alerts](/help/leads/lead-alerts) | Available | An email when a visitor shares contact details after a subscription ends. |
 | [Lead capture](/help/leads/lead-capture) | Available | Contact details and the request, captured from every conversation and form. |
 | [Lead lifecycle and stages](/help/leads/lead-lifecycle) | Available | Where each lead stands from capture to won or lost, set by you or automatically. |
 | [Lead origin](/help/leads/lead-origin) | Available | Where each lead came from (chat, form, AI agent, partner or phone), in Studio, lead emails and webhooks. |
+| [Phone calls in Transcripts](/help/transcripts/phone-calls) | Available | Calls handled by a partner's AI phone agent, beside your chats. |
 | [Revenue and ROI](/help/leads/revenue-and-roi) | Available | Estimated revenue and return from the leads you receive. |
 
 ## Booking
 
 | Feature | Status | What it does |
 | --- | --- | --- |
-| [Book Online form choice](/help/channels/reserve-with-google#choose-which-form-is-your-book-online-form) | Beta | Choose which form widget opens from the BOOK ONLINE button on Google. |
-| [Booking page trust signals](/help/channels/booking-page-trust-signals) | Beta | Your Google rating, today's hours and short trust pills above the booking form. |
-| [Holiday hours check-in](/help/availability/availability-check-in) | Beta | A short run of yes/no questions on your phone that brings your days open, holidays and days off up to date. |
-| [Holiday hours suggestions](/help/availability/holidays-and-time-off#suggested-for-you) | Beta | Suggested holiday closures, or none for a business your website or Google listing says is open 24/7. |
+| [Book Online (get.xapp.ai)](/help/get-xapp-ai) | Available | A Book Online button on your Google Business Profile and a booking page built for your business, with nothing to install. |
+| [Book Online form choice](/help/channels/reserve-with-google#choose-which-form-is-your-book-online-form) | Available | Choose which form widget opens from the BOOK ONLINE button on Google. |
+| [Booking page trust signals](/help/channels/booking-page-trust-signals) | Available | Your Google rating, today's hours and short trust pills above the booking form. |
+| [Holiday hours check-in](/help/availability/availability-check-in) | Available | A short run of yes/no questions on your phone that brings your days open, holidays and days off up to date. |
+| [Holiday hours suggestions](/help/availability/holidays-and-time-off#suggested-for-you) | Available | Suggested holiday closures, or none for a business your website or Google listing says is open 24/7. |
+| [Holidays and time off](/help/availability/holidays-and-time-off) | Available | The holidays and days off when you take no bookings. |
+| [Require address selection](/help/forms/address-fields) | Available | Require a visitor to pick their address from the suggestions on an address field. |
 | [Reserve with Google](/help/channels/reserve-with-google) | Available | Take bookings from your Google Business Profile. |
 
 ## Channels
@@ -50,7 +55,6 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | Feature | Status | What it does |
 | --- | --- | --- |
 | [Live chat](/help/live-chat/overview) | Available | Join a website conversation yourself when it needs a person. |
-| [Opportunity alerts](/help/live-chat/opportunity-alerts) | Available | An alert when a conversation is worth joining. |
 
 ## Integrations
 
@@ -64,7 +68,7 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | [Jobber](/help/integrations/integration-jobber) | Available | Send leads to Jobber as requests. |
 | [Less Annoying CRM](/help/integrations/integration-lacrm) | Available | Send leads to Less Annoying CRM. |
 | [Meta Conversions API and Pixel](/help/integrations/integration-meta) | Available | Report every lead to your Meta ad account as a Lead conversion, from our server and from hosted form pages, counted once. |
-| [More than one webhook](/help/integrations/integration-webhook#more-than-one-webhook) | Beta | Send each lead to several webhook endpoints, each with its own payload shape. |
+| [More than one webhook](/help/integrations/integration-webhook#more-than-one-webhook) | Available | Send each lead to several webhook endpoints, each with its own payload shape. |
 | [ServiceMinder](/help/integrations/integration-serviceminder) | Available | Send leads to ServiceMinder. |
 | [ServiceTitan](/help/integrations/integration-service-titan) | Available | Send leads to ServiceTitan. |
 | [Webhook](/help/integrations/integration-webhook) | Available | Send every lead to any URL as JSON, nested or flat, with the AI analysis and lead origin. |
@@ -74,9 +78,18 @@ Every Studio feature with a page on this site, by area. **Available** features a
 
 | Feature | Status | What it does |
 | --- | --- | --- |
+| [Action bar clicks](/help/traffic/action-bar-clicks) | Available | Clicks on each button of the chat widget's action bar. |
 | [Agent readiness](/help/traffic/agent-readiness) | Beta | How AI agents get on when they try to book you, and whether your website lets them in. |
 | [Caught vs missed and the traffic report](/help/traffic/caught-vs-missed) | Beta | Visitors XAPP caught who would likely have slipped away, those still missed, and the weekly traffic email. |
 | [Traffic analytics](/help/traffic/) | Available | Who visits your website (people, AI agents and crawlers), where they came from and what they did. |
+| [Traffic by device](/help/traffic/filter-by-device) | Available | Filter your traffic by mobile, tablet or desktop. |
+
+## Organization
+
+| Feature | Status | What it does |
+| --- | --- | --- |
+| [Organization settings](/help/organization/settings) | Available | Your organization's name, logo, billing, partner API and webhooks in one settings page. |
+| [Setup nudges and booking link sharing](/help/studio/getting-started) | Beta | Nudges for the next setup step on your Studio home, your booking link to share with a QR code, and search across your organization. |
 
 ## Partners
 
