@@ -47,9 +47,9 @@ Rules that matter:
 
 ## How the form loads
 
-An embedded form is always shown. It does not wait to be opened, and it ignores the form's Auto-Open and side button settings (those still apply to the floating form opened from a button). It appears in three steps, in the same box, so the page does not jump:
+An embedded form is always shown. It does not wait to be opened, and it ignores the form's Auto-Open and side button settings (those still apply to the floating form opened from a button). It appears in three steps, in the same box, so the page does not jump as long as the box has a height from the start:
 
-1. **Reserved space.** The box keeps the size you gave it. If you gave it no height, it reserves 560px straight away.
+1. **Reserved space.** The box keeps the `height` or `min-height` you gave it. If you gave it neither, it reserves 560px only once the form script starts, which pushes the content below it down.
 2. **Loading view.** The same placeholder card the booking page shows while the form loads.
 3. **The form**, replacing the loading view in place.
 
@@ -60,7 +60,8 @@ There is no close button, since closing would leave an empty box. A button on yo
 ## Size and mobile
 
 - Set `width: 100%` with a `max-width` (500 to 600px reads well) so the box shrinks on phones and never causes sideways scrolling.
-- Give the box a fixed `height`, about 640px for a typical form. Without one, the box reserves a minimum of 560px. If the form is taller than the box, it scrolls inside the box. A taller box avoids scrolling inside scrolling on small screens.
+- Give the box a fixed `height`, about 640px for a typical form. To let the box grow with the form instead of scrolling inside it, use `min-height: 560px` in place of `height` and `overflow-y`. With a fixed `height`, a form taller than the box scrolls inside it. A taller box avoids scrolling inside scrolling on small screens.
+- Always set one of the two in the box's own `style`. Without a height, the box is empty until the script starts and then expands, and Google counts that movement as layout shift (CLS, one of the Core Web Vitals).
 - Make sure no ancestor of the box has `overflow: hidden` with a smaller height, as that clips the form.
 - When a visitor taps a field on a phone, the page scrolls to keep the field in view above the keyboard.
 
@@ -80,5 +81,6 @@ Caveat: this describes a chat that is not set up to hand visitors off to the for
 | Symptom | Cause |
 | --- | --- |
 | Box stays blank or shows "We couldn't load the form" | The script is missing `id="xapp-form-js"` (the stylesheet cannot load), the box was added after the script, or the visitor is offline. |
+| Content below the form jumps down while the page loads | The box has no `height` or `min-height` in its `style`. Add `min-height: 560px`. |
 | Form opens as a window over the page | The box is missing the `embedded` or `xapp-embedded` class, or is missing `id="xapp-form-widget"`. |
 | Form is cut off | A parent element is clipping it, or the box `height` is too small. |
