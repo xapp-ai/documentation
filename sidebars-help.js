@@ -20,6 +20,7 @@ const sidebars = {
       items: [
         doc("studio/getting-started", "Your Studio Home"),
         doc("studio/assistant", "Studio Assistant"),
+        doc("studio/competitor-map", "Competitor Map"),
         doc("features", "All Features"),
         doc("use-cases", "Use Cases"),
         doc("technology", "How the AI Works"),
