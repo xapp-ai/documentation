@@ -39,6 +39,14 @@ After the integration is setup, a status light will appear next to the integrati
 
 Next, you should verify a lead is sent to FieldPulse. Either from chat or form, complete a lead and confirm it is in FieldPulse.
 
+## See and change your current settings
+
+When FieldPulse is connected, its row on the **Integrations** tab lists the saved settings: the default job type, jobs per day and days ahead. The API key is shown only by its last four characters, for example `****1234`.
+
+To replace the key, click **Settings** on the FieldPulse row, paste the new key and click **Connect**. Leave the key field empty to keep the saved one: saving again never resets the job type or limits.
+
+The saved settings are shown only to people who can edit the app.
+
 ## How it Works
 
 Depending on the channel (chat vs form) and the type of information gathered, either just a customer lead will be created or a customer lead and pending job.

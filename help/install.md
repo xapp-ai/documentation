@@ -36,6 +36,7 @@ The XAPP Chat Widget can be easily integrated into your website, offering a rang
 
 If you don't see your CMS above, our script snippet method will work for most platforms:
 
+- **Embedded Form**: [Embed the form on a page](/help/install/embed-form)
 - **JavaScript Snippet**: [Install Chat with Script Snippet](/help/install/javascript)
 
 For custom web applications, including embedding the chat inside your own page layout — this requires a developer:

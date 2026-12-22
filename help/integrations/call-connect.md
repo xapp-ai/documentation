@@ -122,6 +122,45 @@ We currently call from one number. If we add more, they'll be listed here.
 
 If you call one of these numbers back, you'll hear a short message; the customer's details are in your email.
 
+## The Call Connect report
+
+:::info Beta
+The Call Connect report is in beta. To use it, turn on **Call Connect reports** under **Beta features** in **Organization Settings** (in the **Reports** group) and click **Save**, or contact [support](/help/support) to have it enabled.
+:::
+
+The report shows how your calls went over the days you pick: open **Call Connect** in your organization's menu, or the Call Connect card under **Integrations** for one business. Pick the days with the date control at the top, the same one the Leads dashboard uses (Last 7 Days, Last 30 Days, Previous Month and so on). Days are counted in your own time zone, and a lead counts on the day it came in.
+
+### Time to connect
+
+Time to connect is reported twice, because a lead that comes in at night waits for the morning by design:
+
+- **Called right away** is for leads that came in during calling hours, so we called you at once. It is the time from the lead to you and the customer being connected, including a second try if you missed the first.
+- **Scheduled calls** is for leads that came in outside calling hours (or when the customer asked for a later time, or you were on another Call Connect call), so the call was set for the next opening. It is the time from that scheduled call to the connection; the wait for the opening is shown on its own.
+
+Each shows the median (the middle call) and the average. The median is the better guide: one slow call can pull the average up.
+
+### What the columns mean
+
+The by-business and by-day tables have the same columns. Hover a column heading in Studio to see its meaning, and select a heading to sort by it.
+
+| Column                | What it counts                                                                                                                   |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Calls                 | Leads we called you about, including calls still waiting or in progress                                                         |
+| Business answered     | Calls where you picked up on any try                                                                                            |
+| Connected             | Calls where you pressed 1 and the customer picked up, so you talked                                                             |
+| Connect rate          | Connected calls out of calls that have ended. Both you and the customer have to answer; calls still in progress are left out    |
+| To connect            | Median time from the lead to the connection, for calls placed right away                                                        |
+| To connect, scheduled | Median time from the scheduled call to the connection, for calls set for the next opening                                       |
+| Avg talk              | Average time you and the customer talked on connected calls                                                                     |
+| Scheduled             | Calls set for later instead of placed right away: outside calling hours, a later time the customer asked for, or a busy line    |
+| Skipped               | Leads we did not call, for the reasons in [Which leads get a call](#which-leads-get-a-call-and-when). Hover a count for reasons |
+
+The by-day table shows the last 7 days; select **Show all _N_ days** to see every day in the range.
+
+### Paused businesses
+
+A business that has paused calls is marked **Paused** in the by-business table. While paused, its leads are emailed and counted as skipped, so it can show skipped leads and no calls. Turn **Pause calls** off in its Call Connect settings to resume.
+
 ## Settings
 
 Open **Integrations → Call Connect** in Studio.

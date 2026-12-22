@@ -118,5 +118,5 @@ You stop getting the weekly email. The link works without signing in and unsubsc
 
 ## Related
 
-- [Filter Traffic by device](/help/traffic/filter-by-device)
+- [Filter Traffic](/help/traffic/filter-by-device)
 - [Lead capture](/help/leads/lead-capture)

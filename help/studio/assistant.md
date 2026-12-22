@@ -1,7 +1,7 @@
 ---
 title: The Studio Assistant
 sidebar_label: Studio Assistant
-description: Ask the assistant in Studio to find a page or setting, tell you about your leads, walk you through connecting an integration, or change settings such as holidays, business hours, booking settings, the chat greeting, what your form widget shows and Call Connect for you, set up a new business, or run one change across many businesses.
+description: Ask the assistant in Studio to find a page or setting, tell you about your leads, walk you through connecting an integration, or change settings such as holidays, business hours, booking settings, trust signal pills, the availability settings in use, the chat greeting, what your form widget shows and Call Connect for you, set up a new business, or run one change across many businesses.
 ---
 
 :::info Beta
@@ -63,14 +63,14 @@ Ask where something is, or ask to be taken there:
 
 When you ask where something is, the assistant replies with a link. Select it and the page opens beside the conversation. When you ask to be taken there ("take me to", "open", "go to"), it opens the page for you and gives the link as well.
 
-**Straight to the setting.** On these settings pages the assistant can open the page scrolled to the setting you asked about, and it tells you which section to look at: **General**, **Availability**, **Holidays & Time Off**, **Booking**, **Chat**, **AI** and **Integrations**. Ask "where do I turn on trust signals?" and Booking opens at **Trust signals**. On Integrations it opens at the card of an integration the Location already has connected. If the page has no such setting, it opens at the top of the page.
+**Straight to the setting.** On these settings pages the assistant can open the page scrolled to the setting you asked about, and it tells you which section to look at: **General**, **Availability**, **Holidays & Time Off**, **Booking**, **Chat**, **AI** and **Integrations**. Ask "where do I turn on trust signals?" and Booking opens at **Trust signals**. On Availability it can open at the panel that says which availability settings are in use. On Integrations it opens at the card of an integration the Location already has connected. If the page has no such setting, it opens at the top of the page.
 
 It can open these pages:
 
 | For | Pages |
 | --- | --- |
 | A Location | Overview, Leads, Leads Dashboard, a single lead, Traffic, Install, Transcripts, Documents, Answers (FAQs), App Info |
-| A Location's settings | Settings, General, Business, Availability, Holidays & Time Off, Booking, Scheduling Form, Chat, Theme, AI, Integrations, Locations, Places, Alerts |
+| A Location's settings | Settings, General, Business, Availability, Holidays & Time Off, Booking, Scheduling Form, Chat, AI, Integrations, Locations, Places, Alerts |
 | An organization | Overview, Leads, Dashboard, Traffic, Locations |
 | You | Your own notification settings |
 
@@ -89,6 +89,7 @@ Some pages are shown only to some accounts, depending on role, plan or the featu
 - "Show website traffic."
 - "What integrations do we have connected?"
 - "What changed recently?"
+- "Which availability settings are we on?"
 - "Which buttons does our booking form show?"
 
 Answers about leads state the period they cover. Totals link to the dashboard for the same period, and each lead links to its own page, so you can open what the assistant is talking about.
@@ -116,6 +117,8 @@ The assistant can make these changes for a Location:
 | Business hours | "We're open Saturdays now." "We close at 4 on Fridays." | Settings, **Availability** |
 | Chat greeting | "Change our chat greeting to: Hi! How can we help today?" | Settings, **Chat** |
 | Booking settings | "Show trust signals above the booking form." "Turn off the Google rating on our booking page." | Settings, **Booking** |
+| Trust signal pills from another Location | "Make our pills the same as the Riverside location's." "Update all my trust signal pills to be the same as the Riverside location." | Settings, **Booking**, under **Trust signals**. See [Copy trust signals](#copy-trust-signals) below. |
+| Switch to the new availability settings | "Switch us to the new Availability API." | Settings, **Availability**. See [Switch to the new availability settings](#switch-to-the-new-availability-settings) below. |
 | Lead email recipients | "Add jane@example.com to our lead emails." | Settings, **General**, under **Lead Destinations** |
 | A lead's stage | "Mark this lead as booked." | The lead's page. See [Lead Lifecycle and Stages](/help/leads/lead-lifecycle). |
 | A note on a lead | "Add a note to this lead: called back, wants a quote on Monday." | The lead's page |
@@ -136,6 +139,7 @@ Details worth knowing:
 - **The form's request options** are the buttons on the first step of your form widget, such as Schedule Visit, Get Quote and Contact Us. The assistant can remove, add, rename and reorder them, and change the question above them. The form always keeps at least one. The preview shows the list before and after. It also tells you when an option you remove took visitors on to the date and time step, so the form would stop asking for a preferred time. If the chat also shows its own Schedule Service button, the preview says that too, and the assistant can take that off as well.
 - **The form's address and business name** are what your booking page shows in its header. Changing them here does not change your Google Business Profile. That address comes from Google, and you change it on your Google Business Profile. When the two differ, the preview names the Google listing and its address so you can keep them the same.
 - **The form's side button and colours.** The assistant can change the text on the button at the side of your website that opens the form, the form's main colour (its header, chips and side button, with black or white text, whichever reads) and the colour of its Next and Submit buttons.
+- Request options show only on forms with the preferred time step, which comes with the Platinum and Partner plans. On any other plan the form is a single contact step; the assistant says so and changes nothing.
 - A form set up with a custom form definition by XAPP support has its own options, which the assistant cannot change. It says so; ask [support](/help/support).
 - **Turning the chat or a form off** stops it showing on your website. Nothing is uninstalled and every setting is kept, so turning it back on restores it.
 - **Business description and FAQs** hold only what you told the assistant. It does not add services, prices or policies of its own.
@@ -145,6 +149,44 @@ Details worth knowing:
 The assistant never changes anything straight away. It first shows you exactly what would change and asks whether to apply it. Nothing is saved or sent until you answer yes in your next message. If you say no, nothing changes. If you ask for something different, it shows you the new change and asks again.
 
 If the page for that setting is open beside the conversation, it updates to show the change once it has been applied.
+
+### Copy trust signals
+
+Ask the assistant to make one or more Locations' trust signals the same as another Location's in the same organization. It copies:
+
+- the pills, in the same order, with where each was found on the website;
+- how many pills show on mobile;
+- whether trust signals, the Google rating and today's hours from Google are shown.
+
+**Each Location keeps its own Google Business Profile.** The rating and hours each Location shows are its own; a Location without a Google Business Profile shows no rating or hours, and the preview says so.
+
+- **One Location:** name it, or have it open. The preview shows its pills and settings before and after.
+- **Several Locations, or all of them:** this is a [bulk run](#bulk-runs), with its limits and the people who can use it. The table shows each Location's pills before and after. The Location you copy from is skipped, and so is any Location that already has the same trust signals or has no booking form yet, each with the reason.
+
+The assistant cannot type new pills for you. Pills are added and edited on the **Booking** settings page.
+
+### Switch to the new availability settings
+
+Every business is moving from the original booking settings to the new availability settings, where your booking form, chat, Google and other booking partners all offer the same arrival windows. The assistant can tell you which settings a Location is on and make the switch for you.
+
+**Ask which settings are in use.** Ask "which availability settings are we on?". The assistant says whether the Location is on the original or the new settings (and who switched it, and when), whether it can switch, what has to be changed first, and what switching carries over.
+
+**Make the switch.** Ask "switch us to the new Availability API". The preview shows:
+
+- the arrival windows Google and other booking partners will be offered, before and after;
+- the time choices on your booking form, which stay the same for your customers;
+- what changes on your booking form so it reads the new settings;
+- that **the switch cannot be undone**.
+
+It switches only after your yes. The switch is the same one as on the [Bookings & Availability](/help/availability/bookings-and-availability#switching-to-the-new-settings) page: your preferred times become arrival windows, so customers see the same days and times. Holidays and time off carry over unchanged.
+
+**When the assistant will not switch for you.** If switching could change what your customers can book, the assistant does not switch. It tells you why and opens the **Bookings & Availability** page at the setting to look at:
+
+- your booking form uses the time picker (**Appointment Schedule**): set **Preferred Time Input** to **Time Ranges** first, or ask [support](/help/support) to move it over;
+- part of your booking form could not be moved automatically and needs a look;
+- the Location has no booking form yet.
+
+**Switching back.** Once a Location is on the new settings, it stays there. The assistant cannot switch it back; ask [support](/help/support) if you need to.
 
 ### Connect an integration
 
@@ -236,6 +278,7 @@ A bulk run sets up several businesses, or makes the same change to several Locat
 
 - **Set up businesses** from a list: each by its Google listing, or by name and website. Each one gets the Location, chat, form and website reading described in [Set up a new business](#set-up-a-new-business). A bulk run invites no owners: invite people on the **Members** page, or set the business up on its own with the assistant in Studio. A business that already exists in the organization is shown as already set up, with a link.
 - **Make one change to many Locations**: a holiday closure (dates and a name), the chat greeting, or one booking setting. Name the Locations, or ask for all of the organization's Locations.
+- **Copy one Location's trust signals to many Locations.** See [Copy trust signals](#copy-trust-signals).
 
 **One table, one yes.** Before anything happens, the assistant shows the whole run as a table with one row per business: what will be created, or each Location's setting as it is now and as it would be. A row that needs nothing (already so) or cannot be done (a business that cannot be found) is shown as skipped, with the reason. One yes starts the whole run. If the list changes before you say yes, the assistant shows the new table and asks again. Your yes must come within 10 minutes of the table being shown; after that the assistant shows the table again and asks again.
 

@@ -46,6 +46,7 @@ const sidebars = {
             "install/voolt",
             "install/landing-page",
             "install/javascript",
+        "install/embed-form",
             "install/react",
             "install/vue",
             "install/angular",
@@ -127,6 +128,7 @@ const sidebars = {
             doc("integrations/integration-gohighlevel", "GoHighLevel"),
             doc("integrations/integration-lacrm", "Less Annoying CRM"),
             doc("integrations/integration-leadperfection", "LeadPerfection"),
+            doc("integrations/integration-opta", "Opta"),
           ],
         },
         {
@@ -154,7 +156,7 @@ const sidebars = {
       items: [
         doc("traffic/caught-vs-missed", "Caught vs Missed"),
         doc("traffic/action-bar-clicks", "Action Bar Clicks"),
-        doc("traffic/filter-by-device", "Filter by Device"),
+        doc("traffic/filter-by-device", "Filter Traffic"),
         doc("traffic/agent-readiness", "Agent Readiness"),
         doc("traffic/agentic-readiness", "Agentic Readiness"),
       ],
