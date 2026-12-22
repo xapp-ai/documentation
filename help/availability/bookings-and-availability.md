@@ -17,7 +17,11 @@ Customers pick a day you are open, then one of the **preferred times** you list 
 - the after-hours rule for the next business day;
 - your preferred times (or a time picker, if your form uses one).
 
-The calendar at the bottom shows the days customers can book and, on each, your preferred times. An edit shows on the calendar straight away, before you save.
+The calendar at the bottom shows the days customers can book and, on each, your preferred times. An edit shows on the calendar straight away, before you save. A preferred time without a start and end takes the ones its name gives (_Morning_ is 8 AM to 12 PM, _9:00 - 4:00_ is 9 AM to 4 PM). An open day says **Open** when no preferred time names a time of day.
+
+Arrival windows are not shown on the original settings, because your booking form and chat do not offer them. Google and other booking partners are offered your saved arrival windows, or 8 AM to 12 PM and 1 PM to 5 PM if you never set any. The new settings offer everyone the same times.
+
+If your business has a custom booking form, its time choices are part of the form, so this page does not list preferred times.
 
 ## New consolidated availability settings
 
@@ -28,7 +32,7 @@ One set of availability settings drives your booking form, your chat, Google and
 - **Booking limits** per day and per arrival window, when they are set up.
 - **Live availability**: if your scheduling software is connected, times it reports as taken are not offered.
 
-Your booking form's time choices follow your arrival windows: add a window and customers can pick it; remove one and it is no longer offered. _First Available Time_, if your form offers it, stays among them.
+Your booking form's time choices follow your arrival windows: add a window and customers can pick it; remove one and it is no longer offered. _First Available Time_, if your form offers it, stays among them. A custom booking form keeps its own time choices: they do not follow arrival windows you change after switching.
 
 On the new settings, **Bookings & Availability** is two pages, each with its own item in the navigation:
 
