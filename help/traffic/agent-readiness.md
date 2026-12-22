@@ -87,4 +87,4 @@ When Reports is turned on, the weekly traffic email also has an **AI agents** se
 ## Related
 
 - [AI agent discovery](/docs/ai-agents/ai-agent-discovery): how AI agents find your business and talk to it directly.
-- [Filter by device](/help/traffic/filter-by-device) and [Action bar clicks](/help/traffic/action-bar-clicks), also on the Traffic page.
+- [Filter Traffic](/help/traffic/filter-by-device) and [Action bar clicks](/help/traffic/action-bar-clicks), also on the Traffic page.

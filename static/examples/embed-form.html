@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example: form embedded on a page</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; color: #1c1e21; }
+    main { max-width: 720px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Contact Us</h1>
+    <p>
+      This page shows the XAPP AI form rendered inline, inside a box on the page, with no
+      iframe. It is an example only: please do not submit it.
+      See <a href="/help/install/embed-form">Embed the form on a page</a> for the setup steps.
+    </p>
+    <p><button type="button" class="xapp-form-button">Show the form</button></p>
+
+    <!-- 1. The box. It must exist before the script below loads. -->
+    <div id="xapp-form-widget" class="xapp-embedded" style="
+      width: 100%;
+      max-width: 520px;
+      height: 640px;
+      margin: 0 auto;
+      overflow-y: auto;
+      overflow-x: hidden;
+      background-color: transparent;"></div>
+
+    <p>The rest of the page continues below the form.</p>
+  </main>
+
+  <!-- 2. The form script. -->
+  <script id="xapp-form-js" src="https://form.xapp.ai/xapp-form-widget.js?key=696c10e0-2f4b-416e-9727-0304e7fc6e8f"></script>
+</body>
+</html>

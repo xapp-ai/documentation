@@ -18,7 +18,7 @@ The totals appear as a row of cards on your Studio dashboard:
 | **Lead Costs** | The acquisition costs recorded on your leads, plus your XAPP subscription spread across your leads (when a subscription cost is set for your account). |
 | **ROI** | What your leads earned compared with what they cost. Click the info icon next to the number to see exactly how it was worked out. |
 
-The cards follow the dashboard's date range and filters. To see revenue and ROI **by channel or by source**, add a **Channel** or **Referring Source** filter on the dashboard; the cards update to show only the matching leads. You can also filter by [lifecycle stage](/help/leads/lead-lifecycle).
+The cards follow the dashboard's date range and filters. To see revenue and ROI **by channel or by source**, add a **Channel** or **Referring Source** filter on the dashboard; the cards update to show only the matching leads. You can also filter by [lifecycle stage](/help/leads/lead-lifecycle), or by **Customer** to see new and existing customers apart.
 
 ## How ROI is calculated
 
@@ -53,7 +53,7 @@ The info icon next to ROI tells you which of these applies. In a lead's change h
 2. In the lead's header, click the **Lifecycle** icon (hover over it to see the lead's current stage). If the lead already has lifecycle details, you can also click the summary box at the top of the lead.
 3. Choose a **Stage**:
    - **New** — not followed up yet.
-   - **Current** — already your customer before this lead. Not counted as a conversion.
+   - **Current/Existing** — already your customer before this lead. Not counted as a conversion. It also marks the lead an [existing customer](/help/leads/lead-lifecycle#new-or-existing-customer), which stays when the lead moves on to Booked or Won.
    - **Contacted** — you've reached out.
    - **Quoted** — you've given a quote or estimate.
    - **Verbal** — the customer said yes, but nothing is booked or signed yet. Not counted as a conversion.
@@ -95,6 +95,9 @@ Automatic updates only move a lead forward (never from Won or Lost to another st
 
 **I see Lead Costs but no revenue. Why?**
 Revenue counts only invoiced values. Lead Costs can include your XAPP subscription even before you've recorded anything on a lead. Add the invoiced value to your won leads, in Studio or through XAPP Analyst, and Revenue and ROI will fill in.
+
+**Do existing customers count toward revenue and ROI?**
+Yes, like any other lead: an existing customer's lead that you book and invoice counts as a conversion and as revenue. Only the stage **Current/Existing** itself is not a conversion. To see new customers only, filter the dashboard by **Customer: New customer**.
 
 **Do my customers see this?**
 No. Stages, values, and costs are visible only to you and your team in XAPP Studio (and in XAPP Analyst, for people with access). Nothing is shown to the people who contact you through your chat assistant.
