@@ -8,6 +8,10 @@ description: Which availability settings your business is on, what each one does
 
 A business is on one of two sets of availability settings. The box at the top of the page says which, and the page shows only that one's settings.
 
+## Busy times on your own calendar
+
+To stop customers booking a time you are already busy, connect your [Google or Outlook calendar](/help/integrations/integration-calendar). It works with both kinds of settings below.
+
 ## Original booking settings
 
 Customers pick a day you are open, then one of the **preferred times** you list on the page (for example _Morning_ or _9:00 - 4:00_). The page shows:
