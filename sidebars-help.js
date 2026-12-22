@@ -126,6 +126,7 @@ const sidebars = {
           label: "CRM",
           items: [
             doc("integrations/integration-gohighlevel", "GoHighLevel"),
+            doc("integrations/integration-hubspot", "HubSpot"),
             doc("integrations/integration-lacrm", "Less Annoying CRM"),
             doc("integrations/integration-leadperfection", "LeadPerfection"),
             doc("integrations/integration-opta", "Opta"),
