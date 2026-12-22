@@ -65,7 +65,9 @@ Sent once for every lead.
 | `lead_id` | The lead's id in XAPP AI |
 | `event_id` | An id for the lead's events, shared with `lead_details` |
 | `lead_source` | Where it was captured: `form-widget`, `chat-widget` or another [lead channel](/help/leads/lead-capture) |
-| `form_placement` | For form leads, how the form was opened: `side_button`, `site_button`, `embedded`, `auto_open` or `hosted_page` |
+| `form_placement` | For form leads, how the form was opened: `side_button`, `site_button`, `embedded`, `auto_open`, `hosted_page` or `chat` (opened from a link in the chat) |
+| `request_type` | The request option the visitor chose, for example `schedule_visit`, `get_quote` or `contact_us`. See [Request options](#request-options) |
+| `request_label` | The option as the visitor saw it, for example `Contact Us` |
 | `page_location` | The page the lead was captured on, with only campaign parameters kept (`utm_*`, `gclid`, `gbraid`, `wbraid`, `dclid`, `fbclid`, `msclkid`) |
 | `page_referrer` | The page the visitor came from, trimmed the same way |
 | `location_id` | The app (location) id |
@@ -86,7 +88,17 @@ Sent when the lead has been analyzed, with all the `generate_lead` parameters ab
 
 No monetary `value` or `currency` is sent.
 
-To report on a parameter such as `form_placement` or `location_name`, register it in GA4 as a custom dimension: **Admin > Data display > Custom definitions > Create custom dimension**, scope **Event**, with the parameter name exactly as above.
+### Request options
+
+`request_type` and `request_label` say which of your form's request options the visitor picked under "What can we help you with?".
+
+- **Your own options.** `request_type` is the option's name in lower case with underscores: "Request Inspection" becomes `request_inspection`. If you rename an option, its `request_type` changes too, so update any GA4 rule or report that uses it.
+- **Chat leads** carry them when the visitor picked, or typed exactly, **Schedule Visit**, **Get Quote** or **Contact Us** in the chat. Option names of your own are not recognized in chat.
+- **Nothing chosen.** When the form has no request options, or the visitor didn't pick one, both are left out.
+
+`request_type` is the visitor's own choice. `contact_type` is what the AI made of the whole request, and the two often differ: many visitors who choose "Contact Us" are asking for service.
+
+To report on a parameter such as `request_type`, `form_placement` or `location_name`, register it in GA4 as a custom dimension: **Admin > Data display > Custom definitions > Create custom dimension**, scope **Event**, with the parameter name exactly as above.
 
 ## Mark the lead as a key event
 
@@ -99,6 +111,23 @@ GA4 counts an event as a conversion once you mark it as a **key event**:
 You don't have to wait for the first lead: under **Data display > Key events**, click **New key event** and enter `generate_lead`.
 
 Mark only `generate_lead`. Don't mark `lead_details`: it describes the same lead and would count it twice.
+
+## Separate conversions per request type
+
+To count, for example, "Contact Us" and "Schedule Visit" as separate conversions in Google Ads, create one GA4 event for each:
+
+1. In Google Analytics, open **Admin**. Under **Data display**, open **Events**.
+2. Click **Create event** and enter a name, such as `lead_contact_us`.
+3. Add two matching conditions: `event_name` equals `generate_lead`, and `request_type` equals `contact_us`. Leave **Copy parameters from the source event** on.
+4. Save it, then repeat for each option, for example `lead_schedule_visit` with `request_type` equals `schedule_visit`.
+5. Mark each new event as a key event, as above.
+6. In Google Ads, with the GA4 property linked, import the new key events as conversions. If you also import `generate_lead`, set it as a secondary conversion so bidding doesn't count the same lead twice.
+
+New events take an hour or more to start and don't apply to past leads.
+
+:::caution Leads sent from our server aren't included
+Google doesn't run these rules on events sent from a server. Every chat lead, and any form lead from a page where your Google tag didn't load, still counts in `generate_lead` with its `request_type`, but won't create the separate event. To include as many form leads as possible, load the Google tag (gtag.js) for this property on every page with the form. To see every lead by request type, use a GA4 report or exploration with `request_type` as a dimension.
+:::
 
 ## Check that it works
 
