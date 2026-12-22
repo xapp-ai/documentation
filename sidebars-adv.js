@@ -82,6 +82,7 @@ const sidebars = {
       items: [
         "partners/partner-integration",
         "partners/availability-api",
+        "partners/availability-check-up",
         "partners/partner-api-keys",
         "partners/partner-tools",
         "partners/white-label-branding",
