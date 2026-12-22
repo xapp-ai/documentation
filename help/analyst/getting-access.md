@@ -43,10 +43,12 @@ What XAPP Analyst shows depends on your XAPP Studio access:
 |---|---|
 | A single business | That business's leads and reports |
 | A company with several locations (franchise group, agency) | Every location in your company, with side-by-side comparisons |
+| No business yet | A message naming the email you signed in with, and how to get access |
 
 ## Troubleshooting
 
 - **"I can't sign in."** Make sure you can sign in at [studio.xapp.ai](https://studio.xapp.ai) with the same login. If you've forgotten your password, reset it there first.
+- **"It says my account has no businesses."** The email you signed in with hasn't been added to a company in XAPP. Check the email in the message. If it's the wrong one, disconnect XAPP Analyst and sign in again with the right one. If it's the right one, ask your company's account owner or [support](/help/support) to add it, then ask again after a minute. If your business is new to XAPP, XAPP Analyst can set it up in the chat.
 - **"I don't see one of my locations."** XAPP Analyst only shows locations your Studio login has access to. Ask your account admin to add you, then start a new chat.
 - **"The assistant isn't using XAPP Analyst."** Mention it by name — _"Use XAPP Analyst to…"_ — and check that the app or connector is turned on for the chat.
 - **Still stuck?** [Contact support](/help/support).
