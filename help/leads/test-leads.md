@@ -4,7 +4,7 @@ sidebar_label: Test Leads
 description: Send yourself a test lead from your booking page, find it in the Leads list with the Show test leads switch and its Test badge, and what a test lead never counts toward.
 ---
 
-A **test lead** is a lead you send yourself to see what your customers will send you. Test leads show in your Leads list with a **Test** badge, and they never count as real business: they stay out of your totals and reports, and they are never sent on to your other systems.
+A **test lead** is a lead you send yourself to see what your customers will send you. Test leads show in your Leads list with a **Test** badge, and they never count as real business: they stay out of your totals and reports. The ones you send in test mode are never sent on to your other systems.
 
 ## Send yourself a test lead
 
@@ -32,6 +32,17 @@ Each test lead carries a **Test** badge on its row in the list and at the top of
 
 Your own choice wins: once you move the switch, it is kept in the page's address, so a link you bookmark or share opens the list the same way.
 
+## Test leads we recognize
+
+Some businesses, and the brands and partners they work with, check a live form by sending it made-up details. When a form lead has at least two signs of a test, we mark it as a test lead too. The signs are:
+
+- a placeholder zip code, such as 88888
+- a phone number that can't be called, such as (555) 555-5555
+- "test", or a date and time, in the name
+- a message that says it is a test, or asks you to ignore it
+
+These leads get the same **Test** badge and stay out of the leads dashboard and lead counts. Unlike the ones you send in test mode, they **are** delivered like a real lead, including to your CRM, because whoever sent one is usually checking that it arrives.
+
 ## What a test lead never counts toward
 
 A test lead is left out of everything that measures or acts on real business:
@@ -39,7 +50,7 @@ A test lead is left out of everything that measures or acts on real business:
 - **Totals and reports**: the leads dashboard, lead counts, analytics and partner reports. The dashboard has no test-lead switch; it always leaves them out.
 - **Your plan**: test leads are not among the free leads on a free-until-it-works plan, and they are not billed.
 - **Going live**: a widget or booking page loaded in test mode never marks your business, or any of its channels, as live, and test visits don't count as usage.
-- **Other systems**: test leads are not sent to your CRM or field service software, webhooks, Zapier or Reserve with Google.
+- **Other systems**: leads sent in test mode are not sent to your CRM or field service software, webhooks, Zapier or Reserve with Google.
 
 To check that leads reach one of those systems, send a real lead instead, for example from your website's form with your own name and details, and remove it from that system afterwards if it allows that. A real lead is handled like any other, so it may also send you the usual lead alerts.
 
