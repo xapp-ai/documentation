@@ -125,7 +125,7 @@ To count, for example, "Contact Us" and "Schedule Visit" as separate conversions
 
 New events take an hour or more to start and don't apply to past leads.
 
-:::caution Leads sent from our server aren't included
+:::caution[Leads sent from our server aren't included]
 Google doesn't run these rules on events sent from a server. Every chat lead, and any form lead from a page where your Google tag didn't load, still counts in `generate_lead` with its `request_type`, but won't create the separate event. To include as many form leads as possible, load the Google tag (gtag.js) for this property on every page with the form. To see every lead by request type, use a GA4 report or exploration with `request_type` as a dimension.
 :::
 
