@@ -104,6 +104,11 @@ The fields a form asks for are set under **Settings** > **Bookings & Availabilit
   - **Form label**: what the form calls the field. For a Selection it is the line above the choices, and for the message it is the heading over the box.
   - **Chat question**: what the chat asks for the field.
   - Leave either one empty to use the standard wording, shown in grey. A Selection with a form label and no chat question of its own is asked with its form label.
+- For a Selection, the same edit icon also opens its choices:
+  - **Visitors can pick**: **One choice**, or **Several choices**. It applies to the form and to chat, where visitors tick the choices and press **Send**. A new Selection starts at one.
+  - **Choices**: what visitors choose from. Add one with **Add choice**.
+  - **What the chat says after it**: an optional reply for each choice, said before the chat's next question.
+  - Several choices are saved on the lead as one line of text, such as "Roofing, Gutters, and Siding".
 - **Use Defaults** puts back the standard set.
 
 If the app uses a custom form, it can't be edited here; contact [support](/help/support).
