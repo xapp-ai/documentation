@@ -52,6 +52,12 @@ Two messages can take the place of the list:
 - **We don't have competitor data for this location yet.** XAPP's directory does not hold this client's location yet, or could not be read.
 - **No competitors found near this location.** The location is known and no business in the same trade was found nearby.
 
+### Competitors for one service
+
+Under a selected client's name are the services read from its website. Pick one to list and draw only the businesses nearby whose websites offer the same service, nearest first, and choose how far to look under **Look within**. Select the service again to go back to the client's competitors by trade.
+
+The services are read automatically, so the list can miss one or get one wrong. See [Competitor Map](/help/studio/competitor-map) for how services and counts work.
+
 ## Ads
 
 Every client and competitor can carry two links and one line about advertising.
