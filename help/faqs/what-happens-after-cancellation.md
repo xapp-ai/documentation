@@ -2,7 +2,9 @@
 title: What happens after I cancel?
 ---
 
-After cancellation, **you can still use our product to capture leads** for you so you can keep everything installed, however there will be some key differences.
+Your plan stays on until the end of the billing period you have paid for, except Book Online on Google, which stops as soon as you cancel.
+
+After your subscription ends, **you can still use our product to capture leads** for you so you can keep everything installed, however there will be some key differences.
 
 - Book Online will no longer be available on your Google Business Profile
 - Your form will still work however preferred time will no longer be collected
