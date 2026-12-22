@@ -100,6 +100,10 @@ The fields a form asks for are set under **Settings** > **Bookings & Availabilit
 
 - **Add Field** adds First Name, Last Name, Phone, Email, Zip Code, Address, Company, or a Selection (a list of choices).
 - For each field: **Enable**, **Widget** (show it on the Form, in Chat, or All), **Requirement** (Optional, Required, or At Least One In Group, for example phone or email), **Options** and **Order**.
+- **Wording** shows what each field is called on the form and, below it, what the chat asks. Click its edit icon to change them:
+  - **Form label**: what the form calls the field. For a Selection it is the line above the choices, and for the message it is the heading over the box.
+  - **Chat question**: what the chat asks for the field.
+  - Leave either one empty to use the standard wording, shown in grey. A Selection with a form label and no chat question of its own is asked with its form label.
 - **Use Defaults** puts back the standard set.
 
 If the app uses a custom form, it can't be edited here; contact [support](/help/support).
