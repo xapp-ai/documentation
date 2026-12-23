@@ -23,7 +23,7 @@ Connect [HubSpot](https://www.hubspot.com) and every lead your AI captures is ad
 You can connect with a token instead:
 
 1. In HubSpot, go to **Development → Keys → Service keys** and click **Create service key**.
-2. Give it these scopes: `crm.objects.contacts.read`, `crm.objects.contacts.write` and `crm.objects.owners.read`. To create deals, add `crm.objects.deals.read` and `crm.objects.deals.write`.
+2. Give it these scopes: `crm.objects.contacts.read`, `crm.objects.contacts.write` and `crm.objects.owners.read`. To create deals, add `crm.objects.deals.read` and `crm.objects.deals.write`. To use a meeting link, add `scheduler.meetings.meeting-link.read`.
 3. Copy the key, paste it into **Access token** in XAPP AI, and click **Connect**.
 
 :::caution
@@ -40,9 +40,32 @@ It keeps working. HubSpot will stop accepting private app tokens in **September 
 
 | Setting | What it does |
 |---|---|
-| **Meeting Link** | Lets customers book on the calendar behind this HubSpot meeting link. Leave it blank to send leads only. |
+| **Use a HubSpot meeting link for open times** | Offers only times that are open on a HubSpot meeting link, and books the one a customer picks. See [Offer the open times on a meeting link](#offer-the-open-times-on-a-meeting-link). Off by default. |
 | **Owner of new contacts** | Assigns each new contact to this person. Contacts that already have an owner keep theirs. |
 | **Add lead source fields to HubSpot contacts** | Creates seven contact properties in your HubSpot account (channel, page and UTM values) and fills them on each lead, so you can filter and report on them. Off by default, because some HubSpot plans limit how many properties you can add. |
+
+## Offer the open times on a meeting link
+
+If you schedule with HubSpot meeting links, your booking form, chat and booking page can offer the times that are open on one, and book the time a customer picks. Off by default. Meeting links need a HubSpot Professional plan.
+
+1. Open the HubSpot card and check **Use a HubSpot meeting link for open times**.
+2. Paste the link into **Meeting link**, or pick it from **Or choose a meeting link**.
+3. Click **Save** (or **Connect**, if you connected with a token).
+
+- **Your availability settings still apply.** Customers see the hours you offer in XAPP AI, without the ones that have no opening on the meeting link.
+- **The first opening in the chosen window is booked.** If a customer picks 8 AM to 12 PM and the link opens at 9:30, the meeting is at 9:30.
+- **The meeting length comes from the link.** If the link offers several lengths, the shortest is used.
+- **An email address is needed to book.** HubSpot does not book without one, so make email a required field on your form.
+- **With a Google or Outlook calendar connected too**, times that are busy there are also left out. Bookings go to HubSpot only, so they are not added twice.
+- **The meeting goes on the lead's contact** in HubSpot. If you create deals, HubSpot normally adds it to the contact's open deals as well.
+
+The link is checked again when the lead is sent. If the time has been taken, or HubSpot cannot book it, the lead still arrives as a request and says why, so you can call the customer to schedule.
+
+:::note
+
+Use a meeting link that asks only for a name and email. A link with other required questions, a consent checkbox or a payment may refuse the booking. To move a meeting, change it in HubSpot.
+
+:::
 
 ## Create a deal for each lead
 
@@ -76,9 +99,13 @@ Click **Disconnect** on the HubSpot card. If you connected by signing in, this a
 
 **No window opens.** Allow pop-ups for the XAPP AI site and try again.
 
-**There is no list of meeting links to choose from.** HubSpot shares that list only on some paid plans. Paste the link into **Meeting Link** instead.
+**There is no list of meeting links to choose from.** HubSpot shares that list only on some paid plans. Paste the link into **Meeting link** instead.
 
 **"Reconnect HubSpot to allow deals."** Your connection was made before it could create deals. Click **Reconnect HubSpot** and approve access; your settings are kept. If you connected with a token, add the two deals scopes to it in HubSpot instead. Until then, leads arrive without a deal.
+
+**"Reconnect HubSpot to use meeting links."** HubSpot has not given XAPP AI access to your meeting links. Check that your HubSpot plan includes them, then click **Reconnect HubSpot** and approve access. If you connected with a token, add the meeting link scope to it in HubSpot instead. Until then, times come from your availability settings alone, and leads arrive as requests.
+
+**A lead was sent without a meeting.** Open the lead in XAPP AI to see why, then contact the customer to schedule. If it says HubSpot did not confirm the meeting, check your calendar first: it may be there.
 
 **A lead was sent without a deal.** Open the lead in XAPP AI to see why. Usually the deal pipeline or stage was removed in HubSpot: pick another on the HubSpot card.
 
