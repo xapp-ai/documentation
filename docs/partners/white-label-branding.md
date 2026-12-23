@@ -22,6 +22,7 @@ To open the settings, go to your organization in Studio and choose **Partner Bra
 | Company name and website | Footer of lead emails, the "Powered by" link on the booking page (your logo, or your company name if no logo is uploaded), and the source name announced on [Call Connect](/help/integrations/call-connect) calls |
 | Custom sender email or domain | The "From" address on lead emails |
 | Booking domain | The web address of your booking page, for example `book.yourcompany.com` |
+| [Availability check-up](/docs/partners/availability-check-up) (beta) | The page and email a business uses to update its open days and holidays |
 | Widget domain | The host the website widget's script loads from in install snippets, for example `widget.yourcompany.com` |
 | Partner code | Identifies your brand in booking links |
 | Form style | The look of XAPP-hosted, stand-alone form pages |

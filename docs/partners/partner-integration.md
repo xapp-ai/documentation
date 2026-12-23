@@ -542,6 +542,10 @@ curl "https://api.xapp.ai/partner/v1/businesses?status=live&limit=100" \
 
 `visitors`, `uniqueVisitors`, `pageViews` and `agents` are `null` when they could not be read, so an outage never shows up as zero visitors. A business that is not set up yet reports zeros.
 
+## Keeping availability up to date
+
+Send a business a link, in your branding and with no sign-in, to update its open days, holidays and days off. See [Availability Check-Up](/docs/partners/availability-check-up) (beta).
+
 ## GraphQL
 
 `POST https://api.xapp.ai/partner/graphql` offers the same reads in one request, with the same keys. Introspection is on, so GraphQL tools can load the schema from the endpoint.
