@@ -130,7 +130,7 @@ Details worth knowing:
 
 - **Business hours** covers the days of the week you are open and the arrival windows offered, including hours that differ by day. The assistant shows a table of each day's hours before and after.
 - **Chat greeting** is the first message a new visitor sees. The assistant shows the current greeting and the new one. If you ask it to write or improve a greeting, it proposes the wording first and changes nothing until you have agreed to it. The greeting is plain text. Quick replies, the menu and the greeting for returning visitors are changed on the Chat settings page.
-- **Booking settings** covers the on/off choices of the Booking settings page: tagging the Google Business Profile booking link, **Booking assist**, showing trust signals above the form, showing the Google rating, showing today's hours from Google, and how many pills show on mobile (0 to 4). Booking assist is offered only where your organization has it, and the Google rating and hours only when the Location has a Google Business Profile. The text fields, logos, colours and the pills themselves are changed on the page.
+- **Booking settings** covers the on/off choices of the Booking settings page: tagging the Google Business Profile booking link, **Booking assist**, showing trust signals above the form, showing the Google rating, showing today's hours from Google, and how many pills show on mobile (0 to 4). Booking assist is offered only where your organization has it, and the Google rating and hours only when the Location has a Google Business Profile. The text fields, logos, colours, the pills themselves and whether the number of Google reviews shows are changed on the page.
 - **Turning the chat or a form off** stops it showing on your website. Nothing is uninstalled and every setting is kept, so turning it back on restores it.
 - **Business description and FAQs** hold only what you told the assistant. It does not add services, prices or policies of its own.
 
@@ -146,7 +146,7 @@ Ask the assistant to make one or more Locations' trust signals the same as anoth
 
 - the pills, in the same order, with where each was found on the website;
 - how many pills show on mobile;
-- whether trust signals, the Google rating and today's hours from Google are shown.
+- whether trust signals, the Google rating, the number of Google reviews and today's hours from Google are shown.
 
 **Each Location keeps its own Google Business Profile.** The rating and hours each Location shows are its own; a Location without a Google Business Profile shows no rating or hours, and the preview says so.
 
