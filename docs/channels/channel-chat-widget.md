@@ -62,7 +62,7 @@ The script itself does not make any blocking network calls and does not depend o
 :::
 
 :::note
-The script is hosted on a CDN however when making configuration updates, the first time loading the widget after a save will be slower than all subsequent calls as the cached scripted is invalidated and the cache updated.  
+The script is hosted on a CDN. When you save a configuration change, the CDN drops its cached copy, so your site shows the change in about a minute. The first load after a save is slower than the ones that follow.
 :::
 
 #### See Also
