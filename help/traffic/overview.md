@@ -78,6 +78,21 @@ The **AI agents** section lists each agent with its **Operator**, its **Type**, 
 
 The **Crawlers** section lists each crawler by name with its **Operator**, its **Type** and its visitors, the XAPP Crawler among them (operator **XAPP**, type **Our own crawler**).
 
+## Visits with no web address
+
+Sometimes your widget loads on a page that isn't on a website. When that happens in the date range, a **Visits with no web address** section below **Crawlers** counts those visits by kind of page, with people, AI agents and crawlers in separate columns. The section appears on organization and location pages, and is hidden when there are none.
+
+| Kind of page | What it means |
+|---|---|
+| **File on a computer** | A copy of a page opened from a disk instead of a website. |
+| **Test site (localhost or an IP address)** | A copy of a site running on someone's own computer or server, usually someone building or testing it. These also appear in **Pages visited**. |
+| **Blank page** | An empty browser page that a script loaded the widget into, usually an automated browser. |
+| **Embedded preview frame** | A frame written into another page, such as a website builder's preview. |
+| **Other page with no address** | Any other page without a web address, such as a browser extension's. |
+| **Not recorded** | The widget did not say what page it was on, or the visit is from before Studio began recording the kind of page. |
+
+These are usually crawlers or someone testing, and there is nothing to fix.
+
 ## Who runs each agent and crawler, and what it is for
 
 The **Operator** column names the company that runs an agent or crawler, such as Google, OpenAI, Anthropic, Microsoft, Meta, Perplexity or Apple. The **Type** column says what it is for:
