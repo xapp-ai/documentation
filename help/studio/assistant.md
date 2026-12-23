@@ -1,7 +1,7 @@
 ---
 title: The Studio Assistant
 sidebar_label: Studio Assistant
-description: Ask the assistant in Studio to find a page or setting, tell you about your leads, walk you through connecting an integration, or change settings such as holidays, business hours, booking settings, trust signal pills, the availability settings in use, the chat greeting and Call Connect for you, set up a new business, or run one change across many businesses.
+description: Ask the assistant in Studio to find a page or setting, tell you about your leads, walk you through connecting an integration, or change settings such as holidays, business hours, booking settings, trust signal pills, the availability settings in use, the chat greeting, what your form widget shows and Call Connect for you, set up a new business, or run one change across many businesses.
 ---
 
 :::info Beta
@@ -27,6 +27,7 @@ Select **Help** at the top of any page in Studio. The assistant opens as a panel
 - The panel stays open as you move between pages and Locations, and the conversation carries on.
 - Select **Help** again, or the close button in the panel, to hide it. The conversation is still there when you open it again.
 - On a small screen the panel covers the page. It closes by itself when it opens a page for you.
+- **Copy transcript**, the button beside the close button, copies the conversation as plain text: who said what, and when. Links keep their words but not their addresses, and nothing the assistant used behind the scenes is included. The button is greyed out until there is something to copy. If your browser does not allow copying, the transcript opens in a box for you to select and copy yourself.
 
 ### What it opens with
 
@@ -69,7 +70,7 @@ It can open these pages:
 | For | Pages |
 | --- | --- |
 | A Location | Overview, Leads, Leads Dashboard, a single lead, Traffic, Install, Transcripts, Documents, Answers (FAQs), App Info |
-| A Location's settings | Settings, General, Business, Availability, Holidays & Time Off, Booking, Scheduling Form, Chat, Theme, AI, Integrations, Locations, Places, Alerts |
+| A Location's settings | Settings, General, Business, Availability, Holidays & Time Off, Booking, Scheduling Form, Chat, AI, Integrations, Locations, Places, Alerts |
 | An organization | Overview, Leads, Dashboard, Traffic, Locations |
 | You | Your own notification settings |
 
@@ -89,6 +90,7 @@ Some pages are shown only to some accounts, depending on role, plan or the featu
 - "What integrations do we have connected?"
 - "What changed recently?"
 - "Which availability settings are we on?"
+- "Which buttons does our booking form show?"
 
 Answers about leads state the period they cover. Totals link to the dashboard for the same period, and each lead links to its own page, so you can open what the assistant is talking about.
 
@@ -121,6 +123,9 @@ The assistant can make these changes for a Location:
 | A lead's stage | "Mark this lead as booked." | The lead's page. See [Lead Lifecycle and Stages](/help/leads/lead-lifecycle). |
 | A note on a lead | "Add a note to this lead: called back, wants a quote on Monday." | The lead's page |
 | Chat or form on your website | "Turn the chat off on our website." | Settings, **Chat** |
+| The form's request options | "Take Schedule Service off our form, but keep Get Quote and Contact Us." | Settings, **Availability** (or **Booking**), under **Form Request Options** |
+| The form's address, name, side button and colours | "Our form shows our old address. Please change it to 3381 Larkspur Pl, Suite D." "Make the form's side button say Book Now." | Settings, **Booking** and **Chat** |
+| The chat's Schedule Service button | "Take the Schedule Service button off the chat." | Settings, **Chat** |
 | Business description | "Add that we also service tankless water heaters to our business description." | **App Info**. See [Business Description](/help/ai/business-description). |
 | FAQs | "Add an FAQ: do you offer financing? Yes, through our financing partner." | **Answers** |
 | Send the install instructions | "Email the install instructions to dev@example.com." | **Install** |
@@ -130,7 +135,12 @@ Details worth knowing:
 
 - **Business hours** covers the days of the week you are open and the arrival windows offered, including hours that differ by day. The assistant shows a table of each day's hours before and after.
 - **Chat greeting** is the first message a new visitor sees. The assistant shows the current greeting and the new one. If you ask it to write or improve a greeting, it proposes the wording first and changes nothing until you have agreed to it. The greeting is plain text. Quick replies, the menu and the greeting for returning visitors are changed on the Chat settings page.
-- **Booking settings** covers the on/off choices of the Booking settings page: tagging the Google Business Profile booking link, **Booking assist**, showing trust signals above the form, showing the Google rating, showing today's hours from Google, and how many pills show on mobile (0 to 4). Booking assist is offered only where your organization has it, and the Google rating and hours only when the Location has a Google Business Profile. The text fields, logos, colours, the pills themselves and whether the number of Google reviews shows are changed on the page.
+- **Booking settings** covers the on/off choices of the Booking settings page: tagging the Google Business Profile booking link, **Booking assist**, showing trust signals above the form, showing the Google rating, showing today's hours from Google, and how many pills show on mobile (0 to 4). Booking assist is offered only where your organization has it, and the Google rating and hours only when the Location has a Google Business Profile. The business name and address the booking page shows can be changed by the assistant too (see below); the logo, the other text fields, the pills themselves and whether the number of Google reviews shows are changed on the page.
+- **The form's request options** are the buttons on the first step of your form widget, such as Schedule Visit, Get Quote and Contact Us. The assistant can remove, add, rename and reorder them, and change the question above them. The form always keeps at least one. The preview shows the list before and after. It also tells you when an option you remove took visitors on to the date and time step, so the form would stop asking for a preferred time. If the chat also shows its own Schedule Service button, the preview says that too, and the assistant can take that off as well.
+- **The form's address and business name** are what your booking page shows in its header. Changing them here does not change your Google Business Profile. That address comes from Google, and you change it on your Google Business Profile. When the two differ, the preview names the Google listing and its address so you can keep them the same.
+- **The form's side button and colours.** The assistant can change the text on the button at the side of your website that opens the form, the form's main colour (its header, chips and side button, with black or white text, whichever reads) and the colour of its Next and Submit buttons.
+- Request options show only on forms with the preferred time step, which comes with the Platinum and Partner plans. On any other plan the form is a single contact step; the assistant says so and changes nothing.
+- A form set up with a custom form definition by XAPP support has its own options, which the assistant cannot change. It says so; ask [support](/help/support).
 - **Turning the chat or a form off** stops it showing on your website. Nothing is uninstalled and every setting is kept, so turning it back on restores it.
 - **Business description and FAQs** hold only what you told the assistant. It does not add services, prices or policies of its own.
 
