@@ -75,6 +75,26 @@ After you switch, the BOOK ONLINE button on your Google Business Profile and in 
 
 The change is sent to Google with the next daily update, and Google then takes some time to apply it. Allow **up to 24 hours** for the new form to appear, and occasionally longer. Until then, the button keeps opening the previous form, so leave both forms working until you see the new one.
 
+## Tracking the Google link
+
+We add UTM tags to the link Google opens, so you can recognize these visits in your analytics. The defaults are:
+
+| Tag | Default |
+|---|---|
+| `utm_source` | `google` |
+| `utm_medium` | `organic` |
+| `utm_campaign` | `xapp-gbp-<city-state>`, for example `xapp-gbp-irving-tx` |
+
+To use your own values, open the booking page settings in Studio and go to **Google Business Profile link tracking**. Fill in the tags you want to change and save. A blank field keeps its default. To send the link without tags, turn off **Tag the Google Business Profile booking link**.
+
+Local Services Ads bookings use the same link, so they carry the same tags.
+
+:::note
+
+The default campaign used to be `gbp-<city-state>`. Visits recorded before the change keep the old name in your analytics.
+
+:::
+
 ## Why Use Reserve with Google?
 
 There are several benefits to using Reserve with Google, including but not limited to:

@@ -65,12 +65,27 @@ Sent once for every lead.
 | `lead_id` | The lead's id in XAPP AI |
 | `event_id` | An id for the lead's events, shared with `lead_details` |
 | `lead_source` | Where it was captured: `form-widget`, `chat-widget` or another [lead channel](/help/leads/lead-capture) |
-| `form_placement` | For form leads, how the form was opened: `side_button`, `site_button`, `embedded`, `auto_open` or `hosted_page` |
+| `form_placement` | For form leads, how the form was opened: `side_button`, `site_button`, `embedded`, `auto_open`, `hosted_page` or `chat` (opened from a link in the chat) |
+| `request_type` | The request option the visitor chose, for example `schedule_visit`, `get_quote` or `contact_us`. See [Request options](#request-options) |
+| `request_label` | The option as the visitor saw it, for example `Contact Us` |
 | `page_location` | The page the lead was captured on, with only campaign parameters kept (`utm_*`, `gclid`, `gbraid`, `wbraid`, `dclid`, `fbclid`, `msclkid`) |
 | `page_referrer` | The page the visitor came from, trimmed the same way |
 | `location_id` | The app (location) id |
 | `location_name` | The app (location) name |
 | `session_id` | The visitor's GA4 session, when known. For chat leads this is how the lead is credited to the visit's traffic source. |
+
+### An event for each request option
+
+When the visitor chose one of your form's [request options](#request-options), a second event named after that option is sent with the lead, with the same parameters as `generate_lead`:
+
+| Option | Event |
+|---|---|
+| Schedule Visit | `lead_schedule_visit` |
+| Get Quote | `lead_get_quote` |
+| Contact Us | `lead_contact_us` |
+| Request Inspection (your own) | `lead_request_inspection` |
+
+The event is sent once per lead, for form and chat leads, in addition to `generate_lead`: it describes the same lead, not another one. The name is `lead_` and the option's `request_type`, with anything other than letters and numbers turned into underscores, cut at 40 characters.
 
 ### `lead_details`
 
@@ -86,7 +101,17 @@ Sent when the lead has been analyzed, with all the `generate_lead` parameters ab
 
 No monetary `value` or `currency` is sent.
 
-To report on a parameter such as `form_placement` or `location_name`, register it in GA4 as a custom dimension: **Admin > Data display > Custom definitions > Create custom dimension**, scope **Event**, with the parameter name exactly as above.
+### Request options
+
+`request_type` and `request_label` say which of your form's request options the visitor picked under "What can we help you with?".
+
+- **Your own options.** `request_type` is the option's name in lower case with underscores: "Request Inspection" becomes `request_inspection`. If you rename an option, its `request_type` and its event name change too, so mark the new event as a key event in GA4 and update any report that uses the old one.
+- **Chat leads** carry them when the visitor picked, or typed exactly, **Schedule Visit**, **Get Quote** or **Contact Us** in the chat. Option names of your own are not recognized in chat.
+- **Nothing chosen.** When the form has no request options, or the visitor didn't pick one, both are left out and only `generate_lead` is sent.
+
+`request_type` is the visitor's own choice. `contact_type` is what the AI made of the whole request, and the two often differ: many visitors who choose "Contact Us" are asking for service.
+
+To report on a parameter such as `request_type`, `form_placement` or `location_name`, register it in GA4 as a custom dimension: **Admin > Data display > Custom definitions > Create custom dimension**, scope **Event**, with the parameter name exactly as above.
 
 ## Mark the lead as a key event
 
@@ -98,7 +123,27 @@ GA4 counts an event as a conversion once you mark it as a **key event**:
 
 You don't have to wait for the first lead: under **Data display > Key events**, click **New key event** and enter `generate_lead`.
 
-Mark only `generate_lead`. Don't mark `lead_details`: it describes the same lead and would count it twice.
+To count request options separately instead, see [Separate conversions per request type](#separate-conversions-per-request-type). Don't mark `lead_details`: it describes the same lead and would count it twice.
+
+## Separate conversions per request type
+
+To count, for example, "Contact Us" and "Schedule Visit" as separate conversions in Google Ads, mark each option's own event as a key event. You don't need to create any events or rules in GA4.
+
+1. In Google Analytics, open **Admin**. Under **Data display**, open **Key events**.
+2. Click **New key event** and enter the option's event name, such as `lead_contact_us`.
+3. Repeat for each option you want to count, such as `lead_schedule_visit`.
+4. In Google Ads, with the GA4 property linked, import the new key events as conversions.
+
+:::caution[Don't count the same lead twice]
+Each lead with a request option sends both `generate_lead` and the option's event. In Google Ads, use one or the other as a **primary** conversion:
+
+- To bid on request types separately, make the option events primary and set `generate_lead` to **secondary**, or don't import it.
+- To bid on all leads alike, keep `generate_lead` primary and set the option events to **secondary**.
+
+In GA4, marking both as key events counts each of these leads twice in the total **Key events** number. To count leads, look at `generate_lead` alone.
+
+Leads where the visitor chose no option send only `generate_lead`, so they aren't in any option's conversion.
+:::
 
 ## Check that it works
 
