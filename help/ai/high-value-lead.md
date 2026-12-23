@@ -13,6 +13,10 @@ When creating the description, think of how you would explain to a new customer 
 
 Another thing to consider is urgency around the request, if you charge premiums for work done quickly, you will want to include this in the description.
 
+## If Your Customers Are Other Businesses
+
+The AI also uses this description, together with your business description, to tell your customers from spam in chats and calls. If you sell to other businesses, say so in both, and say who they are. For example, an agency that works with contractors could write "Any home services company that wants more leads or help with its website". A company asking you for a demo or a price is then treated as a customer, while a company trying to sell to you is still marked as spam.
+
 ## Example High Value Lead Descriptions
 
 Providing a well-crafted high value lead description allows our AI to better prioritize leads that align closely with your business goals. Below are examples tailored to various industries. Customize these examples to fit your unique needs and operational priorities.
