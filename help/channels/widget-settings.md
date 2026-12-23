@@ -10,7 +10,7 @@ One script on your website runs everything XAPP AI shows there: the chat, the fo
 
 In Studio, open the app (location), then **Settings** > **Widget Settings**. Settings are on the left and a live preview of your widget is on the right.
 
-- **Save**, at the top of the page, saves your changes. It's enabled when you have unsaved changes. Your site picks up the change on its next page load.
+- **Save**, at the top of the page, saves your changes. It's enabled when you have unsaved changes. Your site shows the change about a minute later; reload the page to see it.
 - The preview icon at the top opens your widget on a sample page you can share for feedback.
 - On the sample page, **Start a new conversation** clears the chat and starts again as a new visitor. Use it after you save a change: without it, the page carries on the conversation you already had.
 - Until the widget is installed, an **Install** section shows the script to add to every page of your site, just before the closing `</body>` tag. See the [installation guides](/help/install).
