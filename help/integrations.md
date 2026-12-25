@@ -24,6 +24,7 @@ Call Connect phones you the moment a high-value lead comes in and puts you throu
 - [Less Annoying CRM](https://www.lessannoyingcrm.com/) - [Read More](/help/integrations/integration-lacrm)
 - [GoHighLevel](https://www.gohighlevel.com/) - [Read More](/help/integrations/integration-gohighlevel)
 - [LeadPerfection](https://www.leadperfection.com/) - [Read More](/help/integrations/integration-leadperfection)
+- Google Calendar and Outlook - [Read More](/help/integrations/integration-calendar)
 - Opta - [Read More](/help/integrations/integration-opta)
 
 ## See and change saved settings
