@@ -50,7 +50,6 @@ Every Studio feature with a page on this site, by area. **Available** features a
 | Feature | Status | What it does |
 | --- | --- | --- |
 | [Live chat](/help/live-chat/overview) | Available | Join a website conversation yourself when it needs a person. |
-| [Opportunity alerts](/help/live-chat/opportunity-alerts) | Available | An alert when a conversation is worth joining. |
 
 ## Integrations
 
