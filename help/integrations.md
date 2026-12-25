@@ -25,6 +25,7 @@ Call Connect phones you the moment a high-value lead comes in and puts you throu
 - [GoHighLevel](https://www.gohighlevel.com/) - [Read More](/help/integrations/integration-gohighlevel)
 - [LeadPerfection](https://www.leadperfection.com/) - [Read More](/help/integrations/integration-leadperfection)
 - Opta - [Read More](/help/integrations/integration-opta)
+- [Slack](https://slack.com/) (beta), posts each new lead to a channel - [Read More](/help/integrations/integration-slack)
 
 ## See and change saved settings
 

@@ -144,6 +144,7 @@ const sidebars = {
           type: "category",
           label: "Webhooks and Automation",
           items: [
+            doc("integrations/integration-slack", "Slack"),
             doc("integrations/integration-webhook", "Webhook"),
             doc("integrations/integration-zapier", "Zapier"),
           ],
