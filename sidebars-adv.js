@@ -86,6 +86,7 @@ const sidebars = {
         "partners/partner-api-keys",
         "partners/partner-tools",
         "partners/white-label-branding",
+        "partners/white-label-studio",
       ],
     },
     {
