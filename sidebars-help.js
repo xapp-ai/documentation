@@ -122,6 +122,7 @@ const sidebars = {
             doc("integrations/integration-service-titan", "ServiceTitan"),
           ],
         },
+        doc("integrations/integration-calendar", "Google Calendar and Outlook"),
         {
           type: "category",
           label: "CRM",
