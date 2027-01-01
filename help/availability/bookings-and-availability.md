@@ -43,6 +43,30 @@ There are no preferred times on the new settings: the arrival windows are the ti
 
 Holidays and time off work the same way on both settings (see [Holidays & Time Off](./holidays-and-time-off.md)).
 
+## Confirmation email to the customer (Beta) {#confirmation-email}
+
+A customer who picks a day on your booking form or in chat can be emailed that day and time. It is **off** until you turn it on. Under **Confirmation email to the customer (Beta)**, on **Availability & Calendar** (or on **Bookings & Availability**, on the original settings), choose:
+
+| Choice | What the customer gets |
+| --- | --- |
+| **Do not send one** | Nothing. This is the default. |
+| **"We received your request"** | The day and time they asked for, and that you will contact them to confirm it. |
+| **"You're booked"** | The day and time as final, with a file that adds it to their calendar. Choose this only if the times you offer need no further confirmation. |
+
+This setting saves as soon as you choose; you do not need to click **Save**.
+
+- The email names your business, the day, the time and its time zone, and gives your phone number for changes. Customers cannot reply to it.
+- It is sent once, to customers who give an email address. Unfinished forms and spam get none.
+- With **"You're booked"**, a customer gets "We received your request" instead when they picked only a day, or when the time was taken while they were filling in the form.
+
+## Stop offering a time once it is requested
+
+On the new settings, your booking form and chat can stop offering a time as soon as enough customers have asked for it. On the **Availability Classes** page, set how many appointments a class takes per window (1 for one-to-one meetings) and turn on **Hold requested times**. A time opens up again when the lead is marked lost, its job is canceled, or the time passes. If two customers pick the last spot at almost the same moment, you get both leads, and the second one is marked as already taken.
+
+## The time zone customers see
+
+On the new settings, your booking form says which time zone its times are in, such as _Times shown in Eastern Time_. A customer in another time zone is also told that it is not theirs. The time zone comes from your availability settings, or from your business address when none is set there.
+
 ## Switching to the new settings
 
 Every business is moving to the new consolidated availability settings. On the original settings, the box at the top is titled **Use the new consolidated availability settings**; **Yes, use the new settings** switches your business now. It first shows what will be set, before anything changes:
