@@ -113,7 +113,7 @@ If leads stop reaching ServiceTitan, or you want to change the booking provider 
 
 ### Where booking times come from
 
-The days and times your booking form and chat offer come from your app's **Bookings & Availability** page in Studio, not from a ServiceTitan calendar. On top of those settings, XAPP AI checks the appointments already scheduled in ServiceTitan and stops offering a day once it has as many as your **Appointments Per Day** limit (4 if you have not set one). This works the same whether your app uses the original booking settings or the new consolidated availability settings; the **Bookings & Availability** page shows which one is in use and offers the switch to the new settings.
+The days and times your booking form and chat offer come from your app's **Bookings & Availability** page in Studio, not from a ServiceTitan calendar. On top of those settings, XAPP AI checks the appointments already scheduled in ServiceTitan and stops offering a day once it has as many as your **Appointments Per Day** limit (4 if you have not set one). You can [change the limit and see which days it closes](/help/availability/calendar-preview#set-a-daily-appointment-limit) before you save. This works the same whether your app uses the original booking settings or the new consolidated availability settings; the **Bookings & Availability** page shows which one is in use and offers the switch to the new settings.
 
 ### Lead import and outcome tracking
 
