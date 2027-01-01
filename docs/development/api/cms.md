@@ -101,6 +101,23 @@ Put runtime events to your assistant application.
 
 __[Read More](/docs/development/api/runtime-events)__
 
+## Leads
+
+### GET /cms/beta/leads
+
+:::note Beta
+This endpoint is in beta. Its path contains `beta`, and its response may change.
+:::
+
+Your organization's own leads, newest first. It needs an [organization level token](#organization-level-token) with the `leads:read` scope. An application's token gets a `403`.
+
+```bash
+curl "https://api.xapp.ai/cms/beta/leads?from=2026-12-01T00:00:00Z&to=2026-12-08T00:00:00Z" \
+  -H "Authorization: Bearer $ORG_TOKEN"
+```
+
+Add `appId=` to read one application's leads. The date range, `limit`, paging with `cursor`, and errors work as they do in [Reading Leads](/docs/partners/partner-leads). Each lead is the webhook's [flat payload](/help/integrations/integration-webhook#flat-payload) without `reference_id`.
+
 ## Suggestions
 
 ### GET /cms/suggestions
